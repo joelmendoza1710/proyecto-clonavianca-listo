@@ -1,0 +1,1379 @@
+
+<!DOCTYPE html>
+<html lang="esp">
+
+<!-- Mirrored from promosale-avianca.netlify.app/flight-detail.html by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 08 Jan 2024 18:13:15 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>avianca - Booking</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="shortcut icon" href="assets/favicon.png" t  ype="image/x-icon">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&amp;family=Red+Hat+Display:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/flight.css">
+    <link rel="stylesheet" href="css/normalize.css">
+
+    <!-- START -->
+    <script src="js/date-carousel.js" defer></script>
+    <script src="js/functions.js" defer></script>
+    <script src="js/flight-detail.js" defer></script>
+
+</head>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<body class="mvh-100 bg-gray sb2-hidden" style="background-color: #fafafa;">
+    <!-- ON LOADER -->
+    <div class="loader show">
+        <img class="" src="assets/svg/plane-loader.gif">
+    </div>
+
+<div class="screen-grande">
+    <div class="header">
+       <img src="assets/svg/a_icon_banner.png" class="logov2">
+        <h2 class="tituloo">Selecciona tu vuelo</h2>
+      <img class="header-img" src="assets/svg/logo-footer.png"  style="padding-top: .1rem;">
+        <div class="origen-fecha">
+    
+  
+  <div class="origen-destino"><span class="summary-origin"></span>
+    <span>&nbsp;&nbsp;a&nbsp;&nbsp;</span> 
+    <span class="summary-destination"></span>
+    </div>
+  <div class="fecha-ida-vuelta"> 
+  <img src="assets/svg/takeoff_icon-2.png" style="width: 1rem;"> <span class="summary-date-ida"></span>
+<img src="assets/svg/avion.png" style="width: 1rem; margin-left: 1rem;"> <span class="summary-date-vuelta"></span>
+
+    <img src="assets/svg/add-passenger-icon.png"style="width: 1rem; margin-left: 1rem;"><span class="summary-passengers"></span><span class="pasajero" style="padding: 0px;">pasajero</span>
+    </div>
+
+    </div>
+
+    
+       
+
+
+   
+            <div class="fsh-step">
+      <span>Paso 1 de 5</span>
+      <div class="fsh-progress">
+        <div class="fsh-progress-bar"></div>
+      </div>
+            </div>
+             <div class="carrito-precio">
+      <img src="assets/svg/carritos.png" style="width: .7rem;">
+       <span class="dolar">COP</span> <span class="total-price">0</span>
+             </div>
+       <div class="carrito-precioo">
+      <img src="assets/svg/carritos.png" style="width: .7rem;">
+       <span class="dolar">COP</span> <span class="total-price">0</span>
+             </div>
+     
+</div>
+
+</div>
+</div>
+
+
+<div class="origen-fechaa">
+    
+  
+  <div class="origen-destino"><span class="summary-origin"></span>
+    <span>&nbsp;&nbsp;a&nbsp;&nbsp;</span> 
+    <span class="summary-destination"></span>
+    </div>
+  <div class="fecha-ida-vueltaa"> 
+  <img src="assets/svg/takeoff_icon-2.png" style="width: 1rem;"> <span class="summary-date-ida"></span>
+<img src="assets/svg/avion.png" style="width: 1rem;"> <span class="summary-date-vuelta"></span>
+   
+    <img src="assets/svg/add-passenger-icon.png"style="width: .9rem;"><span class="summary-passengers"></span><span class="pasajero" style="padding: 0px;">pasajero</span>
+    </div>
+</div>
+<main>
+            <h2 class="ida" >Ida</h2>
+     <div class="ida-origen-destino">
+          
+          <img src="assets/svg/takeoff_icon-2.png" class="iconv2" style="width: 1.5rem; margin: 0%;"> <h2 class="ida2" style="padding-inline: 1rem;">Ida:</h2>
+            <img src="assets/svg/takeoff_icon-2.png" class="icon" style="width: 1.5rem;"> <span class="summary-origin"></span>
+    <span>&nbsp;a&nbsp;</span>
+    <span class="summary-destination"></span>
+     </div>
+
+<div class="date-selector-wrapper">
+  <button class="arrow left" id="arrow-left">&#60;</button>
+  <div class="date-selector" id="date-selector">
+    <!-- Las tarjetas se generan aquí dinámicamente -->
+  </div>
+  <button class="arrow right" id="arrow-right">&#62;</button>
+</div>
+
+
+        <div id="flight-cards">
+        
+
+
+            <div onclick="loadFlight('flight_1')" class="card-departure mt-2">
+                 <div class="best-price-label"> <p>Mejor precio</p> </div>
+
+                <div class="card-departure-distance">
+                    
+                    <div class="bogt" style="padding-right: 0%;">
+                    <h4 data-time="dep">07:15</h4>
+                     <span class="summary-origin-code badge-code"></span>
+                     </div>
+                               <div class="card-departure-info">
+                <p class="flight-duration fs-5 text-center mt-3" style="text-decoration: none"></p>
+         <div class="flight-line" aria-label="Ruta de vuelo">
+    <span class="dot" aria-hidden="true"></span>
+    <span class="line" aria-hidden="true"></span>
+    <img src="assets/svg/avion-negro.png" style="width: 1rem;" class="plane float">
+    <span class="line" aria-hidden="true"></span>
+    <span class="dot" aria-hidden="true"></span>
+    
+             
+  </div>
+     <div class="operado-clic">
+                            <p class="fs-6 mt-2"style=" text-align: center;">Operado por</p>
+             
+               <img src="assets/svg/avianca_full.svg" style="width:4rem;"></img>
+            
+             <img src="clic.png" style="width: 4rem;">
+             </div>
+            </div>
+            
+                   <div class="bogt">
+                    <h4 class="depa"data-time="arr">08:45</h4>
+                   <span class="summary-destination-code badge-code"></span>
+                </div> 
+                 </div>
+    <div class="flight-price-section">
+    <div class="flight-price-label">Desde</div>
+    <div>
+      <span class="flight-currency">COP</span>
+      <span id="flight-price-1">69.400</span>
+      <span class="price-arrow"></span>
+    </div>
+  </div>
+ 
+
+                 
+ 
+        
+       <div class="inline-fares" hidden></div>
+      
+                
+           </div>
+             
+       
+          
+           
+         
+                
+              
+
+    
+
+
+                 
+            <div onclick="loadFlight('flight_2')" class="card-departure mt-2">
+             
+             
+                  <div class="card-departure-distance">
+                    
+                    <div class="bogt">
+                    <h4 data-time="dep">07:15</h4>
+                     <span class="summary-origin-code badge-code"></span>
+                     </div>
+                               <div class="card-departure-info">
+                <p class="flight-duration fs-5 text-center mt-3" style="text-decoration: none"></p>
+         <div class="flight-line" aria-label="Ruta de vuelo">
+    <span class="dot" aria-hidden="true"></span>
+    <span class="line" aria-hidden="true"></span>
+    <img src="assets/svg/avion-negro.png" style="width: 1rem;" class="plane float">
+    <span class="line" aria-hidden="true"></span>
+    <span class="dot" aria-hidden="true"></span>
+    
+             
+  </div>
+     <div class="operado-clic">
+                            <p class="fs-6 mt-2"style=" text-align: center;">Operado por</p>
+             
+               <img src="assets/svg/avianca_full.svg" style="width:4rem;"></img>
+            
+             <img src="clic.png" style="width: 4rem;">
+             </div>
+            </div>
+            
+                   <div class="bogt">
+                    <h4 class="depa"data-time="arr">08:45</h4>
+                   <span class="summary-destination-code badge-code"></span>
+                </div> 
+                 </div>
+    <div class="flight-price-section">
+    <div class="flight-price-label">Desde</div>
+    <div>
+      <span class="flight-currency">COP</span>
+      <span id="flight-price-2">69.400</span>
+      <span class="price-arrow"></span>
+    </div>
+  </div>
+            <div class="inline-fares" hidden></div>
+            </div>
+    
+            <div onclick="loadFlight('flight_3')" class="card-departure mt-2">
+              
+              
+     <div class="card-departure-distance">
+                    
+                    <div class="bogt">
+                    <h4 data-time="dep">07:15</h4>
+                     <span class="summary-origin-code badge-code"></span>
+                     </div>
+                               <div class="card-departure-info">
+                <p class="flight-duration fs-5 text-center mt-3" style="text-decoration: none"></p>
+         <div class="flight-line" aria-label="Ruta de vuelo">
+    <span class="dot" aria-hidden="true"></span>
+    <span class="line" aria-hidden="true"></span>
+    <img src="assets/svg/avion-negro.png" style="width: 1rem;" class="plane float">
+    <span class="line" aria-hidden="true"></span>
+    <span class="dot" aria-hidden="true"></span>
+    
+             
+  </div>
+     <div class="operado-clic">
+                            <p class="fs-6 mt-2"style=" text-align: center;">Operado por</p>
+             
+               <img src="assets/svg/avianca_full.svg" style="width:4rem;"></img>
+            
+             <img src="clic.png" style="width: 4rem;">
+             </div>
+            </div>
+            
+                   <div class="bogt">
+                    <h4 class="depa"data-time="arr">08:45</h4>
+                   <span class="summary-destination-code badge-code"></span>
+                </div> 
+                 </div>
+    <div class="flight-price-section">
+    <div class="flight-price-label">Desde</div>
+    <div>
+      <span class="flight-currency">COP</span>
+      <span id="flight-price-3">69.400</span>
+      <span class="price-arrow"></span>
+    </div>
+  </div>
+
+  <div class="inline-fares" hidden></div>
+
+            </div>
+        
+
+
+            <div onclick="loadFlight('flight_4')" class="card-departure mt-2">
+              
+              
+     <div class="card-departure-distance">
+                    
+                    <div class="bogt">
+                    <h4 data-time="dep">07:15</h4>
+                     <span class="summary-origin-code badge-code"></span>
+                     </div>
+                               <div class="card-departure-info">
+                <p class="flight-duration fs-5 text-center mt-3" style="text-decoration: none"></p>
+         <div class="flight-line" aria-label="Ruta de vuelo">
+    <span class="dot" aria-hidden="true"></span>
+    <span class="line" aria-hidden="true"></span>
+    <img src="assets/svg/avion-negro.png" style="width: 1rem;" class="plane float">
+    <span class="line" aria-hidden="true"></span>
+    <span class="dot" aria-hidden="true"></span>
+    
+             
+  </div>
+     <div class="operado-clic">
+                            <p class="fs-6 mt-2"style=" text-align: center;">Operado por</p>
+             
+               <img src="assets/svg/avianca_full.svg" style="width:4rem;"></img>
+            
+             <img src="clic.png" style="width: 4rem;">
+             </div>
+            </div>
+            
+                   <div class="bogt">
+                    <h4 class="depa"data-time="arr">08:45</h4>
+                   <span class="summary-destination-code badge-code"></span>
+                </div> 
+                 </div>
+    <div class="flight-price-section">
+    <div class="flight-price-label">Desde</div>
+    <div>
+      <span class="flight-currency">COP</span>
+      <span id="flight-price-4">69.400</span>
+      <span class="price-arrow"></span>
+    </div>
+  </div>
+
+  <div class="inline-fares" hidden></div>
+
+            </div>
+        
+      <div onclick="loadFlight('flight_5')" class="card-departure mt-2">
+                 <div class="best-price-label"> <p>Mejor precio</p> </div>
+
+                <div class="card-departure-distance">
+                    
+                    <div class="bogt">
+                    <h4 data-time="dep">07:15</h4>
+                     <span class="summary-origin-code badge-code"></span>
+                     </div>
+                               <div class="card-departure-info">
+                <p class="flight-duration fs-5 text-center mt-3" style="text-decoration: none"></p>
+         <div class="flight-line" aria-label="Ruta de vuelo">
+    <span class="dot" aria-hidden="true"></span>
+    <span class="line" aria-hidden="true"></span>
+    <img src="assets/svg/avion-negro.png" style="width: 1rem;" class="plane float">
+    <span class="line" aria-hidden="true"></span>
+    <span class="dot" aria-hidden="true"></span>
+    
+             
+  </div>
+     <div class="operado-clic">
+                            <p class="fs-6 mt-2"style=" text-align: center;">Operado por</p>
+             
+               <img src="assets/svg/avianca_full.svg" style="width:4rem;"></img>
+            
+             <img src="clic.png" style="width: 4rem;">
+             </div>
+            </div>
+            
+                   <div class="bogt">
+                    <h4 class="depa"data-time="arr">08:45</h4>
+                   <span class="summary-destination-code badge-code"></span>
+                </div> 
+                 </div>
+    <div class="flight-price-section">
+    <div class="flight-price-label">Desde</div>
+    <div>
+      <span class="flight-currency">COP</span>
+      <span id="flight-price-5">69.400</span>
+      <span class="price-arrow"></span>
+    </div>
+  </div>
+ 
+
+                 
+ 
+               <div class="inline-fares" hidden></div>
+      
+                
+           </div>
+
+
+            <div onclick="loadFlight('flight_6')" class="card-departure mt-2">
+              
+              
+     <div class="card-departure-distance">
+                    
+                    <div class="bogt">
+                    <h4 data-time="dep">07:15</h4>
+                     <span class="summary-origin-code badge-code"></span>
+                     </div>
+                               <div class="card-departure-info">
+                <p class="flight-duration fs-5 text-center mt-3" style="text-decoration: none"></p>
+         <div class="flight-line" aria-label="Ruta de vuelo">
+    <span class="dot" aria-hidden="true"></span>
+    <span class="line" aria-hidden="true"></span>
+    <img src="assets/svg/avion-negro.png" style="width: 1rem;" class="plane float">
+    <span class="line" aria-hidden="true"></span>
+    <span class="dot" aria-hidden="true"></span>
+    
+             
+  </div>
+     <div class="operado-clic">
+                            <p class="fs-6 mt-2"style=" text-align: center;">Operado por</p>
+             
+               <img src="assets/svg/avianca_full.svg" style="width:4rem;"></img>
+            
+             <img src="clic.png" style="width: 4rem;">
+             </div>
+            </div>
+            
+                   <div class="bogt">
+                    <h4 class="depa"data-time="arr">08:45</h4>
+                   <span class="summary-destination-code badge-code"></span>
+                </div> 
+                 </div>
+    <div class="flight-price-section">
+    <div class="flight-price-label">Desde</div>
+    <div>
+      <span class="flight-currency">COP</span>
+      <span id="flight-price-6">69.400</span>
+      <span class="price-arrow"></span>
+    </div>
+  </div>
+
+  <div class="inline-fares" hidden></div>
+            </div>
+
+
+
+
+
+
+            
+        <div class="conditions mt-3">
+            <div>
+                <img src="assets/svg/dot_menu.png" width="25px" style="margin-right: 10px;">
+                <p style="float: right; margin-top: 3px;">Condiciones tarifarias</p>
+            </div>
+            
+            <img src="assets/svg/down_arrow.png" width="15px">
+        </div>
+
+   </div> 
+ 
+    <div class="modal mt-10" id="modal-select-ticket">
+        <div class="modal-header">
+            <div class="flecha">
+            <img id="modal-close-ticket" src="assets/svg/left-arrow.png" width="14px">
+            </div>
+            <p>Selecciona tu tarifa</p>
+        </div>
+        
+
+        <div class="modal-body">
+
+           
+
+
+            <div class="ticket-type card-container xs"
+            onclick="nextStep()">
+                <div class="card-ticket">
+                    <h2 class="card-ticket-type-basic">basic
+                    <p>Vuela ligero</p></h2>
+                  <div class="cop-basic"
+                 onclick="nextStep('xs')">
+                    <h5>COP</h5><p id="price-xs-ida"></p>     
+                    </div>
+                    
+                    <div class="card-ticket-items">
+                        <div class="ct-item">
+                            <img src="assets/svg/personalItemLowest-XS.svg" width="19px">
+                            <p>1 artículo personal (bolso)</p>
+                        </div>
+                             <div class="ct-item">
+                            <img src="assets/svg/mileageAcrual-M.svg" width="19px">
+                            <p>Acumula 3 lifemiles por cada USD</p>
+                        </div>
+                           <div class="ct-item">
+                            <img src="assets/svg/dolar.png" width="16px">
+                            <p class="basic-1">Equipaje de mano (10kg)</p>
+                        </div>
+                    <div class="ct-item">
+                            <img src="assets/svg/dolar.png" width="16px">
+                            <p class="basic-1">Equipaje de bodega (23kg)</p>
+                        </div>
+                    <div class="ct-item">
+                            <img src="assets/svg/dolar.png" width="16px">
+                            <p class="basic-1">Check-in en aeropuerto</p>
+                        </div>
+                    <div class="ct-item">
+                            <img src="assets/svg/dolar.png" width="16px" color="#969696" >
+                            <p class="basic-1">Selección de asientos</p>
+                        </div>
+             <div class="ct-item">
+                            <img src="assets/svg/dolar.png" width="16px">
+                            <p class="basic-1">Menú abordo</p>
+                        </div>
+             <div class="ct-item">
+                            <img src="assets/svg/dolar.png" width="16px" >
+                            <p class="basic-1">Cambios (antes del vuelo)</p>
+                        </div>
+          
+                        <div class="ct-item">
+                            <img src="assets/svg/simbolo-x.png" width="12px">
+                            <p class="basic-1">Reembolso</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-ticket-header-basic" data-value="XS"> 
+                    <img src="assets/svg/seleccionar-basic.jpg" class="seleccionar-basic" data-value="XS" >
+                    
+                    
+                    
+                </div>
+            
+            </div>
+
+            <div class="ticket-type card-container-classic s">
+               <div class="type-label-classic">
+                   <div class="Recomendada">
+                   <span>Recomendada</span>
+                   </div>
+                   
+     </div>
+                <div class="card-ticket">
+           
+                 <div class="classic"> 
+                    <h2 class="ticket-type card-ticket-type-classic">classic</h2>
+                    
+                   <p class="card-ticket-label-classic">Más completo</p>
+                 
+                   </div>
+                    <div class="card-ticket-items">
+                        <div class="cop-classic" onclick="nextStep('s')"> 
+                    <h5>COP</h5> <p id="price-s-ida"style="align-items: center; margin-top: 23px;"></p>
+                    
+                    </div>
+                    <div class="linea-classic1">--</div>
+                        <div class="ct-item">
+                            <img src="assets/svg/personalItemLowest-classic.svg" width="19px">
+                            <p>1 artículo personal (bolso)</p>
+                        </div>
+          
+                        <div class="ct-item">
+                            <img src="assets/svg/maleta-classic.png" width="19px">
+                            <p>1 equipaje de mano (10 kg)</p>
+                        </div>
+                        <div class="ct-item">
+                            <img src="assets/svg/classic-maleta.svg" width="19px">
+                            <p>1 equipaje de bodega (23 kg)</p>
+                        </div>
+                               <div class="ct-item">
+                            <img src="assets/svg/airportCheckin-classic.svg" width="19px">
+                            <p>Check-in en aeropuerto</p>
+                        </div>
+                    <div class="ct-item">
+                            <img src="assets/svg/standardSeat-classic.svg" width="19px">
+                            <p>Asiento Economy incluido</p>
+                        </div>
+                          <div class="ct-item">
+                            <img src="assets/svg/mileageAcrual-classic.svg" width="19px">
+                            <p>Acumula 6 ifeMiles por cada USD</p>
+                        </div>
+                   <div class="ct-item">
+                            <img src="assets/svg/dolar.png" width="16px">
+                            <p class="basic-1">Menú abordo</p>
+                        </div>
+                   <div class="ct-item">
+                            <img src="assets/svg/dolar.png" width="16px">
+                            <p class="basic-1">Cambios (antes del vuelo)</p>
+                        </div>
+                   <div class="ct-item">
+                            <img src="assets/svg/simbolo-x.png" width="13px">
+                            <p class="basic-1">Reembolso</p>
+                        </div>
+ <div data-value="S" class="seleccionar-classic">
+     <img data-value="S" src="assets/svg/seleccionar-classic.jpg">
+ </div>
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                    </div>
+                </div>
+                   </div>
+
+
+
+
+            <div class="ticket-type card-container m" data-value="M">
+               
+                <div class="card-ticket">
+                    <h2 class="card-ticket-type-flex">flex</h2>
+                    <p class="card-ticket-label-flex">Más confort</p>
+                 
+                    <div class="card-ticket-items">
+                     <div class="cop-flex" style="display: flex; width: 100%" onclick="nextStep('m')">
+                    <h5>COP</h5><p id="price-m-ida"style="margin-bottom: 5px;"></p>
+                        
+                     </div> 
+                     
+                      
+                     
+                        <div class="ct-item">
+                            <img src="assets/svg/personalItemLowest-flex.svg" width="19px">
+                            <p>1 equipaje de mano (10 kg) + bolso</p>
+                        </div>
+                     <div class="ct-item">
+                            <img src="assets/svg/maleta-flex.png" width="19px">
+                            <p>1 equipaje de bodega (23 kg)</p>
+                        </div>
+                    
+                         <div class="ct-item">
+                            <img src="assets/svg/flex-maleta.svg" width="19px">
+                            <p>Check-in gratis en aeropuerto</p>
+                        </div>
+                    
+                        <div class="ct-item">
+                            <img src="assets/svg/airportCheckin-M.svg" width="19px">
+                            <p>Check-in gratis en aeropuerto</p>
+                        </div>
+                  
+                  
+                        <div class="ct-item">
+                            <img src="assets/svg/standardSeat-M.svg" width="19px">
+                            <p>Asiento Economy</p>
+                        </div>
+                  
+                  
+                        <div class="ct-item">
+                            <img src="assets/svg/mileageAcrual-flex.svg" width="19px">
+                            <p>Acumula LifeMiles</p>
+                        </div>
+                     
+                         <div class="ct-item">
+                            <img src="assets/svg/reloj-con-flecha-circular.png" width="16px">
+                            <p>Acumula LifeMiles</p>
+                        </div>
+                    <div class="ct-item">
+                            <img src="assets/svg/reembolso-flex.png" width="20px">
+                            <p>Acumula LifeMiles</p>
+                        </div>
+                  
+                  
+                       <div class="ct-item">
+                            <img src="assets/svg/dolar.png" width="16px">
+                            <p>Asiento Economy</p>
+                        </div>
+                  <div data-value="M" class="card-ticket-header-flex">
+                      <img data-value="M" src="assets/svg/seleccionar-flex.jpg"> 
+                  
+                </div>
+        
+                        </div>
+                    </div>
+                </div>
+                   </div>
+</div>
+
+
+        
+
+</div>
+
+
+
+
+<div class="modal" id="modal-select-tickets" style="display: none;">
+
+    <div class="modal-header-vuelta">
+        <img src="assets/svg/arrow-atras.png" style="width: 20px; align-item: center; margin-top: 15px; margin-left: .5rem;" id="modal-close-ticket-vuelta" class="modal-close" >
+        <p class="tituloo-vuelta" style="font-size: 1rem; font-family: Red Hat Display, sans-serif;">Vuelta</p>
+   
+        <div class="carrito-precioo">
+      <img src="assets/svg/carritos.png" style="width: .7rem;">
+       <span class="dolar">COP</span> <span class="total-price">0</span>
+             </div>
+
+             <h2 class="entrega"style="font-size: 1rem; font-family: Red Hat Display, sans-serif; color: transparent;">entrega</h2>
+    </div>
+  
+  
+       
+<!-- Encabezado del carrusel en el MODAL DE VUELTA -->
+<div class="date-nav">
+  <button id="btn-vta-prev" class="nav-btn" aria-label="Anterior">‹</button>
+  <div id="date-selector-vuelta" class="date-strip"></div>
+  <button id="btn-vta-next" class="nav-btn" aria-label="Siguiente">›</button>
+</div>
+  
+ <div id="flight-cards-vuelta">
+
+
+          <!-- Contenedor de VUELTA -->
+<div onclick="openFlightTypeModal('flight_7')" class="card-departure mt-2">
+
+  <div class="card-departure-distance">
+
+    <!-- VUELTA: a la izquierda va el código del DESTINO de la ida -->
+    <div class="bogt">
+      <h4 data-time="dep">13:00</h4>
+      <span class="return-origin-code badge-code"></span>
+      <!-- ← esto debe mostrar el IATA de la ciudad que fue “destino” en la ida -->
+    </div>
+
+    <div class="card-departure-info">
+      <p class="flight-duration fs-5 text-center mt-3" style="text-decoration:none"></p>
+      <div class="flight-line" aria-label="Ruta de vuelo">
+        <span class="dot" aria-hidden="true"></span>
+        <span class="line" aria-hidden="true"></span>
+        <img src="assets/svg/avion-negro.png" style="width:1rem;" class="plane float">
+        <span class="line" aria-hidden="true"></span>
+        <span class="dot" aria-hidden="true"></span>
+      </div>
+
+      <div class="operado-clic">
+        <p class="fs-6 mt-2" style="text-align:center;">Operado por</p>
+        <img src="assets/svg/avianca_full.svg" style="width:4rem" alt="">
+        <img src="clic.png" style="width:4rem" alt="">
+      </div>
+    </div>
+
+    <!-- VUELTA: a la derecha va el código del ORIGEN de la ida -->
+    <div class="bogt">
+      <h4 class="depa" data-time="arr">14:30</h4>
+      <span class="return-destination-code badge-code"></span>
+      <!-- ← esto debe mostrar el IATA de la ciudad que fue “origen” en la ida -->
+    </div>
+
+  </div>
+
+  <div class="flight-price-section">
+    <div class="flight-price-label">Desde</div>
+    <div>
+      <span class="flight-currency">COP</span>
+      <span id="flight-price-7-vuelta">49.900</span>
+      <span class="price-arrow"></span>
+    </div>
+  </div>
+
+  <div class="inline-fares" hidden></div>
+</div>
+
+
+           
+    
+                 <!-- Contenedor de VUELTA -->
+<div onclick="openFlightTypeModal('flight_8')" class="card-departure mt-2">
+
+  <div class="card-departure-distance">
+
+    <!-- VUELTA: a la izquierda va el código del DESTINO de la ida -->
+    <div class="bogt">
+      <h4 data-time="dep">13:00</h4>
+      <span class="return-origin-code badge-code"></span>
+      <!-- ← esto debe mostrar el IATA de la ciudad que fue “destino” en la ida -->
+    </div>
+
+    <div class="card-departure-info">
+      <p class="flight-duration fs-5 text-center mt-3" style="text-decoration:none"></p>
+      <div class="flight-line" aria-label="Ruta de vuelo">
+        <span class="dot" aria-hidden="true"></span>
+        <span class="line" aria-hidden="true"></span>
+        <img src="assets/svg/avion-negro.png" style="width:1rem;" class="plane float">
+        <span class="line" aria-hidden="true"></span>
+        <span class="dot" aria-hidden="true"></span>
+      </div>
+
+      <div class="operado-clic">
+        <p class="fs-6 mt-2" style="text-align:center;">Operado por</p>
+        <img src="assets/svg/avianca_full.svg" style="width:4rem" alt="">
+        <img src="clic.png" style="width:4rem" alt="">
+      </div>
+    </div>
+
+    <!-- VUELTA: a la derecha va el código del ORIGEN de la ida -->
+    <div class="bogt">
+      <h4 class="depa" data-time="arr">14:30</h4>
+      <span class="return-destination-code badge-code"></span>
+      <!-- ← esto debe mostrar el IATA de la ciudad que fue “origen” en la ida -->
+    </div>
+
+  </div>
+
+  <div class="flight-price-section">
+    <div class="flight-price-label">Desde</div>
+    <div>
+      <span class="flight-currency">COP</span>
+      <span id="flight-price-8-vuelta">49.900</span>
+      <span class="price-arrow"></span>
+    </div>
+  </div>
+
+  <div class="inline-fares" hidden></div>
+</div>
+
+    
+             <!-- Contenedor de VUELTA -->
+<div onclick="openFlightTypeModal('flight_9')" class="card-departure mt-2">
+
+  <div class="card-departure-distance">
+
+    <!-- VUELTA: a la izquierda va el código del DESTINO de la ida -->
+    <div class="bogt">
+      <h4 data-time="dep">13:00</h4>
+      <span class="return-origin-code badge-code"></span>
+      <!-- ← esto debe mostrar el IATA de la ciudad que fue “destino” en la ida -->
+    </div>
+
+    <div class="card-departure-info">
+      <p class="flight-duration fs-5 text-center mt-3" style="text-decoration:none"></p>
+      <div class="flight-line" aria-label="Ruta de vuelo">
+        <span class="dot" aria-hidden="true"></span>
+        <span class="line" aria-hidden="true"></span>
+        <img src="assets/svg/avion-negro.png" style="width:1rem;" class="plane float">
+        <span class="line" aria-hidden="true"></span>
+        <span class="dot" aria-hidden="true"></span>
+      </div>
+
+      <div class="operado-clic">
+        <p class="fs-6 mt-2" style="text-align:center;">Operado por</p>
+        <img src="assets/svg/avianca_full.svg" style="width:4rem" alt="">
+        <img src="clic.png" style="width:4rem" alt="">
+      </div>
+    </div>
+
+    <!-- VUELTA: a la derecha va el código del ORIGEN de la ida -->
+    <div class="bogt">
+      <h4 class="depa" data-time="arr">14:30</h4>
+      <span class="return-destination-code badge-code"></span>
+      <!-- ← esto debe mostrar el IATA de la ciudad que fue “origen” en la ida -->
+    </div>
+
+  </div>
+
+  <div class="flight-price-section">
+    <div class="flight-price-label">Desde</div>
+    <div>
+      <span class="flight-currency">COP</span>
+      <span id="flight-price-9-vuelta">49.900</span>
+      <span class="price-arrow"></span>
+    </div>
+  </div>
+
+  <div class="inline-fares" hidden></div>
+</div>
+
+            <!-- Contenedor de VUELTA -->
+<div onclick="openFlightTypeModal('flight_10')" class="card-departure mt-2">
+
+  <div class="card-departure-distance">
+
+    <!-- VUELTA: a la izquierda va el código del DESTINO de la ida -->
+    <div class="bogt">
+      <h4 data-time="dep">13:00</h4>
+      <span class="return-origin-code badge-code"></span>
+      <!-- ← esto debe mostrar el IATA de la ciudad que fue “destino” en la ida -->
+    </div>
+
+    <div class="card-departure-info">
+      <p class="flight-duration fs-5 text-center mt-3" style="text-decoration:none"></p>
+      <div class="flight-line" aria-label="Ruta de vuelo">
+        <span class="dot" aria-hidden="true"></span>
+        <span class="line" aria-hidden="true"></span>
+        <img src="assets/svg/avion-negro.png" style="width:1rem;" class="plane float">
+        <span class="line" aria-hidden="true"></span>
+        <span class="dot" aria-hidden="true"></span>
+      </div>
+
+      <div class="operado-clic">
+        <p class="fs-6 mt-2" style="text-align:center;">Operado por</p>
+        <img src="assets/svg/avianca_full.svg" style="width:4rem" alt="">
+        <img src="clic.png" style="width:4rem" alt="">
+      </div>
+    </div>
+
+    <!-- VUELTA: a la derecha va el código del ORIGEN de la ida -->
+    <div class="bogt">
+      <h4 class="depa" data-time="arr">14:30</h4>
+      <span class="return-destination-code badge-code"></span>
+      <!-- ← esto debe mostrar el IATA de la ciudad que fue “origen” en la ida -->
+    </div>
+
+  </div>
+
+  <div class="flight-price-section">
+    <div class="flight-price-label">Desde</div>
+    <div>
+      <span class="flight-currency">COP</span>
+      <span id="flight-price-10-vuelta">49.900</span>
+      <span class="price-arrow"></span>
+    </div>
+  </div>
+
+  <div class="inline-fares" hidden></div>
+</div>
+     
+
+         <!-- Contenedor de VUELTA -->
+<div onclick="openFlightTypeModal('flight_11')" class="card-departure mt-2">
+
+  <div class="card-departure-distance">
+
+    <!-- VUELTA: a la izquierda va el código del DESTINO de la ida -->
+    <div class="bogt">
+      <h4 data-time="dep">13:00</h4>
+      <span class="return-origin-code badge-code"></span>
+      <!-- ← esto debe mostrar el IATA de la ciudad que fue “destino” en la ida -->
+    </div>
+
+    <div class="card-departure-info">
+      <p class="flight-duration fs-5 text-center mt-3" style="text-decoration:none"></p>
+      <div class="flight-line" aria-label="Ruta de vuelo">
+        <span class="dot" aria-hidden="true"></span>
+        <span class="line" aria-hidden="true"></span>
+        <img src="assets/svg/avion-negro.png" style="width:1rem;" class="plane float">
+        <span class="line" aria-hidden="true"></span>
+        <span class="dot" aria-hidden="true"></span>
+      </div>
+
+      <div class="operado-clic">
+        <p class="fs-6 mt-2" style="text-align:center;">Operado por</p>
+        <img src="assets/svg/avianca_full.svg" style="width:4rem" alt="">
+        <img src="clic.png" style="width:4rem" alt="">
+      </div>
+    </div>
+
+    <!-- VUELTA: a la derecha va el código del ORIGEN de la ida -->
+    <div class="bogt">
+      <h4 class="depa" data-time="arr">14:30</h4>
+      <span class="return-destination-code badge-code"></span>
+      <!-- ← esto debe mostrar el IATA de la ciudad que fue “origen” en la ida -->
+    </div>
+
+  </div>
+
+  <div class="flight-price-section">
+    <div class="flight-price-label">Desde</div>
+    <div>
+      <span class="flight-currency">COP</span>
+      <span id="flight-price-11-vuelta">49.900</span>
+      <span class="price-arrow"></span>
+    </div>
+  </div>
+
+  <div class="inline-fares" hidden></div>
+</div>
+
+
+         <!-- Contenedor de VUELTA -->
+<div onclick="openFlightTypeModal('flight_12')" class="card-departure mt-2">
+
+  <div class="card-departure-distance">
+
+    <!-- VUELTA: a la izquierda va el código del DESTINO de la ida -->
+    <div class="bogt">
+      <h4 data-time="dep">13:00</h4>
+      <span class="return-origin-code badge-code"></span>
+      <!-- ← esto debe mostrar el IATA de la ciudad que fue “destino” en la ida -->
+    </div>
+
+    <div class="card-departure-info">
+      <p class="flight-duration fs-5 text-center mt-3" style="text-decoration:none"></p>
+      <div class="flight-line" aria-label="Ruta de vuelo">
+        <span class="dot" aria-hidden="true"></span>
+        <span class="line" aria-hidden="true"></span>
+        <img src="assets/svg/avion-negro.png" style="width:1rem;" class="plane float">
+        <span class="line" aria-hidden="true"></span>
+        <span class="dot" aria-hidden="true"></span>
+      </div>
+
+      <div class="operado-clic">
+        <p class="fs-6 mt-2" style="text-align:center;">Operado por</p>
+        <img src="assets/svg/avianca_full.svg" style="width:4rem" alt="">
+        <img src="clic.png" style="width:4rem" alt="">
+      </div>
+    </div>
+
+    <!-- VUELTA: a la derecha va el código del ORIGEN de la ida -->
+    <div class="bogt">
+      <h4 class="depa" data-time="arr">14:30</h4>
+      <span class="return-destination-code badge-code"></span>
+      <!-- ← esto debe mostrar el IATA de la ciudad que fue “origen” en la ida -->
+    </div>
+
+  </div>
+
+  <div class="flight-price-section">
+    <div class="flight-price-label">Desde</div>
+    <div>
+      <span class="flight-currency">COP</span>
+      <span id="flight-price-12-vuelta">49.900</span>
+      <span class="price-arrow"></span>
+    </div>
+  </div>
+
+  <div class="inline-fares" hidden></div>
+</div>
+
+
+
+
+</div>
+
+       <div class="conditions mt-3">
+            <div>
+                <img src="assets/svg/dot_menu.png" width="25px" style="margin-right: 10px;">
+                <p style="float: right; margin-top: 3px;">Condiciones tarifarias</p>
+            </div>
+            
+            <img src="assets/svg/down_arrow.png" width="15px">
+        </div>
+            
+        
+        </div>
+    </div>
+
+
+
+
+
+
+<div class="modal" id="modal-select-flight-type" style="display: none;"> 
+    <div class="modal-header">
+        <img id="modal-close-flight-type" class="modal-close" src="assets/svg/left-arrow.png" style="width: 14px; display: flex; justify-content: flex-start; float: left;" />
+        <p>Selecciona tu tarifa</p>
+    </div>
+    <div class="modal-body">
+        
+            <div class="ticket-type-vuelta card-container xs" data-value="XS"
+            onclick="nextStep()">
+                <div class="card-ticket">
+                    <h2 class="card-ticket-type-basic">basic
+                    <p>Vuela ligero</p></h2>
+                  <div class="cop-basic"
+                 onclick="nextStep('xs')">
+                    <h5>COP<p id="price-xs-vuelta"style="font-size: 33px;"></p></h5>         
+                    </div>
+                    
+                    <div class="card-ticket-items">
+                        <div class="ct-item">
+                            <img src="assets/svg/personalItemLowest-XS.svg" width="19px">
+                            <p>1 artículo personal (bolso)</p>
+                        </div>
+                             <div class="ct-item">
+                            <img src="assets/svg/mileageAcrual-M.svg" width="19px">
+                            <p>Acumula 3 lifemiles por cada USD</p>
+                        </div>
+                           <div class="ct-item">
+                            <img src="assets/svg/dolar.png" width="16px">
+                            <p class="basic-1">Equipaje de mano (10kg)</p>
+                        </div>
+                    <div class="ct-item">
+                            <img src="assets/svg/dolar.png" width="16px">
+                            <p class="basic-1">Equipaje de bodega (23kg)</p>
+                        </div>
+                    <div class="ct-item">
+                            <img src="assets/svg/dolar.png" width="16px">
+                            <p class="basic-1">Check-in en aeropuerto</p>
+                        </div>
+                    <div class="ct-item">
+                            <img src="assets/svg/dolar.png" width="16px" color="#969696" >
+                            <p class="basic-1">Selección de asientos</p>
+                        </div>
+             <div class="ct-item">
+                            <img src="assets/svg/dolar.png" width="16px">
+                            <p class="basic-1">Menú abordo</p>
+                        </div>
+             <div class="ct-item">
+                            <img src="assets/svg/dolar.png" width="16px" >
+                            <p class="basic-1">Cambios (antes del vuelo)</p>
+                        </div>
+          
+                        <div class="ct-item">
+                            <img src="assets/svg/simbolo-x.png" width="12px">
+                            <p class="basic-1">Reembolso</p>
+                        </div>
+                    </div>
+                </div>
+                <div data-value="XS" style="margin-top: .8rem;" class="card-ticket-header-basic" id="XS" onclick="selectFlightType('XS')"> 
+                    <img src="assets/svg/seleccionar-basic.jpg" data-value="XS" class="seleccionar-basic"></img>
+                </div>
+                
+            </div>
+
+            <div class="ticket-type-vuelta card-container-classic s">
+               <div class="type-label-classic">
+                   <div class="Recomendada">
+                   <span>Recomendada</span>
+                   </div>
+                   
+     </div>
+                <div class="card-ticket">
+             <div class="linea-classic"
+             >--</div>
+                 <div class="classic"> 
+                    <h2 class="ticket-type card-ticket-type-classic">classic</h2>
+                    
+                   <p class="card-ticket-label-classic">Más completo</p>
+                  <div class="linea-classic2">--</div>
+                   </div>
+                    <div class="card-ticket-items">
+                        <div class="cop-classic" onclick="nextStep('s')"> 
+                    <h5>COP</h5> <p id="price-s-vuelta"style="align-items: center; margin-top: 21.9px;"></p>
+                    
+                    </div>
+                    <div class="linea-classic1">--</div>
+                        <div class="ct-item">
+                            <img src="assets/svg/personalItemLowest-classic.svg" width="19px">
+                            <p>1 artículo personal (bolso)</p>
+                        </div>
+          
+                        <div class="ct-item">
+                            <img src="assets/svg/maleta-classic.png" width="19px">
+                            <p>1 equipaje de mano (10 kg)</p>
+                        </div>
+                        <div class="ct-item">
+                            <img src="assets/svg/classic-maleta.svg" width="19px">
+                            <p>1 equipaje de bodega (23 kg)</p>
+                        </div>
+                               <div class="ct-item">
+                            <img src="assets/svg/airportCheckin-classic.svg" width="19px">
+                            <p>Check-in en aeropuerto</p>
+                        </div>
+                    <div class="ct-item">
+                            <img src="assets/svg/standardSeat-classic.svg" width="19px">
+                            <p>Asiento Economy incluido</p>
+                        </div>
+                          <div class="ct-item">
+                            <img src="assets/svg/mileageAcrual-classic.svg" width="19px">
+                            <p>Acumula 6 ifeMiles por cada USD</p>
+                        </div>
+                   <div class="ct-item">
+                            <img src="assets/svg/dolar.png" width="16px">
+                            <p class="basic-1">Menú abordo</p>
+                        </div>
+                   <div class="ct-item">
+                            <img src="assets/svg/dolar.png" width="16px">
+                            <p class="basic-1">Cambios (antes del vuelo)</p>
+                        </div>
+                   <div class="ct-item">
+                            <img src="assets/svg/simbolo-x.png" width="13px">
+                            <p class="basic-1">Reembolso</p>
+                        </div>
+ <div data-value="S" class="seleccionar-classic" onclick="selectFlightType('XS')" >
+     <img data-value="S" src="assets/svg/seleccionar-classic.jpg">
+ </div>
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                    </div>
+                </div>
+                   </div>
+
+
+
+
+            <div class="ticket-type-vuelta card-container m" data-value="M">
+                
+                <div class="card-ticket">
+                    <h2 class="card-ticket-type-flex">flex</h2>
+                    <p class="card-ticket-label-flex">Más confort</p>
+                  <div class="linea-classic">--</div>
+                    <div class="card-ticket-items">
+                     <div class="cop-flex" onclick="nextStep('m')">
+                    <h5>COP</h5><p id="price-m-vuelta"style="margin-bottom: 6px;"></p>
+                         
+                     </div>  
+                    
+                        <div class="ct-item">
+                            <img src="assets/svg/personalItemLowest-flex.svg" width="19px">
+                            <p>1 equipaje de mano (10 kg) + bolso</p>
+                        </div>
+                     <div class="ct-item">
+                            <img src="assets/svg/maleta-flex.png" width="19px">
+                            <p>1 equipaje de bodega (23 kg)</p>
+                        </div>
+                    
+                         <div class="ct-item">
+                            <img src="assets/svg/flex-maleta.svg" width="19px">
+                            <p>Check-in gratis en aeropuerto</p>
+                        </div>
+                    
+                        <div class="ct-item">
+                            <img src="assets/svg/airportCheckin-M.svg" width="19px">
+                            <p>Check-in gratis en aeropuerto</p>
+                        </div>
+                  
+                  
+                        <div class="ct-item">
+                            <img src="assets/svg/standardSeat-M.svg" width="19px">
+                            <p>Asiento Economy</p>
+                        </div>
+                  
+                  
+                        <div class="ct-item">
+                            <img src="assets/svg/mileageAcrual-flex.svg" width="19px">
+                            <p>Acumula LifeMiles</p>
+                        </div>
+                     
+                         <div class="ct-item">
+                            <img src="assets/svg/reloj-con-flecha-circular.png" width="16px">
+                            <p>Acumula LifeMiles</p>
+                        </div>
+                    <div class="ct-item">
+                            <img src="assets/svg/reembolso-flex.png" width="20px">
+                            <p>Acumula LifeMiles</p>
+                        </div>
+                  
+                  
+                       <div class="ct-item">
+                            <img src="assets/svg/dolar.png" width="16px">
+                            <p>Asiento Economy</p>
+                        </div>
+                  <div data-value="M" class="card-ticket-header-flex" onclick="selectFlightType('M')">
+                      <img data-value="M" src="assets/svg/seleccionar-flex.jpg"> 
+                  
+                </div>
+        
+                        </div>
+                    </div>
+                </div>
+                   </div>
+</div>
+
+ 
+
+
+
+
+
+</main>
+
+<template id="fare-template">
+  <div class="fare-head">
+    
+    <h3 class="fare-title">Elige cómo quieres volar</h3>
+    <button class="fare-close" aria-label="Cerrar">×</button>
+  </div>
+
+  <div class="fare-grid">
+    <!-- BASIC -->
+    <article class="fare-card fare-basic">
+      <div class="card-head">
+        <div class="fare-name">Basic
+           <div class="fare-icons" aria-hidden="true">
+      <img class="ico" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIHZpZXdCb3g9IjAgMCAzMCAzMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgaWQ9IklsbHVzdHJhdGlvbiI+CjxnIGlkPSJHcm91cCI+CjxwYXRoIGlkPSJWZWN0b3IiIGQ9Ik0xNS4wMDExIDBDMTIuMzU3NiAwIDEwLjM2MjggMC45MDM0MjYgMTAuMzYyOCAyLjEwMDY4QzEwLjM2MjggMy4yOTc5MyAxMi4zNTY2IDQuMjAxMzUgMTUuMDAxMSA0LjIwMTM1QzE3LjY0NTUgNC4yMDEzNSAxOS42Mzk0IDMuMjk3OTMgMTkuNjM5NCAyLjEwMDY4QzE5LjYzOTQgMC45MDM0MjYgMTcuNjQ1NSAwIDE1LjAwMTEgMFpNMTUuMDAxMSAxLjE0NzY1QzE2LjcxMDYgMS4xNDc2NSAxNy44MDIgMS43MTI0MSAxNy44MDIgMi4xMDA2OEMxNy44MDIgMi40ODg5NSAxNi43MTA2IDMuMDUzNzEgMTUuMDAxMSAzLjA1MzcxQzEzLjI5MTUgMy4wNTM3MSAxMi4yMDAyIDIuNDg4OTUgMTIuMjAwMiAyLjEwMDY4QzEyLjIwMDIgMS43MTI0MSAxMy4yOTE1IDEuMTQ3NjUgMTUuMDAxMSAxLjE0NzY1WiIgZmlsbD0iIzFCMUIxQiIvPgo8cGF0aCBpZD0iVmVjdG9yXzIiIGQ9Ik0yOS4yMDg0IDE4LjM0OUMyOC45NzY2IDE4LjA5NDMgMjguNjQyNyAxNy45NDgzIDI4LjI5MDcgMTcuOTQ4M0gyLjA5NjE1QzEuNzQ0MTMgMTcuOTQ4MyAxLjQxMDIzIDE4LjA5NDMgMS4xNzg0MSAxOC4zNDlDMC45NTYxMzMgMTguNTkzMiAwLjg1MTE5NCAxOC45MDYxIDAuODgyNjc2IDE5LjIyOTVMMS40OTggMjUuNTg0QzEuNTU3MTQgMjYuMTkwNyAyLjA3ODAyIDI2LjY0NzcgMi43MTA1MSAyNi42NDc3SDI3LjY3NDRDMjguMzA2OSAyNi42NDc3IDI4LjgyODcgMjYuMTkwNyAyOC44ODY5IDI1LjU4NEwyOS41MDIzIDE5LjIyOTVDMjkuNTMzNyAxOC45MDYxIDI5LjQyODggMTguNTkzMiAyOS4yMDY1IDE4LjM0OUgyOS4yMDg0WiIgZmlsbD0iIzFCMUIxQiIvPgo8cGF0aCBpZD0iVmVjdG9yXzMiIGQ9Ik0xNS4wMDA4IDIuMTE2ODhDMjEuNjMyOSAyLjExNjg4IDI3LjAxNjIgNy41MDExOCAyNy4wMTYyIDE0LjEzMjNWMjUuODQ1NEMyNy4wMTYyIDI4LjEzNzggMjUuMTU1IDMwIDIyLjg2MTYgMzBINy4xMzg5OEM0Ljg0NjU1IDMwIDIuOTg0MzggMjguMTM4OCAyLjk4NDM4IDI1Ljg0NTRWMTQuMTMyM0MyLjk4NDM4IDcuNTAwMjMgOC4zNjg2NyAyLjExNjg4IDE0Ljk5OTggMi4xMTY4OEgxNS4wMDA4WiIgZmlsbD0iI0ZGMDAwMCIvPgo8cGF0aCBpZD0iVmVjdG9yXzQiIGQ9Ik03Ljg5ODQxIDE4LjM4MjNWMjUuNDQzN0M3Ljg5ODQxIDI2LjIxMDcgOC40MjU5NyAyNi44MzQ2IDkuMDc0NjggMjYuODM0NkgyMS4zMTE1QzIxLjk2MDIgMjYuODM0NiAyMi40ODc3IDI2LjIxMDcgMjIuNDg3NyAyNS40NDM3VjE4LjM4MjNINy44OTc0Nkg3Ljg5ODQxWiIgZmlsbD0iI0QwMDAwMCIvPgo8ZyBpZD0iR3JvdXBfMiI+CjxwYXRoIGlkPSJWZWN0b3JfNSIgZD0iTTIxLjAwNDkgMTkuNzM4OUgxMC4yOTgzVjIwLjIxNTlIMjEuMDA0OVYxOS43Mzg5WiIgZmlsbD0iI0ZGRjNGMyIvPgo8cGF0aCBpZD0iVmVjdG9yXzYiIGQ9Ik05LjgzNjcxIDE5LjczODlIOS4zODQ1MlYyMC4yMTU5SDkuODM2NzFWMTkuNzM4OVoiIGZpbGw9IiNGRkYzRjMiLz4KPHBhdGggaWQ9IlZlY3Rvcl83IiBkPSJNOS44NDg4MiAyMC41OTU2SDkuMzcxODNWMjEuMjExSDkuODQ4ODJWMjAuNTk1NloiIGZpbGw9IiNGRkYzRjMiLz4KPC9nPgo8ZyBpZD0iR3JvdXBfMyI+CjxwYXRoIGlkPSJWZWN0b3JfOCIgZD0iTTIyLjIwMDUgOS44MjUwN0g5LjEwMTMyVjEwLjMwMjFIMjIuMjAwNVY5LjgyNTA3WiIgZmlsbD0iI0U3MUUwMCIvPgo8cGF0aCBpZD0iVmVjdG9yXzkiIGQ9Ik04LjYzODk2IDkuODI1MDdIOC4xODY3N1YxMC4zMDIxSDguNjM4OTZWOS44MjUwN1oiIGZpbGw9IiNFNzFFMDAiLz4KPHBhdGggaWQ9IlZlY3Rvcl8xMCIgZD0iTTguNjUxMzEgMTAuNjgwOEg4LjE3NDMyVjExLjI5NjFIOC42NTEzMVYxMC42ODA4WiIgZmlsbD0iI0U3MUUwMCIvPgo8L2c+CjwvZz4KPC9nPgo8L3N2Zz4K" alt="">
+    </div>
+        </div>
+
+        <div class="fare-price">
+          <span class="fare-cop">COP</span>
+          <span class="fare-amount p-basic">—</span>
+        </div>
+      </div>
+
+      <ul class="fare-features">
+        <li><img src="assets/svg/personalItemLowest-XS.svg" class="doto"></img>1 artículo personal (bolso)</li>
+        <li><img src="assets/svg/mileageAcrual-M.svg" class="doto"></img>Acumula 3 LifeMiles por cada USD</li>
+        <li><img src="assets/svg/simbolo-x.png" class="doto" style="width: 11px; "></img>No incluye servicios adicionales</li>
+      </ul>
+
+      <div class="fare-cta">
+    <button class="price-pill price-basic fare-select" data-value="XS" type="button" aria-label="Seleccionar tarifa Basic">
+      <span class="label">COP</span>
+      <span class="amount" id="btn-price-basic">52.800</span>
+    </button>
+    <div class="per-passenger">Precio por pasajero</div>
+  </div>
+    </article>
+
+    <!-- CLASSIC -->
+    <article class="fare-card fare-classic">
+     <div class="embebido-recom">
+      
+      <span class="reco-chip">Recomendada</span>
+
+    </div>
+      <div class="card-head">
+        <div class="fare-name">Classic
+       <div class="fare-icons-classic" aria-hidden="true"> 
+      <img class="icon-classic" style="margin-left: 1rem;" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAiIGhlaWdodD0iMzEiIHZpZXdCb3g9IjAgMCA4MCAzMSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEwLjAwMDYgMTAuNTJDOC4yMzgzMSAxMC41MiA2LjkwODQ1IDExLjEyMjMgNi45MDg0NSAxMS45MjA1QzYuOTA4NDUgMTIuNzE4NiA4LjIzNzY3IDEzLjMyMDkgMTAuMDAwNiAxMy4zMjA5QzExLjc2MzYgMTMuMzIwOSAxMy4wOTI4IDEyLjcxODYgMTMuMDkyOCAxMS45MjA1QzEzLjA5MjggMTEuMTIyMyAxMS43NjM2IDEwLjUyIDEwLjAwMDYgMTAuNTJaTTEwLjAwMDYgMTEuMjg1MUMxMS4xNDAzIDExLjI4NTEgMTEuODY3OSAxMS42NjE2IDExLjg2NzkgMTEuOTIwNUMxMS44Njc5IDEyLjE3OTMgMTEuMTQwMyAxMi41NTU4IDEwLjAwMDYgMTIuNTU1OEM4Ljg2MDk0IDEyLjU1NTggOC4xMzMzNyAxMi4xNzkzIDguMTMzMzcgMTEuOTIwNUM4LjEzMzM3IDExLjY2MTYgOC44NjA5NCAxMS4yODUxIDEwLjAwMDYgMTEuMjg1MVoiIGZpbGw9IiMxQjFCMUIiLz4KPHBhdGggZD0iTTE5LjM0NCAyMi43NTI3QzE5LjE4OTUgMjIuNTgyOCAxOC45NjY5IDIyLjQ4NTUgMTguNzMyMiAyMi40ODU1SDEuMjY5MThDMS4wMzQ0OSAyMi40ODU1IDAuODExODk4IDIyLjU4MjggMC42NTczNTMgMjIuNzUyN0MwLjUwOTE2NyAyMi45MTU1IDAuNDM5MjA4IDIzLjEyNDEgMC40NjAxOTUgMjMuMzM5N0wwLjg3MDQxIDI3LjU3NkMwLjkwOTg0MSAyNy45ODA1IDEuMjU3MDkgMjguMjg1MSAxLjY3ODc1IDI4LjI4NTFIMTguMzIxNEMxOC43NDMgMjguMjg1MSAxOS4wOTA5IDI3Ljk4MDUgMTkuMTI5NyAyNy41NzZMMTkuNTM5OSAyMy4zMzk3QzE5LjU2MDkgMjMuMTI0MSAxOS40OTA5IDIyLjkxNTUgMTkuMzQyOCAyMi43NTI3SDE5LjM0NFoiIGZpbGw9IiMxQjFCMUIiLz4KPHBhdGggZD0iTTEwLjAwMDcgMTEuOTMxM0MxNC40MjIxIDExLjkzMTMgMTguMDExIDE1LjUyMDggMTguMDExIDE5Ljk0MTZWMjcuNzUwM0MxOC4wMTEgMjkuMjc4NiAxNi43NzAyIDMwLjUyIDE1LjI0MTIgMzAuNTJINC43NTk0OEMzLjIzMTIgMzAuNTIgMS45ODk3NSAyOS4yNzkyIDEuOTg5NzUgMjcuNzUwM1YxOS45NDE2QzEuOTg5NzUgMTUuNTIwMiA1LjU3OTI4IDExLjkzMTMgMTAgMTEuOTMxM0gxMC4wMDA3WiIgZmlsbD0iI0I1MDA4MCIvPgo8cGF0aCBkPSJNNS4yNjU1MyAyMi43NzQ5VjI3LjQ4MjVDNS4yNjU1MyAyNy45OTM5IDUuNjE3MjMgMjguNDA5OCA2LjA0OTcgMjguNDA5OEgxNC4yMDc2QzE0LjY0IDI4LjQwOTggMTQuOTkxNyAyNy45OTM5IDE0Ljk5MTcgMjcuNDgyNVYyMi43NzQ5SDUuMjY0ODlINS4yNjU1M1oiIGZpbGw9IiM2OTEwNEYiLz4KPHBhdGggZD0iTTE0LjAwMzIgMjMuNjc5M0g2Ljg2NTQ4VjIzLjk5NzNIMTQuMDAzMlYyMy42NzkzWiIgZmlsbD0iI0Q5RDlEOSIvPgo8cGF0aCBkPSJNNi41NTc4MSAyMy42NzkzSDYuMjU2MzVWMjMuOTk3M0g2LjU1NzgxVjIzLjY3OTNaIiBmaWxsPSIjRDlEOUQ5Ii8+CjxwYXRoIGQ9Ik02LjU2NjA0IDI0LjI1MDRINi4yNDgwNVYyNC42NjA2SDYuNTY2MDRWMjQuMjUwNFoiIGZpbGw9IiNEOUQ5RDkiLz4KPHBhdGggZD0iTTE0LjgwMDQgMTcuMDcwMUg2LjA2NzYzVjE3LjM4ODFIMTQuODAwNFYxNy4wNzAxWiIgZmlsbD0iI0I1MDA4MCIvPgo8cGF0aCBkPSJNNS43NTkyMiAxNy4wNzAxSDUuNDU3NzZWMTcuMzg4MUg1Ljc1OTIyVjE3LjA3MDFaIiBmaWxsPSIjQjUwMDgwIi8+CjxwYXRoIGQ9Ik01Ljc2NzQ2IDE3LjY0MDZINS40NDk0NlYxOC4wNTA4SDUuNzY3NDZWMTcuNjQwNloiIGZpbGw9IiNCNTAwODAiLz4KPHBhdGggZD0iTTMxLjI2MyAxLjMxNDkxSDMwLjUxMzJWOS41ODM3NEgzMS4yNjNWMS4zMTQ5MVoiIGZpbGw9IiNFOUU5RTkiLz4KPHBhdGggZD0iTTM5LjU2NTQgMS4zMTQ5MUgzOC44MTU3VjkuNTgzNzRIMzkuNTY1NFYxLjMxNDkxWiIgZmlsbD0iI0U5RTlFOSIvPgo8cGF0aCBkPSJNMzUuMDM5NyA3LjcyNDU1QzMzLjM4NTMgNy43MjQ1NSAzMi4wODk0IDguMjg4NCAzMi4wODk0IDkuMDA3N0MzMi4wODk0IDkuNzI2OTkgMzMuMzg1MyAxMC4yOTA4IDM1LjAzOTcgMTAuMjkwOEMzNi42OTQxIDEwLjI5MDggMzcuOTkgOS43MjY5OSAzNy45OSA5LjAwNzdDMzcuOTkgOC4yODg0IDM2LjY5NDEgNy43MjQ1NSAzNS4wMzk3IDcuNzI0NTVaTTM1LjAzOTcgOS43MzE4NkMzMy44OTczIDkuNzMxODYgMzMuMTAxMiA5LjM1MDI3IDMzLjEwMTIgOS4wMDc3QzMzLjEwMTIgOC42NjUxMiAzMy44OTczIDguMjgzNTMgMzUuMDM5NyA4LjI4MzUzQzM2LjE4MiA4LjI4MzUzIDM2Ljk3ODEgOC42NjUxMiAzNi45NzgxIDkuMDA3N0MzNi45NzgxIDkuMzUwMjcgMzYuMTgyIDkuNzMxODYgMzUuMDM5NyA5LjczMTg2WiIgZmlsbD0iIzFCMUIxQiIvPgo8cGF0aCBkPSJNNDAuMjI4OCAxLjExMDA4TDQwLjExNjYgMC45MTc0NkMzOS45NzQgMC42NzI0MTIgMzkuNjg2MiAwLjUyMDAyIDM5LjM2NSAwLjUyMDAySDMwLjcxMzRDMzAuMzkyMSAwLjUyMDAyIDMwLjEwMzggMC42NzI0MTIgMjkuOTYxOCAwLjkxNzQ2TDI5Ljg0OTYgMS4xMTA2OUMyOS43ODkzIDEuMjE0OTMgMjkuNzg4NiAxLjMzNDQxIDI5Ljg0ODQgMS40Mzg2NEMyOS45MTg1IDEuNTU5OTUgMzAuMDU4MSAxLjYzNTUzIDMwLjIxMzUgMS42MzU1M0gzOS44NjQ4QzQwLjAxOTcgMS42MzU1MyA0MC4xNTk5IDEuNTU5OTUgNDAuMjMgMS40Mzg2NEM0MC4yODk3IDEuMzM0NDEgNDAuMjg5NyAxLjIxNDkzIDQwLjIyODggMS4xMTA2OVYxLjExMDA4WiIgZmlsbD0iIzFCMUIxQiIvPgo8cGF0aCBkPSJNMjcuMjA1MyAyNi4yMTE2VjI2LjcyQzI3LjIwNTMgMjcuOTIwOCAyOC4xODI1IDI4Ljg5OCAyOS4zODMzIDI4Ljg5OEg0MC42MTc3QzQxLjgxODYgMjguODk4IDQyLjc5NTcgMjcuOTIwOCA0Mi43OTU3IDI2LjcyVjI2LjIxMTZIMjcuMjA1M1oiIGZpbGw9IiMxQjFCMUIiLz4KPHBhdGggZD0iTTQwLjc2NzIgOS4wMTg2MkgyOS4zMTIxQzI4LjE1NTIgOS4wMTg2MiAyNy4yMTcgOS45NTY3NCAyNy4yMTcgMTEuMTEzN1YyNi4zMTg4QzI3LjIxNyAyNi42MTQ1IDI3LjQ1NzIgMjYuODU0NyAyNy43NTI5IDI2Ljg1NDdIMjguNjA4MUMyOC43MDgxIDI2Ljg1NDcgMjguNzg5MSAyNi45MzY5IDI4Ljc4NjcgMjcuMDM2OUwyOC43NzgyIDI3LjQxQzI4Ljc3NTcgMjcuNTIyNyAyOC44MDg2IDI3LjYzMzcgMjguODczMiAyNy43MjYzQzI5LjA1MTIgMjcuOTg0MiAyOS40MjczIDI4LjUyMTggMjkuNjMxNiAyOC43Njk5QzI5LjczMzMgMjguODkzNyAyOS44ODQ1IDI4Ljk2NDQgMzAuMDQ0OCAyOC45NjQ0SDQwLjA2NUM0MC4yMjM0IDI4Ljk2NDQgNDAuMzczNCAyOC44OTQzIDQwLjQ3NTIgMjguNzczNkM0MC42ODU1IDI4LjUyMyA0MS4wNDQ1IDI3Ljk3MTQgNDEuMjA3MyAyNy43MTY2QzQxLjI2MjggMjcuNjMgNDEuMjkyIDI3LjUyODggNDEuMjkxNCAyNy40MjY0TDQxLjI4OTYgMjcuMDMzOUM0MS4yODk2IDI2LjkzNTEgNDEuMzY5NCAyNi44NTQ3IDQxLjQ2ODIgMjYuODU0N0g0Mi4zMjcxQzQyLjYyMjcgMjYuODU0NyA0Mi44NjI5IDI2LjYxNDUgNDIuODYyOSAyNi4zMTg4VjExLjExMzdDNDIuODYyOSA5Ljk1Njc0IDQxLjkyNDggOS4wMTg2MiA0MC43Njc4IDkuMDE4NjJINDAuNzY3MloiIGZpbGw9IiNCNTAwODAiLz4KPHBhdGggZD0iTTI4Ljk1OTcgMTEuNDkyOUMyOC45NTk3IDEwLjkyNDggMjkuNDIwNiAxMC40NjQ1IDI5Ljk4ODEgMTAuNDY0NUg0MC4wOTA1QzQwLjY1ODYgMTAuNDY0NSA0MS4xMTg4IDEwLjkyNTQgNDEuMTE4OCAxMS40OTI5VjExLjgzODVIMjguOTU5N1YxMS40OTI5WiIgZmlsbD0iI0ZDRTRFQyIvPgo8cGF0aCBkPSJNMjguMDg2MiAzMC40ODk1QzI4Ljc1MTggMzAuNDg5NSAyOS4yOTEzIDI5Ljk1IDI5LjI5MTMgMjkuMjg0NEMyOS4yOTEzIDI4LjYxODggMjguNzUxOCAyOC4wNzkzIDI4LjA4NjIgMjguMDc5M0MyNy40MjA3IDI4LjA3OTMgMjYuODgxMSAyOC42MTg4IDI2Ljg4MTEgMjkuMjg0NEMyNi44ODExIDI5Ljk1IDI3LjQyMDcgMzAuNDg5NSAyOC4wODYyIDMwLjQ4OTVaIiBmaWxsPSIjMUIxQjFCIi8+CjxwYXRoIGQ9Ik0yOC4yNjg2IDI5LjEzMkgyNy45MDQxVjI5LjQzNjhIMjguMjY4NlYyOS4xMzJaIiBmaWxsPSIjRDlEOUQ5Ii8+CjxwYXRoIGQ9Ik00MS45MTM2IDMwLjQ4OTZDNDIuNTc5MiAzMC40ODk2IDQzLjExODcgMjkuOTUgNDMuMTE4NyAyOS4yODQ1QzQzLjExODcgMjguNjE4OSA0Mi41NzkyIDI4LjA3OTMgNDEuOTEzNiAyOC4wNzkzQzQxLjI0OCAyOC4wNzkzIDQwLjcwODUgMjguNjE4OSA0MC43MDg1IDI5LjI4NDVDNDAuNzA4NSAyOS45NSA0MS4yNDggMzAuNDg5NiA0MS45MTM2IDMwLjQ4OTZaIiBmaWxsPSIjMUIxQjFCIi8+CjxwYXRoIGQ9Ik00Mi4wOTYgMjkuMTMySDQxLjczMTRWMjkuNDM2OEg0Mi4wOTZWMjkuMTMyWiIgZmlsbD0iI0Q5RDlEOSIvPgo8cGF0aCBkPSJNNDAuMTM4NiAyNy4yMDRDNDAuMTM4NiAyNy43NzIxIDM5LjczNTEgMjguMjMyMyAzOS4yMzcgMjguMjMyM0gzMC44NzYyQzMwLjM3ODEgMjguMjMyMyAyOS45NzQ2IDI3Ljc3MTUgMjkuOTc0NiAyNy4yMDRWMjYuODU4NEg0MC4xMzkyVjI3LjIwNEg0MC4xMzg2WiIgZmlsbD0iIzY5MTA0RiIvPgo8cGF0aCBkPSJNNTUuOTY5NCAyMS4xMjkzSDc0LjAzMDlDNzQuNTk1NyAyMS4xMjkzIDc1LjA1NDIgMjEuNTg3OCA3NS4wNTQyIDIyLjE1MjZWMjYuODkzN0M3NS4wNTQyIDI3LjQ1ODUgNzQuNTk1NyAyNy45MTcgNzQuMDMwOSAyNy45MTdINTUuOTY5NEM1NS40MDQ1IDI3LjkxNyA1NC45NDYgMjcuNDU4NSA1NC45NDYgMjYuODkzN1YyMi4xNTI2QzU0Ljk0NiAyMS41ODc4IDU1LjQwNDUgMjEuMTI5MyA1NS45Njk0IDIxLjEyOTNaIiBmaWxsPSIjMUIxQjFCIi8+CjxwYXRoIGQ9Ik02OC4wNTkgMC45MTIzODRINjEuOTQxM0M2MS4zNjA5IDAuOTEyMzg0IDYwLjg4OTIgMS40MDgxMiA2MC44ODkyIDIuMDE4MDJWMy44NDUzM0M2MC44ODkyIDQuNDU0NjMgNjEuMzYxNSA0Ljk1MDk2IDYxLjk0MTMgNC45NTA5Nkg2OC4wNTlDNjguNjM5NCA0Ljk1MDk2IDY5LjExMTEgNC40NTUyMyA2OS4xMTExIDMuODQ1MzNWMi4wMTgwMkM2OS4xMTExIDEuNDA4NzIgNjguNjM4OCAwLjkxMjM4NCA2OC4wNTkgMC45MTIzODRaTTY4LjEyMjcgMi40MTc2MVYzLjU3NDkzQzY4LjEyMjcgMy45MDI0MSA2Ny44NjkxIDQuMTY4NiA2Ny41NTc4IDQuMTY4Nkg2Mi40NDI1QzYyLjEzMDYgNC4xNjg2IDYxLjg3NzYgMy45MDI0MSA2MS44Nzc2IDMuNTc0OTNWMi40MTc2MUM2MS44Nzc2IDIuMDkwMTMgNjIuMTMxMiAxLjgyMzkzIDYyLjQ0MjUgMS44MjM5M0g2Ny41NTc4QzY3Ljg2OTEgMS44MjM5MyA2OC4xMjI3IDIuMDkwMTMgNjguMTIyNyAyLjQxNzYxWiIgZmlsbD0iIzFCMUIxQiIvPgo8cGF0aCBkPSJNNjcuMjcxNyAwLjY4NDYzMUg2Mi43MzhDNjIuNDY2MiAwLjY4NDYzMSA2Mi4yNDU4IDAuOTA0OTY0IDYyLjI0NTggMS4xNzY3NlYxLjU3ODE1QzYyLjI0NTggMS44NDk5NSA2Mi40NjYyIDIuMDcwMjggNjIuNzM4IDIuMDcwMjhINjcuMjcxN0M2Ny41NDM1IDIuMDcwMjggNjcuNzYzOCAxLjg0OTk1IDY3Ljc2MzggMS41NzgxNVYxLjE3Njc2QzY3Ljc2MzggMC45MDQ5NjQgNjcuNTQzNSAwLjY4NDYzMSA2Ny4yNzE3IDAuNjg0NjMxWiIgZmlsbD0iI0I1MDA4MCIvPgo8cGF0aCBkPSJNNTYuMjc1MiAyNy43NDkzQzU1LjU0MjEgMjcuNzQ5MyA1NC45NDYgMjguMzcwNiA1NC45NDYgMjkuMTM1QzU0Ljk0NiAyOS44OTkzIDU1LjU0MjEgMzAuNTIgNTYuMjc1MiAzMC41MkM1Ny4wMDgzIDMwLjUyIDU3LjYwNDQgMjkuODk4NyA1Ny42MDQ0IDI5LjEzNUM1Ny42MDQ0IDI4LjM3MTIgNTcuMDA4MyAyNy43NDkzIDU2LjI3NTIgMjcuNzQ5M1oiIGZpbGw9IiMxQjFCMUIiLz4KPHBhdGggZD0iTTU2LjQ4MDYgMjguOTg0Mkg1Ni4wNjk2VjI5LjI4NDZINTYuNDgwNlYyOC45ODQyWiIgZmlsbD0iI0Q5RDlEOSIvPgo8cGF0aCBkPSJNNzMuNjEzOCAyNi4yODVINzQuMzY5MUM3NS4wNzI3IDI2LjI4NSA3NS42NDM2IDI1LjY4NTkgNzUuNjQzNiAyNC45NDYyVjQuNzY0MTJDNzUuNjQzNiAzLjczMjk5IDc0Ljg0OCAyLjg5NzE2IDczLjg2NjEgMi44OTcxNkg1Ni4xMzM5QzU1LjE1MjYgMi44OTcxNiA1NC4zNTY0IDMuNzMyOTkgNTQuMzU2NCA0Ljc2NDEyVjI0Ljk0NjhDNTQuMzU2NCAyNS42ODU5IDU0LjkyNzMgMjYuMjg1NiA1NS42MzA5IDI2LjI4NTZINTYuNDYzOEM1Ny4xNzQ2IDI2LjI4NTYgNTcuNTUyNiAyNi4wMDE0IDU3LjczNDYgMjcuMDU0N0M1Ny44NDQ2IDI3LjY5MjMgNTguMzcyMiAyOC4xNTYxIDU4Ljk4ODcgMjguMTU2MUg3MS4wMzQxQzcxLjY0MDQgMjguMTU2MSA3Mi4xNjMyIDI3LjcwNzkgNzIuMjgyOCAyNy4wODM2QzcyLjQ4NTkgMjYuMDI3MiA3Mi44OTU3IDI2LjI4NTYgNzMuNjEzMiAyNi4yODU2TDczLjYxMzggMjYuMjg1WiIgZmlsbD0iI0I1MDA4MCIvPgo8cGF0aCBkPSJNNjIuNDgyOSAyLjg5NzE2VjI4LjE1NTVINjcuNTE3MlYyLjg5NzE2SDYyLjc1MDkiIGZpbGw9IiM2OTEwNEYiLz4KPHBhdGggZD0iTTczLjcyNDkgMjcuNzQ5M0M3Mi45OTE4IDI3Ljc0OTMgNzIuMzk1OCAyOC4zNzA2IDcyLjM5NTggMjkuMTM1QzcyLjM5NTggMjkuODk5MyA3Mi45OTE4IDMwLjUyIDczLjcyNDkgMzAuNTJDNzQuNDU4IDMwLjUyIDc1LjA1NDEgMjkuODk4NyA3NS4wNTQxIDI5LjEzNUM3NS4wNTQxIDI4LjM3MTIgNzQuNDU4IDI3Ljc0OTMgNzMuNzI0OSAyNy43NDkzWiIgZmlsbD0iIzFCMUIxQiIvPgo8cGF0aCBkPSJNNzMuOTMwNSAyOC45ODQySDczLjUxOTVWMjkuMjg0Nkg3My45MzA1VjI4Ljk4NDJaIiBmaWxsPSIjRDlEOUQ5Ii8+CjxwYXRoIGQ9Ik02MS45MDE2IDUuOTQxOEg2MS41MzU2VjYuMzYyNDNINjEuOTAxNlY1Ljk0MThaIiBmaWxsPSIjRDUwNDY5Ii8+CjxwYXRoIGQ9Ik02MC4xNzI4IDUuOTQxODZINTkuODA2OVY2LjM2MjQ5SDYwLjE3MjhWNS45NDE4NloiIGZpbGw9IiNENTA0NjkiLz4KPHBhdGggZD0iTTcwLjE5MzMgNS45NDE3N0g2OS44Mjc0VjYuMzYyNEg3MC4xOTMzVjUuOTQxNzdaIiBmaWxsPSIjRDUwNDY5Ii8+CjxwYXRoIGQ9Ik02OC40NjQ2IDUuOTQxODNINjguMDk4NlY2LjM2MjQ2SDY4LjQ2NDZWNS45NDE4M1oiIGZpbGw9IiNENTA0NjkiLz4KPHBhdGggZD0iTTczLjg2NiAyLjg5NzE2SDU2LjEzMzhDNTYuMDMyOCAyLjg5NzE2IDU1LjkzNDMgMi45MDYxNyA1NS44MzgxIDIuOTIzNkg3NC4xNjExQzc0LjA2NDkgMi45MDY3NyA3My45NjY0IDIuODk3MTYgNzMuODY1NCAyLjg5NzE2SDczLjg2NloiIGZpbGw9IiNCNTAwODAiLz4KPHBhdGggZD0iTTU0LjM2NCA3LjcxNTEyQzU0LjM2NCA4LjA5MTg4IDU0LjY2NjMgOC4zOTc3MyA1NS4wNCA4LjM5NzczSDU2LjAxNTlDNTcuMTE4NSA4LjM5NzczIDU4LjAxMiA3Ljg0NTUxIDU4LjAxMiA2LjA5NjkyVjUuMDM4NzZDNTguMDEyIDQuNTY5NDYgNTguMjUxOCA0LjE4OTEgNTguNTQ3NCA0LjE4OTFINzEuNDUyMUM3MS43NDc4IDQuMTg5MSA3MS45ODc1IDQuNTY5NDYgNzEuOTg3NSA1LjAzODc2VjYuMDk2OTJDNzEuOTg3NSA3Ljg0NTUxIDcyLjg4MSA4LjM5ODMzIDczLjk4MzcgOC4zOTgzM0g3NC45NTk1Qzc1LjMzMjcgOC4zOTgzMyA3NS42MzU1IDguMDkyNDggNzUuNjM1NSA3LjcxNTcyVjQuODA3NDFDNzUuNjM1NSA0LjczNDEgNzUuNjM1NSA0LjY2MTQgNzUuNjM1NSA0LjU4OTg5Qzc1LjU2MSAzLjc0NDQ0IDc0Ljk0ODcgMy4wNjI0MyA3NC4xNjE1IDIuOTI0MjJINTUuODM4NkM1NS4wNTE0IDMuMDYyNDMgNTQuNDM5NyAzLjc0NDQ0IDU0LjM2NDYgNC41ODk4OUM1NC4zNjQ2IDQuNjYxNCA1NC4zNjQ2IDQuNzMzNSA1NC4zNjQ2IDQuODA3NDFWNy43MTU3Mkw1NC4zNjQgNy43MTUxMloiIGZpbGw9IiNFQzQwNzkiLz4KPHBhdGggZD0iTTY2LjAxMTggMTAuNzA1MUg2NC4wNDc1QzYzLjcyNzggMTAuNzA1MSA2My40NjcgMTAuNDQ0OSA2My40NjcgMTAuMTI0N1Y2LjcxODIxQzYzLjQ2NyA2LjM5ODU0IDYzLjcyNzIgNi4xMzc3NiA2NC4wNDc1IDYuMTM3NzZINjYuMDExOEM2Ni4zMzE1IDYuMTM3NzYgNjYuNTkyMyA2LjM5Nzk0IDY2LjU5MjMgNi43MTgyMVYxMC4xMjQ3QzY2LjU5MjMgMTAuNDQ0MyA2Ni4zMzIxIDEwLjcwNTEgNjYuMDExOCAxMC43MDUxWk02NC4wNDc1IDYuMzE4NjJDNjMuODI3IDYuMzE4NjIgNjMuNjQ3MyA2LjQ5ODI5IDYzLjY0NzMgNi43MTg4MlYxMC4xMjUzQzYzLjY0NzMgMTAuMzQ1OCA2My44MjcgMTAuNTI1NSA2NC4wNDc1IDEwLjUyNTVINjYuMDExOEM2Ni4yMzIzIDEwLjUyNTUgNjYuNDEyIDEwLjM0NTggNjYuNDEyIDEwLjEyNTNWNi43MTg4MkM2Ni40MTIgNi40OTgyOSA2Ni4yMzIzIDYuMzE4NjIgNjYuMDExOCA2LjMxODYySDY0LjA0NzVaIiBmaWxsPSIjQjZCNkI2Ii8+CjxwYXRoIGQ9Ik02NS4wMjk5IDAuNTIwMDJDNjQuODY0MSAwLjUyMDAyIDY0LjcyOTUgMC42NTQ2MTkgNjQuNzI5NSAwLjgyMDQ2NFYxLjkyMDA5QzY0LjcyOTUgMi4wNDMyNyA2NC44MDQgMi4xNDkwMyA2NC45MDk4IDIuMTk1M1Y2LjIyODQ3SDY1LjE1MDFWMi4xOTUzQzY1LjI1NTkgMi4xNDkwMyA2NS4zMzA0IDIuMDQzMjcgNjUuMzMwNCAxLjkyMDA5VjAuODIwNDY0QzY1LjMzMDQgMC42NTQ2MTkgNjUuMTk1OCAwLjUyMDAyIDY1LjAyOTkgMC41MjAwMloiIGZpbGw9IiNCNkI2QjYiLz4KPHBhdGggZD0iTTYzLjYxNzkgNi43Nzg5MVYxMC4wNjQ2QzYzLjYxNzkgMTAuMzM1NCA2My44Mzc0IDEwLjU1NDkgNjQuMTA4MiAxMC41NTQ5SDY1Ljk1MThDNjYuMjIyNiAxMC41NTQ5IDY2LjQ0MjEgMTAuMzM1NCA2Ni40NDIxIDEwLjA2NDZWNi43Nzg5MUM2Ni40NDIxIDYuNTA4MTEgNjYuMjIyNiA2LjI4ODU5IDY1Ljk1MTggNi4yODg1OUg2NC4xMDgyQzYzLjgzNzQgNi4yODg1OSA2My42MTc5IDYuNTA4MTEgNjMuNjE3OSA2Ljc3ODkxWiIgZmlsbD0iI0U5RTlFOSIvPgo8cGF0aCBkPSJNNjUuNzgxNSA3LjA2OTY3SDY0LjI3OTNWNy4yNDk5NEg2NS43ODE1VjcuMDY5NjdaIiBmaWxsPSIjQjZCNkI2Ii8+CjxwYXRoIGQ9Ik02NS43ODE1IDcuOTEwOTJINjQuMjc5M1Y4LjA5MTE5SDY1Ljc4MTVWNy45MTA5MloiIGZpbGw9IiNCNkI2QjYiLz4KPHBhdGggZD0iTTY1Ljc4MTUgOC43NTIyM0g2NC4yNzkzVjguOTMyNDlINjUuNzgxNVY4Ljc1MjIzWiIgZmlsbD0iI0I2QjZCNiIvPgo8cGF0aCBkPSJNNjUuNzgxNSA5LjU5MzQ0SDY0LjI3OTNWOS43NzM3MUg2NS43ODE1VjkuNTkzNDRaIiBmaWxsPSIjQjZCNkI2Ii8+Cjwvc3ZnPgo=" alt="">
+    </div>
+        </div>
+        <div class="fare-price">
+          <span class="fare-cop">COP</span>
+          <span class="fare-amount p-classic">—</span>
+        </div>
+      </div>
+
+      <ul class="fare-features">
+        <li><img src="assets/svg/personalItemLowest-classic.svg" class="doto"></img>1 artículo personal (bolso)</li>
+        <li><img src="assets/svg/maleta-classic.png" class="doto"></img>1 equipaje de mano (10 kg)</li>
+        <li><img src="assets/svg/classic-maleta.svg" class="doto"></img>1 equipaje de bodega (23 kg)</li>
+        <li><img src="assets/svg/airportCheckin-classic.svg" class="doto"></img>Check-in en aeropuerto</li>
+        <li><img src="assets/svg/standardSeat-classic.svg" class="doto"></img>Asiento Economy incluido</li>
+        <li><img src="assets/svg/mileageAcrual-classic.svg" class="doto"></img>Acumula 6 LifeMiles por cada USD</li>
+         <li><img src="assets/svg/dolar.png" class="doto" style="width: 14px;"></img>Menu a bordo</li>
+        <li><img src="assets/svg/dolar.png" class="doto" style="width: 14px;"></img>Cambios (antes del vuelo)</li>
+        <li><img src="assets/svg/simbolo-x.png" class="doto" style="width: 11px;"></img>Reembolso</li>
+      </ul>
+
+      <div class="fare-cta">
+    <button class="price-pill price-classic fare-select" data-value="S" type="button" aria-label="Seleccionar tarifa Classic">
+      <span class="label">COP</span>
+      <span class="amount" id="btn-price-classic">190.000</span>
+    </button>
+    <div class="per-passenger">Precio por pasajero</div>
+  </div>
+    </article>
+
+    <!-- FLEX -->
+    <article class="fare-card fare-flex">
+      <div class="card-head">
+        <div class="fare-name" style="display: flex;
+  align-items: center;
+  gap: 5rem;">Flex
+<div class="fare-iconss fare-icons-flex" aria-hidden="true">
+        <!-- Puedes usar 1 SVG con 3 maletas o 3 SVG separados -->
+        <img class="fare-icon" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTEyIiBoZWlnaHQ9IjMxIiB2aWV3Qm94PSIwIDAgMTEyIDMxIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cGF0aCBkPSJNMTAuMDAwNiAxMC4wNEM4LjIzODMxIDEwLjA0IDYuOTA4NDUgMTAuNjQyMyA2LjkwODQ1IDExLjQ0MDVDNi45MDg0NSAxMi4yMzg3IDguMjM3NjcgMTIuODQwOSAxMC4wMDA2IDEyLjg0MDlDMTEuNzYzNiAxMi44NDA5IDEzLjA5MjggMTIuMjM4NyAxMy4wOTI4IDExLjQ0MDVDMTMuMDkyOCAxMC42NDIzIDExLjc2MzYgMTAuMDQgMTAuMDAwNiAxMC4wNFpNMTAuMDAwNiAxMC44MDUxQzExLjE0MDMgMTAuODA1MSAxMS44Njc5IDExLjE4MTYgMTEuODY3OSAxMS40NDA1QzExLjg2NzkgMTEuNjk5MyAxMS4xNDAzIDEyLjA3NTggMTAuMDAwNiAxMi4wNzU4QzguODYwOTQgMTIuMDc1OCA4LjEzMzM3IDExLjY5OTMgOC4xMzMzNyAxMS40NDA1QzguMTMzMzcgMTEuMTgxNiA4Ljg2MDk0IDEwLjgwNTEgMTAuMDAwNiAxMC44MDUxWiIgZmlsbD0iIzFCMUIxQiIvPgo8cGF0aCBkPSJNMTkuMzQ0IDIyLjI3MjdDMTkuMTg5NSAyMi4xMDI5IDE4Ljk2NjkgMjIuMDA1NiAxOC43MzIyIDIyLjAwNTZIMS4yNjkxOEMxLjAzNDQ5IDIyLjAwNTYgMC44MTE4OTggMjIuMTAyOSAwLjY1NzM1MyAyMi4yNzI3QzAuNTA5MTY3IDIyLjQzNTUgMC40MzkyMDggMjIuNjQ0MSAwLjQ2MDE5NSAyMi44NTk3TDAuODcwNDEgMjcuMDk2QzAuOTA5ODQxIDI3LjUwMDUgMS4yNTcwOSAyNy44MDUyIDEuNjc4NzUgMjcuODA1MkgxOC4zMjE0QzE4Ljc0MyAyNy44MDUyIDE5LjA5MDkgMjcuNTAwNSAxOS4xMjk3IDI3LjA5NkwxOS41Mzk5IDIyLjg1OTdDMTkuNTYwOSAyMi42NDQxIDE5LjQ5MDkgMjIuNDM1NSAxOS4zNDI4IDIyLjI3MjdIMTkuMzQ0WiIgZmlsbD0iIzFCMUIxQiIvPgo8cGF0aCBkPSJNMTAuMDAwNyAxMS40NTEzQzE0LjQyMjEgMTEuNDUxMyAxOC4wMTEgMTUuMDQwOCAxOC4wMTEgMTkuNDYxNlYyNy4yNzAzQzE4LjAxMSAyOC43OTg2IDE2Ljc3MDIgMzAuMDQgMTUuMjQxMiAzMC4wNEg0Ljc1OTQ4QzMuMjMxMiAzMC4wNCAxLjk4OTc1IDI4Ljc5OTIgMS45ODk3NSAyNy4yNzAzVjE5LjQ2MTZDMS45ODk3NSAxNS4wNDAyIDUuNTc5MjggMTEuNDUxMyAxMCAxMS40NTEzSDEwLjAwMDdaIiBmaWxsPSIjRUY1QjA2Ii8+CjxwYXRoIGQ9Ik01LjI2NTUzIDIyLjI5NVYyNy4wMDI2QzUuMjY1NTMgMjcuNTEzOSA1LjYxNzIzIDI3LjkyOTggNi4wNDk3IDI3LjkyOThIMTQuMjA3NkMxNC42NCAyNy45Mjk4IDE0Ljk5MTcgMjcuNTEzOSAxNC45OTE3IDI3LjAwMjZWMjIuMjk1SDUuMjY0ODlINS4yNjU1M1oiIGZpbGw9IiNDRjREMDQiLz4KPHBhdGggZD0iTTE0LjAwMzIgMjMuMTk5M0g2Ljg2NTQ4VjIzLjUxNzNIMTQuMDAzMlYyMy4xOTkzWiIgZmlsbD0iI0Q5RDlEOSIvPgo8cGF0aCBkPSJNNi41NTc4MSAyMy4xOTkzSDYuMjU2MzVWMjMuNTE3M0g2LjU1NzgxVjIzLjE5OTNaIiBmaWxsPSIjRDlEOUQ5Ii8+CjxwYXRoIGQ9Ik02LjU2NjA0IDIzLjc3MDVINi4yNDgwNVYyNC4xODA3SDYuNTY2MDRWMjMuNzcwNVoiIGZpbGw9IiNEOUQ5RDkiLz4KPHBhdGggZD0iTTE0LjgwMDQgMTYuNTkwMUg2LjA2NzYzVjE2LjkwODFIMTQuODAwNFYxNi41OTAxWiIgZmlsbD0iI0VGNUIwNiIvPgo8cGF0aCBkPSJNNS43NTkyMiAxNi41OTAxSDUuNDU3NzZWMTYuOTA4MUg1Ljc1OTIyVjE2LjU5MDFaIiBmaWxsPSIjRUY1QjA2Ii8+CjxwYXRoIGQ9Ik01Ljc2NzQ2IDE3LjE2MDZINS40NDk0NlYxNy41NzA4SDUuNzY3NDZWMTcuMTYwNloiIGZpbGw9IiNFRjVCMDYiLz4KPHBhdGggZD0iTTMxLjI2MyAwLjgzNDk0NkgzMC41MTMyVjkuMTAzNzdIMzEuMjYzVjAuODM0OTQ2WiIgZmlsbD0iI0U5RTlFOSIvPgo8cGF0aCBkPSJNMzkuNTY1NCAwLjgzNDkzSDM4LjgxNTdWOS4xMDM3NkgzOS41NjU0VjAuODM0OTNaIiBmaWxsPSIjRTlFOUU5Ii8+CjxwYXRoIGQ9Ik0zNS4wMzk3IDcuMjQ0NTVDMzMuMzg1MyA3LjI0NDU1IDMyLjA4OTQgNy44MDg0MSAzMi4wODk0IDguNTI3N0MzMi4wODk0IDkuMjQ2OTkgMzMuMzg1MyA5LjgxMDg1IDM1LjAzOTcgOS44MTA4NUMzNi42OTQxIDkuODEwODUgMzcuOTkgOS4yNDY5OSAzNy45OSA4LjUyNzdDMzcuOTkgNy44MDg0MSAzNi42OTQxIDcuMjQ0NTUgMzUuMDM5NyA3LjI0NDU1Wk0zNS4wMzk3IDkuMjUxODdDMzMuODk3MyA5LjI1MTg3IDMzLjEwMTIgOC44NzAyOCAzMy4xMDEyIDguNTI3N0MzMy4xMDEyIDguMTg1MTIgMzMuODk3MyA3LjgwMzUzIDM1LjAzOTcgNy44MDM1M0MzNi4xODIgNy44MDM1MyAzNi45NzgxIDguMTg1MTIgMzYuOTc4MSA4LjUyNzdDMzYuOTc4MSA4Ljg3MDI4IDM2LjE4MiA5LjI1MTg3IDM1LjAzOTcgOS4yNTE4N1oiIGZpbGw9IiMxQjFCMUIiLz4KPHBhdGggZD0iTTQwLjIyODggMC42MzAxMDRMNDAuMTE2NiAwLjQzNzQ3OUMzOS45NzQgMC4xOTI0MzIgMzkuNjg2MiAwLjA0MDAzOTEgMzkuMzY1IDAuMDQwMDM5MUgzMC43MTM0QzMwLjM5MjEgMC4wNDAwMzkxIDMwLjEwMzggMC4xOTI0MzIgMjkuOTYxOCAwLjQzNzQ3OUwyOS44NDk2IDAuNjMwNzEzQzI5Ljc4OTMgMC43MzQ5NSAyOS43ODg2IDAuODU0NDI2IDI5Ljg0ODQgMC45NTg2NjNDMjkuOTE4NSAxLjA3OTk3IDMwLjA1ODEgMS4xNTU1NSAzMC4yMTM1IDEuMTU1NTVIMzkuODY0OEM0MC4wMTk3IDEuMTU1NTUgNDAuMTU5OSAxLjA3OTk3IDQwLjIzIDAuOTU4NjYzQzQwLjI4OTcgMC44NTQ0MjYgNDAuMjg5NyAwLjczNDk1IDQwLjIyODggMC42MzA3MTNWMC42MzAxMDRaIiBmaWxsPSIjMUIxQjFCIi8+CjxwYXRoIGQ9Ik0yNy4yMDUzIDI1LjczMTZWMjYuMjRDMjcuMjA1MyAyNy40NDA4IDI4LjE4MjUgMjguNDE4IDI5LjM4MzMgMjguNDE4SDQwLjYxNzdDNDEuODE4NiAyOC40MTggNDIuNzk1NyAyNy40NDA4IDQyLjc5NTcgMjYuMjRWMjUuNzMxNkgyNy4yMDUzWiIgZmlsbD0iIzFCMUIxQiIvPgo8cGF0aCBkPSJNNDAuNzY3MiA4LjUzODY0SDI5LjMxMjFDMjguMTU1MiA4LjUzODY0IDI3LjIxNyA5LjQ3Njc2IDI3LjIxNyAxMC42MzM3VjI1LjgzODlDMjcuMjE3IDI2LjEzNDUgMjcuNDU3MiAyNi4zNzQ3IDI3Ljc1MjkgMjYuMzc0N0gyOC42MDgxQzI4LjcwODEgMjYuMzc0NyAyOC43ODkxIDI2LjQ1NyAyOC43ODY3IDI2LjU1NjlMMjguNzc4MiAyNi45M0MyOC43NzU3IDI3LjA0MjggMjguODA4NiAyNy4xNTM3IDI4Ljg3MzIgMjcuMjQ2NEMyOS4wNTEyIDI3LjUwNDIgMjkuNDI3MyAyOC4wNDE4IDI5LjYzMTYgMjguMjg5OUMyOS43MzMzIDI4LjQxMzcgMjkuODg0NSAyOC40ODQ0IDMwLjA0NDggMjguNDg0NEg0MC4wNjVDNDAuMjIzNCAyOC40ODQ0IDQwLjM3MzQgMjguNDE0MyA0MC40NzUyIDI4LjI5MzZDNDAuNjg1NSAyOC4wNDMxIDQxLjA0NDUgMjcuNDkxNCA0MS4yMDczIDI3LjIzNjZDNDEuMjYyOCAyNy4xNSA0MS4yOTIgMjcuMDQ4OSA0MS4yOTE0IDI2Ljk0NjVMNDEuMjg5NiAyNi41NTM5QzQxLjI4OTYgMjYuNDU1MSA0MS4zNjk0IDI2LjM3NDcgNDEuNDY4MiAyNi4zNzQ3SDQyLjMyNzFDNDIuNjIyNyAyNi4zNzQ3IDQyLjg2MjkgMjYuMTM0NSA0Mi44NjI5IDI1LjgzODlWMTAuNjMzN0M0Mi44NjI5IDkuNDc2NzYgNDEuOTI0OCA4LjUzODY0IDQwLjc2NzggOC41Mzg2NEg0MC43NjcyWiIgZmlsbD0iI0ZGNUMwMCIvPgo8cGF0aCBkPSJNMjguOTU5NyAxMS4wMTI5QzI4Ljk1OTcgMTAuNDQ0OCAyOS40MjA2IDkuOTg0NTYgMjkuOTg4MSA5Ljk4NDU2SDQwLjA5MDVDNDAuNjU4NiA5Ljk4NDU2IDQxLjExODggMTAuNDQ1NCA0MS4xMTg4IDExLjAxMjlWMTEuMzU4NUgyOC45NTk3VjExLjAxMjlaIiBmaWxsPSIjRkZGM0UwIi8+CjxwYXRoIGQ9Ik0yOC4wODYyIDMwLjAwOTVDMjguNzUxOCAzMC4wMDk1IDI5LjI5MTMgMjkuNDcgMjkuMjkxMyAyOC44MDQ0QzI5LjI5MTMgMjguMTM4OSAyOC43NTE4IDI3LjU5OTMgMjguMDg2MiAyNy41OTkzQzI3LjQyMDcgMjcuNTk5MyAyNi44ODExIDI4LjEzODkgMjYuODgxMSAyOC44MDQ0QzI2Ljg4MTEgMjkuNDcgMjcuNDIwNyAzMC4wMDk1IDI4LjA4NjIgMzAuMDA5NVoiIGZpbGw9IiMxQjFCMUIiLz4KPHBhdGggZD0iTTI4LjI2ODYgMjguNjUySDI3LjkwNDFWMjguOTU2OEgyOC4yNjg2VjI4LjY1MloiIGZpbGw9IiNEOUQ5RDkiLz4KPHBhdGggZD0iTTQxLjkxMzYgMzAuMDA5NkM0Mi41NzkyIDMwLjAwOTYgNDMuMTE4NyAyOS40NzAxIDQzLjExODcgMjguODA0NUM0My4xMTg3IDI4LjEzODkgNDIuNTc5MiAyNy41OTk0IDQxLjkxMzYgMjcuNTk5NEM0MS4yNDggMjcuNTk5NCA0MC43MDg1IDI4LjEzODkgNDAuNzA4NSAyOC44MDQ1QzQwLjcwODUgMjkuNDcwMSA0MS4yNDggMzAuMDA5NiA0MS45MTM2IDMwLjAwOTZaIiBmaWxsPSIjMUIxQjFCIi8+CjxwYXRoIGQ9Ik00Mi4wOTYgMjguNjUyMUg0MS43MzE0VjI4Ljk1NjlINDIuMDk2VjI4LjY1MjFaIiBmaWxsPSIjRDlEOUQ5Ii8+CjxwYXRoIGQ9Ik00MC4xMzg2IDI2LjcyNEM0MC4xMzg2IDI3LjI5MjEgMzkuNzM1MSAyNy43NTI0IDM5LjIzNyAyNy43NTI0SDMwLjg3NjJDMzAuMzc4MSAyNy43NTI0IDI5Ljk3NDYgMjcuMjkxNSAyOS45NzQ2IDI2LjcyNFYyNi4zNzg0SDQwLjEzOTJWMjYuNzI0SDQwLjEzODZaIiBmaWxsPSIjRTI1NTA2Ii8+CjxwYXRoIGQ9Ik01NS45Njk0IDIwLjY0OTNINzQuMDMwOUM3NC41OTU3IDIwLjY0OTMgNzUuMDU0MiAyMS4xMDc4IDc1LjA1NDIgMjEuNjcyN1YyNi40MTM3Qzc1LjA1NDIgMjYuOTc4NSA3NC41OTU3IDI3LjQzNyA3NC4wMzA5IDI3LjQzN0g1NS45Njk0QzU1LjQwNDUgMjcuNDM3IDU0Ljk0NiAyNi45Nzg1IDU0Ljk0NiAyNi40MTM3VjIxLjY3MjdDNTQuOTQ2IDIxLjEwNzggNTUuNDA0NSAyMC42NDkzIDU1Ljk2OTQgMjAuNjQ5M1oiIGZpbGw9IiMxQjFCMUIiLz4KPHBhdGggZD0iTTY4LjA1OSAwLjQzMjQxOUg2MS45NDEzQzYxLjM2MDkgMC40MzI0MTkgNjAuODg5MiAwLjkyODE1MiA2MC44ODkyIDEuNTM4MDZWMy4zNjUzNkM2MC44ODkyIDMuOTc0NjYgNjEuMzYxNSA0LjQ3MSA2MS45NDEzIDQuNDcxSDY4LjA1OUM2OC42Mzk0IDQuNDcxIDY5LjExMTEgMy45NzUyNiA2OS4xMTExIDMuMzY1MzZWMS41MzgwNkM2OS4xMTExIDAuOTI4NzUzIDY4LjYzODggMC40MzI0MTkgNjguMDU5IDAuNDMyNDE5Wk02OC4xMjI3IDEuOTM3NjVWMy4wOTQ5NkM2OC4xMjI3IDMuNDIyNDUgNjcuODY5MSAzLjY4ODY0IDY3LjU1NzggMy42ODg2NEg2Mi40NDI1QzYyLjEzMDYgMy42ODg2NCA2MS44Nzc2IDMuNDIyNDUgNjEuODc3NiAzLjA5NDk2VjEuOTM3NjVDNjEuODc3NiAxLjYxMDE2IDYyLjEzMTIgMS4zNDM5NyA2Mi40NDI1IDEuMzQzOTdINjcuNTU3OEM2Ny44NjkxIDEuMzQzOTcgNjguMTIyNyAxLjYxMDE2IDY4LjEyMjcgMS45Mzc2NVoiIGZpbGw9IiMxQjFCMUIiLz4KPHBhdGggZD0iTTY3LjI3MTcgMC4yMDQ2NjZINjIuNzM4QzYyLjQ2NjIgMC4yMDQ2NjYgNjIuMjQ1OCAwLjQyNDk5OSA2Mi4yNDU4IDAuNjk2Nzk0VjEuMDk4MTlDNjIuMjQ1OCAxLjM2OTk4IDYyLjQ2NjIgMS41OTAzMiA2Mi43MzggMS41OTAzMkg2Ny4yNzE3QzY3LjU0MzUgMS41OTAzMiA2Ny43NjM4IDEuMzY5OTggNjcuNzYzOCAxLjA5ODE5VjAuNjk2Nzk0QzY3Ljc2MzggMC40MjQ5OTkgNjcuNTQzNSAwLjIwNDY2NiA2Ny4yNzE3IDAuMjA0NjY2WiIgZmlsbD0iI0ZGNUMwMCIvPgo8cGF0aCBkPSJNNTYuMjc1MiAyNy4yNjk0QzU1LjU0MjEgMjcuMjY5NCA1NC45NDYgMjcuODkwNyA1NC45NDYgMjguNjU1QzU0Ljk0NiAyOS40MTkzIDU1LjU0MjEgMzAuMDQwMSA1Ni4yNzUyIDMwLjA0MDFDNTcuMDA4MyAzMC4wNDAxIDU3LjYwNDQgMjkuNDE4NyA1Ny42MDQ0IDI4LjY1NUM1Ny42MDQ0IDI3Ljg5MTMgNTcuMDA4MyAyNy4yNjk0IDU2LjI3NTIgMjcuMjY5NFoiIGZpbGw9IiMxQjFCMUIiLz4KPHBhdGggZD0iTTU2LjQ4MDYgMjguNTA0Mkg1Ni4wNjk2VjI4LjgwNDZINTYuNDgwNlYyOC41MDQyWiIgZmlsbD0iI0Q5RDlEOSIvPgo8cGF0aCBkPSJNNzMuNjEzOCAyNS44MDVINzQuMzY5MUM3NS4wNzI3IDI1LjgwNSA3NS42NDM2IDI1LjIwNTkgNzUuNjQzNiAyNC40NjYyVjQuMjg0MTJDNzUuNjQzNiAzLjI1MyA3NC44NDggMi40MTcxNiA3My44NjYxIDIuNDE3MTZINTYuMTMzOUM1NS4xNTI2IDIuNDE3MTYgNTQuMzU2NCAzLjI1MyA1NC4zNTY0IDQuMjg0MTJWMjQuNDY2OEM1NC4zNTY0IDI1LjIwNTkgNTQuOTI3MyAyNS44MDU2IDU1LjYzMDkgMjUuODA1Nkg1Ni40NjM4QzU3LjE3NDYgMjUuODA1NiA1Ny41NTI2IDI1LjUyMTQgNTcuNzM0NiAyNi41NzQ3QzU3Ljg0NDYgMjcuMjEyMyA1OC4zNzIyIDI3LjY3NjIgNTguOTg4NyAyNy42NzYySDcxLjAzNDFDNzEuNjQwNCAyNy42NzYyIDcyLjE2MzIgMjcuMjI3OSA3Mi4yODI4IDI2LjYwMzZDNzIuNDg1OSAyNS41NDcyIDcyLjg5NTcgMjUuODA1NiA3My42MTMyIDI1LjgwNTZMNzMuNjEzOCAyNS44MDVaIiBmaWxsPSIjRkY1QzAwIi8+CjxwYXRoIGQ9Ik02Mi40ODI5IDIuNDE3MTZWMjcuNjc1Nkg2Ny41MTcyVjIuNDE3MTZINjIuNzUwOSIgZmlsbD0iI0UyNTUwNiIvPgo8cGF0aCBkPSJNNzMuNzI0OSAyNy4yNjk0QzcyLjk5MTggMjcuMjY5NCA3Mi4zOTU4IDI3Ljg5MDcgNzIuMzk1OCAyOC42NTVDNzIuMzk1OCAyOS40MTkzIDcyLjk5MTggMzAuMDQwMSA3My43MjQ5IDMwLjA0MDFDNzQuNDU4IDMwLjA0MDEgNzUuMDU0MSAyOS40MTg3IDc1LjA1NDEgMjguNjU1Qzc1LjA1NDEgMjcuODkxMyA3NC40NTggMjcuMjY5NCA3My43MjQ5IDI3LjI2OTRaIiBmaWxsPSIjMUIxQjFCIi8+CjxwYXRoIGQ9Ik03My45MzA1IDI4LjUwNDJINzMuNTE5NVYyOC44MDQ2SDczLjkzMDVWMjguNTA0MloiIGZpbGw9IiNEOUQ5RDkiLz4KPHBhdGggZD0iTTYxLjkwMTYgNS40NjE4NEg2MS41MzU2VjUuODgyNDZINjEuOTAxNlY1LjQ2MTg0WiIgZmlsbD0iI0UyNTUwNiIvPgo8cGF0aCBkPSJNNjAuMTcyOCA1LjQ2MTg4SDU5LjgwNjlWNS44ODI1MUg2MC4xNzI4VjUuNDYxODhaIiBmaWxsPSIjRTI1NTA2Ii8+CjxwYXRoIGQ9Ik03MC4xOTMzIDUuNDYxODJINjkuODI3NFY1Ljg4MjQ1SDcwLjE5MzNWNS40NjE4MloiIGZpbGw9IiNFMjU1MDYiLz4KPHBhdGggZD0iTTY4LjQ2NDYgNS40NjE4N0g2OC4wOTg2VjUuODgyNDlINjguNDY0NlY1LjQ2MTg3WiIgZmlsbD0iI0UyNTUwNiIvPgo8cGF0aCBkPSJNNzMuODY2IDIuNDE3MTlINTYuMTMzOEM1Ni4wMzI4IDIuNDE3MTkgNTUuOTM0MyAyLjQyNjIgNTUuODM4MSAyLjQ0MzYzSDc0LjE2MTFDNzQuMDY0OSAyLjQyNjggNzMuOTY2NCAyLjQxNzE5IDczLjg2NTQgMi40MTcxOUg3My44NjZaIiBmaWxsPSIjRkY1QzAwIi8+CjxwYXRoIGQ9Ik01NC4zNjQgNy4yMzUxNEM1NC4zNjQgNy42MTE4OSA1NC42NjYzIDcuOTE3NzUgNTUuMDQgNy45MTc3NUg1Ni4wMTU5QzU3LjExODUgNy45MTc3NSA1OC4wMTIgNy4zNjU1MyA1OC4wMTIgNS42MTY5NFY0LjU1ODc3QzU4LjAxMiA0LjA4OTQ4IDU4LjI1MTggMy43MDkxMiA1OC41NDc0IDMuNzA5MTJINzEuNDUyMUM3MS43NDc4IDMuNzA5MTIgNzEuOTg3NSA0LjA4OTQ4IDcxLjk4NzUgNC41NTg3N1Y1LjYxNjk0QzcxLjk4NzUgNy4zNjU1MyA3Mi44ODEgNy45MTgzNSA3My45ODM3IDcuOTE4MzVINzQuOTU5NUM3NS4zMzI3IDcuOTE4MzUgNzUuNjM1NSA3LjYxMjUgNzUuNjM1NSA3LjIzNTc0VjQuMzI3NDNDNzUuNjM1NSA0LjI1NDEyIDc1LjYzNTUgNC4xODE0MiA3NS42MzU1IDQuMTA5OTFDNzUuNTYxIDMuMjY0NDYgNzQuOTQ4NyAyLjU4MjQ1IDc0LjE2MTUgMi40NDQyNEg1NS44Mzg2QzU1LjA1MTQgMi41ODI0NSA1NC40Mzk3IDMuMjY0NDYgNTQuMzY0NiA0LjEwOTkxQzU0LjM2NDYgNC4xODE0MiA1NC4zNjQ2IDQuMjUzNTIgNTQuMzY0NiA0LjMyNzQzVjcuMjM1NzRMNTQuMzY0IDcuMjM1MTRaIiBmaWxsPSIjRkZFQ0I3Ii8+CjxwYXRoIGQ9Ik02Ni4wMTE4IDEwLjIyNTFINjQuMDQ3NUM2My43Mjc4IDEwLjIyNTEgNjMuNDY3IDkuOTY0OTQgNjMuNDY3IDkuNjQ0NjZWNi4yMzgyMkM2My40NjcgNS45MTg1NSA2My43MjcyIDUuNjU3NzYgNjQuMDQ3NSA1LjY1Nzc2SDY2LjAxMThDNjYuMzMxNSA1LjY1Nzc2IDY2LjU5MjMgNS45MTc5NSA2Ni41OTIzIDYuMjM4MjJWOS42NDQ2NkM2Ni41OTIzIDkuOTY0MzQgNjYuMzMyMSAxMC4yMjUxIDY2LjAxMTggMTAuMjI1MVpNNjQuMDQ3NSA1LjgzODYzQzYzLjgyNyA1LjgzODYzIDYzLjY0NzMgNi4wMTgyOSA2My42NDczIDYuMjM4ODJWOS42NDUyNkM2My42NDczIDkuODY1NzkgNjMuODI3IDEwLjA0NTUgNjQuMDQ3NSAxMC4wNDU1SDY2LjAxMThDNjYuMjMyMyAxMC4wNDU1IDY2LjQxMiA5Ljg2NTc5IDY2LjQxMiA5LjY0NTI2VjYuMjM4ODJDNjYuNDEyIDYuMDE4MjkgNjYuMjMyMyA1LjgzODYzIDY2LjAxMTggNS44Mzg2M0g2NC4wNDc1WiIgZmlsbD0iI0I2QjZCNiIvPgo8cGF0aCBkPSJNNjUuMDI5OSAwLjA0MDAzOTFDNjQuODY0MSAwLjA0MDAzOTEgNjQuNzI5NSAwLjE3NDYzOCA2NC43Mjk1IDAuMzQwNDg0VjEuNDQwMTFDNjQuNzI5NSAxLjU2MzI5IDY0LjgwNCAxLjY2OTA1IDY0LjkwOTggMS43MTUzMlY1Ljc0ODQ5SDY1LjE1MDFWMS43MTUzMkM2NS4yNTU5IDEuNjY5MDUgNjUuMzMwNCAxLjU2MzI5IDY1LjMzMDQgMS40NDAxMVYwLjM0MDQ4NEM2NS4zMzA0IDAuMTc0NjM4IDY1LjE5NTggMC4wNDAwMzkxIDY1LjAyOTkgMC4wNDAwMzkxWiIgZmlsbD0iI0I2QjZCNiIvPgo8cGF0aCBkPSJNNjMuNjE3OSA2LjI5ODkzVjkuNTg0NTlDNjMuNjE3OSA5Ljg1NTM5IDYzLjgzNzQgMTAuMDc0OSA2NC4xMDgyIDEwLjA3NDlINjUuOTUxOEM2Ni4yMjI2IDEwLjA3NDkgNjYuNDQyMSA5Ljg1NTM5IDY2LjQ0MjEgOS41ODQ1OVY2LjI5ODkzQzY2LjQ0MjEgNi4wMjgxMyA2Ni4yMjI2IDUuODA4NjEgNjUuOTUxOCA1LjgwODYxSDY0LjEwODJDNjMuODM3NCA1LjgwODYxIDYzLjYxNzkgNi4wMjgxMyA2My42MTc5IDYuMjk4OTNaIiBmaWxsPSIjRTlFOUU5Ii8+CjxwYXRoIGQ9Ik02NS43ODE1IDYuNTg5NzFINjQuMjc5M1Y2Ljc2OTk3SDY1Ljc4MTVWNi41ODk3MVoiIGZpbGw9IiNCNkI2QjYiLz4KPHBhdGggZD0iTTY1Ljc4MTUgNy40MzA5NUg2NC4yNzkzVjcuNjExMjJINjUuNzgxNVY3LjQzMDk1WiIgZmlsbD0iI0I2QjZCNiIvPgo8cGF0aCBkPSJNNjUuNzgxNSA4LjI3MjIzSDY0LjI3OTNWOC40NTI1SDY1Ljc4MTVWOC4yNzIyM1oiIGZpbGw9IiNCNkI2QjYiLz4KPHBhdGggZD0iTTY1Ljc4MTUgOS4xMTM0Nkg2NC4yNzkzVjkuMjkzNzNINjUuNzgxNVY5LjExMzQ2WiIgZmlsbD0iI0I2QjZCNiIvPgo8ZyBjbGlwLXBhdGg9InVybCgjY2xpcDBfNDMxNV8xMTMxOTQpIj4KPHBhdGggZD0iTTEwNy4zNzQgMTMuMzE5OEMxMDYuNzY0IDEzLjQ3NzIgMTA2LjE0MSAxMy4xMDY1IDEwNS45ODUgMTIuNDkyNEMxMDUuNTQ0IDEwLjc2MjMgMTA0LjY0NCA5LjE5MjMxIDEwMy4zODIgNy45NTA5OUMxMDAuOTM3IDUuNTQ3MDcgOTcuNTAzMiA0LjYyMDY3IDk0LjE5NTYgNS40NzI5M0M4OS4wMjEgNi44MDYxMSA4NS44ODk2IDEyLjEyNSA4Ny4yMTUzIDE3LjMyOTFDODcuMzcxOCAxNy45NDMyIDg3LjAwMzIgMTguNTY5MSA4Ni4zOTI2IDE4LjcyNjZDODUuNzgyIDE4Ljg4NDEgODUuMTU5NiAxOC41MTM0IDg1LjAwMzEgMTcuODk5M0M4My4zNjU2IDExLjQ2NzYgODcuMjM0OCA0Ljg5NTU4IDkzLjYyOTQgMy4yNDgxM0M5NS42NTc2IDIuNzI1MjMgOTcuNzkwOSAyLjc0NTU3IDk5Ljc5NzYgMy4zMDY1M0MxMDEuNzQzIDMuODUwNDIgMTAzLjUzNCA0Ljg4ODM2IDEwNC45NzkgNi4zMDg3OUMxMDYuNTQgNy44NDQwNCAxMDcuNjUzIDkuNzg1NDEgMTA4LjE5NyAxMS45MjIzQzEwOC4zNTMgMTIuNTM2NCAxMDcuOTg1IDEzLjE2MjMgMTA3LjM3NCAxMy4zMTk4WiIgZmlsbD0iI0ZGNUMwMCIvPgo8cGF0aCBkPSJNMTA5LjQ5MyAxMC41NDM2TDg3LjUwMzEgMTQuNzQ2M0M4Ny4zMDkxIDE0Ljc4MzQgODcuMTgxNyAxNC45NzE2IDg3LjIxODYgMTUuMTY2Nkw4OS4zMDE0IDI2LjE4OTJDODkuMzM4MyAyNi4zODQyIDg5LjUyNTQgMjYuNTEyMyA4OS43MTk0IDI2LjQ3NTNMMTExLjcwOSAyMi4yNzI1QzExMS45MDMgMjIuMjM1NSAxMTIuMDMxIDIyLjA0NzMgMTExLjk5NCAyMS44NTIyTDEwOS45MTEgMTAuODI5N0MxMDkuODc0IDEwLjYzNDYgMTA5LjY4NyAxMC41MDY1IDEwOS40OTMgMTAuNTQzNloiIGZpbGw9IiNEOUQ5RDkiLz4KPHBhdGggZD0iTTk5LjYwNyAyMi4wODk3QzEwMS41NzQgMjIuMDg5NyAxMDMuMTY4IDIwLjQ4NjIgMTAzLjE2OCAxOC41MDgxQzEwMy4xNjggMTYuNTMwMSAxMDEuNTc0IDE0LjkyNjUgOTkuNjA3IDE0LjkyNjVDOTcuNjQwMSAxNC45MjY1IDk2LjA0NTcgMTYuNTMwMSA5Ni4wNDU3IDE4LjUwODFDOTYuMDQ1NyAyMC40ODYyIDk3LjY0MDEgMjIuMDg5NyA5OS42MDcgMjIuMDg5N1oiIGZpbGw9IiM5Njk2OTYiLz4KPHBhdGggZD0iTTk5LjY1ODUgMjAuNDY0Nkw5OS42MzE3IDIwLjMwMTJDOTkuMTM1OSAyMC4yNjE5IDk4Ljc3MzIgMTkuOTIyNyA5OC43MTA2IDE5LjUzNDlDOTguNjg5IDE5LjQwMjQgOTguNzg5NSAxOS4yODEgOTguOTMxMSAxOS4yNThDOTkuMDczMyAxOS4yMzUxIDk5LjIwNjQgMTkuMzE3OCA5OS4yMjc5IDE5LjQ1MDNDOTkuMjYxMiAxOS42NTQzIDk5LjM3MjcgMTkuNzk4NyA5OS41NTIxIDE5LjgxMTFMOTkuMzUxMiAxOC41NzExTDk5LjMwNjIgMTguNTUyMUM5OS4yMjMzIDE4LjUyMzkgOTkuMTYyNyAxOC41MDIyIDk5LjExNyAxOC40NzhDOTguNzY2NyAxOC4zMSA5OC41MTY4IDE4LjA4MzYgOTguNDU3NCAxNy43MTYyQzk4LjM4MzEgMTcuMjU3IDk4LjY1OSAxNi45MDI3IDk5LjA1MzcgMTYuNzMzNEw5OS4wMzgxIDE2LjYzNjNDOTkuMDE3MiAxNi41MDg0IDk5LjExNzYgMTYuMzg3NyA5OS4yNTQ2IDE2LjM2NTNDOTkuNDAyMSAxNi4zNDExIDk5LjUzNTIgMTYuNDI0NCA5OS41NTU0IDE2LjU1MTdMOTkuNTcxIDE2LjY0ODhDMTAwLjAyNCAxNi42Nzk2IDEwMC40MDUgMTYuOTEwNiAxMDAuNDc3IDE3LjM1NDdDMTAwLjQ5OCAxNy40ODI3IDEwMC4zOTggMTcuNjAzNCAxMDAuMjU1IDE3LjYyN0MxMDAuMTA4IDE3LjY1MTMgOTkuOTc0OSAxNy41NjggOTkuOTU0NiAxNy40NDA3Qzk5LjkyOTIgMTcuMjgyNiA5OS44Mzc5IDE3LjE3MTcgOTkuNjUyNiAxNy4xNDk0TDk5LjgzMDcgMTguMjUxNkwxMDAuMDE0IDE4LjMyMTJDMTAwLjQ1MiAxOC40ODUyIDEwMC43MjggMTguNzc1MiAxMDAuNzk4IDE5LjIwOTVDMTAwLjg3OCAxOS42OTk2IDEwMC41NjMgMjAuMDcwOSAxMDAuMTQ5IDIwLjIyMThMMTAwLjE3NCAyMC4zOEMxMDAuMTk1IDIwLjUwNzkgMTAwLjA5NSAyMC42Mjg2IDk5Ljk0NzUgMjAuNjUyOUM5OS44MTA1IDIwLjY3NTIgOTkuNjc3NCAyMC41OTI1IDk5LjY1NjUgMjAuNDY0Nkg5OS42NTg1Wk05OS4yOTkgMTguMDUwMkw5OS4xNTQyIDE3LjE1NzJDOTguOTgyIDE3LjI4NTIgOTguOTE4NyAxNy40NDIgOTguOTQ4IDE3LjYyMDRDOTguOTg1OSAxNy44NTUzIDk5LjEyNjggMTcuOTUyNCA5OS4yOTkgMTguMDUwMlpNOTkuOTIwMSAxOC43OTc1TDEwMC4wNzUgMTkuNzUyMUMxMDAuMjM2IDE5LjY1NzYgMTAwLjMxOCAxOS40ODcgMTAwLjI4NyAxOS4yOTI4QzEwMC4yNTIgMTkuMDc4MyAxMDAuMTU5IDE4Ljg5NDYgOTkuOTIwMSAxOC43OTc1WiIgZmlsbD0iI0ZGNUMwMCIvPgo8cGF0aCBkPSJNODkuMjU3OCAxOS4xMjQyQzg5LjExOTUgMTkuMTI0MiA4OC45OTYyIDE5LjAyNTggODguOTY5NSAxOC44ODQxTDg4LjYyMzcgMTcuMDU0OUM4OC42MDk0IDE2Ljk3ODEgODguNjI1NyAxNi44OTgxIDg4LjY2OTQgMTYuODMzOEM4OC43MTMxIDE2Ljc2ODggODguNzgxIDE2LjcyNDIgODguODU3MyAxNi43MDk4Qzg5LjE5NzIgMTYuNjQ0OCA4OS40OTIgMTYuNDUwNiA4OS42ODY0IDE2LjE2MjZDODkuODgwOSAxNS44NzQ2IDg5Ljk1MjYgMTUuNTI4MiA4OS44ODggMTUuMTg1N0M4OS44NzM3IDE1LjEwODkgODkuODkgMTUuMDI4OSA4OS45MzM3IDE0Ljk2NDZDODkuOTc3NCAxNC44OTk2IDkwLjA0NTMgMTQuODU1IDkwLjEyMTYgMTQuODQwNkw5MS42ODM0IDE0LjU0MjFDOTEuODQyNSAxNC41MTE5IDkxLjk5NjUgMTQuNjE2OSA5Mi4wMjY1IDE0Ljc3NjlDOTIuMDU2NSAxNC45MzcgOTEuOTUyMSAxNS4wOTE5IDkxLjc5MyAxNS4xMjIxTDkwLjQ5NzMgMTUuMzY5NEM5MC41MTA0IDE1Ljc2NzYgOTAuMzk4OCAxNi4xNTg3IDkwLjE3MTggMTYuNDk0NkM4OS45NDQ4IDE2LjgzMDUgODkuNjIzOCAxNy4wNzg1IDg5LjI1MDcgMTcuMjEyNEw4OS41NDU1IDE4Ljc3MzhDODkuNTc1NSAxOC45MzM5IDg5LjQ3MTIgMTkuMDg4OCA4OS4zMTIgMTkuMTE5Qzg5LjI5MzcgMTkuMTIyMiA4OS4yNzQ4IDE5LjEyNDIgODkuMjU2NSAxOS4xMjQySDg5LjI1NzhaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNMTA5LjMyNiAxNS4xNTM1QzEwOS4xODggMTUuMTUzNSAxMDkuMDY0IDE1LjA1NTEgMTA5LjAzOCAxNC45MTM0TDEwOC43OTIgMTMuNjEwNEMxMDcuOTc5IDEzLjYzNjcgMTA3LjIzNCAxMy4xMjc1IDEwNi45NiAxMi4zNTY2TDEwNS40MDcgMTIuNjUzMkMxMDUuMjQ4IDEyLjY4NCAxMDUuMDk0IDEyLjU3ODQgMTA1LjA2NCAxMi40MTgzQzEwNS4wMzQgMTIuMjU4MiAxMDUuMTM4IDEyLjEwMzQgMTA1LjI5OCAxMi4wNzMyTDEwNy4xMTYgMTEuNzI1NUMxMDcuMjc2IDExLjY5NTMgMTA3LjQyOSAxMS44MDAzIDEwNy40NTkgMTEuOTYwNEMxMDcuNTkzIDEyLjY2NjMgMTA4LjI3MiAxMy4xMzE1IDEwOC45NzUgMTIuOTk3NkMxMDkuMTM0IDEyLjk2NzUgMTA5LjI4OCAxMy4wNzI0IDEwOS4zMTggMTMuMjMyNUwxMDkuNjE1IDE0LjgwMzJDMTA5LjY0NSAxNC45NjMzIDEwOS41NDEgMTUuMTE4MSAxMDkuMzgxIDE1LjE0ODNDMTA5LjM2MyAxNS4xNTE2IDEwOS4zNDQgMTUuMTUzNSAxMDkuMzI3IDE1LjE1MzVIMTA5LjMyNloiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik0xMDcuNDc1IDIyLjQ4MDFDMTA3LjMzNiAyMi40ODAxIDEwNy4yMTMgMjIuMzgxNyAxMDcuMTg2IDIyLjI0QzEwNy4xNTYgMjIuMDc5OSAxMDcuMjYxIDIxLjkyNSAxMDcuNDIgMjEuODk0OUwxMDguNzE1IDIxLjY0NzVDMTA4LjY4OSAyMC44Mjk0IDEwOS4xOTYgMjAuMDgxNCAxMDkuOTYyIDE5LjgwNTJMMTA5LjY2NyAxOC4yNDM3QzEwOS42MzcgMTguMDgzNiAxMDkuNzQyIDE3LjkyODggMTA5LjkwMSAxNy44OTg2QzExMC4wNjEgMTcuODY4NCAxMTAuMjE0IDE3Ljk3MzQgMTEwLjI0NCAxOC4xMzM1TDExMC41OSAxOS45NjI3QzExMC42MiAyMC4xMjI4IDExMC41MTUgMjAuMjc3NiAxMTAuMzU2IDIwLjMwNzhDMTA5LjY1NCAyMC40NDE2IDEwOS4xOTIgMjEuMTI1MyAxMDkuMzI1IDIxLjgzMTlDMTA5LjM1NSAyMS45OTIgMTA5LjI1IDIyLjE0NjggMTA5LjA5MSAyMi4xNzdMMTA3LjUyOSAyMi40NzU1QzEwNy41MTEgMjIuNDc4OCAxMDcuNDkyIDIyLjQ4MDggMTA3LjQ3NSAyMi40ODA4VjIyLjQ4MDFaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNOTIuMDQyNyAyNS4yOTZDOTEuOTg0IDI1LjI5NiA5MS45MjY2IDI1LjI3ODMgOTEuODc3NiAyNS4yNDQ5QzkxLjgxMyAyNS4yMDA5IDkxLjc2ODcgMjUuMTMyNyA5MS43NTQzIDI1LjA1NTlDOTEuNjg5NyAyNC43MTQxIDkxLjQ5NjYgMjQuNDE3NSA5MS4yMTAzIDI0LjIyMkM5MC45MjM5IDI0LjAyNTggOTAuNTc4OCAyMy45NTM3IDkwLjIzODkgMjQuMDE5M0M5MC4xNjI1IDI0LjAzMzcgOTAuMDgzIDI0LjAxNzMgOTAuMDE5IDIzLjk3MzRDODkuOTU0NCAyMy45Mjk0IDg5LjkxMDEgMjMuODYxMiA4OS44OTU3IDIzLjc4NDRMODkuNTk4OSAyMi4yMTM3Qzg5LjU2ODkgMjIuMDUzNiA4OS42NzMzIDIxLjg5ODggODkuODMyNCAyMS44Njg2Qzg5Ljk5MTYgMjEuODM4NCA5MC4xNDU2IDIxLjk0MzQgOTAuMTc1NiAyMi4xMDM1TDkwLjQyMTUgMjMuNDA2NUM5MC44MTc1IDIzLjM5MzQgOTEuMjA2MyAyMy41MDU2IDkxLjU0MDQgMjMuNzMzOUM5MS44NzQ0IDIzLjk2MjIgOTIuMTIxIDI0LjI4NSA5Mi4yNTQgMjQuNjYwM0w5My44MDYgMjQuMzYzN0M5My45NjUyIDI0LjMzMzYgOTQuMTE5MiAyNC40Mzg1IDk0LjE0OTIgMjQuNTk4NkM5NC4xNzkyIDI0Ljc1ODcgOTQuMDc0OCAyNC45MTM1IDkzLjkxNTYgMjQuOTQzN0w5Mi4wOTY4IDI1LjI5MTRDOTIuMDc4NiAyNS4yOTQ3IDkyLjA2MDMgMjUuMjk2NyA5Mi4wNDIgMjUuMjk2N0w5Mi4wNDI3IDI1LjI5NloiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik0xMDYuNjkgOC4zNjUwNUw4NS40OTE2IDE1LjU5MzZDODUuMzA0NyAxNS42NTczIDg1LjIwNDUgMTUuODYxNSA4NS4yNjc5IDE2LjA0OTVMODguODUwMiAyNi42NzUxQzg4LjkxMzYgMjYuODYzMiA4OS4xMTY2IDI2Ljk2MzkgODkuMzAzNiAyNi45MDAyTDExMC41MDIgMTkuNjcxN0MxMTAuNjg5IDE5LjYwNzkgMTEwLjc4OSAxOS40MDM4IDExMC43MjYgMTkuMjE1N0wxMDcuMTQzIDguNTkwMUMxMDcuMDggOC40MDIwNCAxMDYuODc3IDguMzAxMjkgMTA2LjY5IDguMzY1MDVaIiBmaWxsPSIjRDlEOUQ5Ii8+CjxwYXRoIGQ9Ik05Ny45OTY4IDIxLjIxMzJDOTkuOTYzNyAyMS4yMTMyIDEwMS41NTggMTkuNjA5NyAxMDEuNTU4IDE3LjYzMTZDMTAxLjU1OCAxNS42NTM1IDk5Ljk2MzcgMTQuMDUgOTcuOTk2OCAxNC4wNUM5Ni4wMyAxNC4wNSA5NC40MzU1IDE1LjY1MzUgOTQuNDM1NSAxNy42MzE2Qzk0LjQzNTUgMTkuNjA5NyA5Ni4wMyAyMS4yMTMyIDk3Ljk5NjggMjEuMjEzMloiIGZpbGw9IiM5Njk2OTYiLz4KPHBhdGggZD0iTTk4LjMxNzkgMTkuNTYxOEw5OC4yNjg5IDE5LjQwMzdDOTcuNzcyNSAxOS40MzM5IDk3LjM2NjcgMTkuMTQ4NSA5Ny4yNTEyIDE4Ljc3MzJDOTcuMjExNCAxOC42NDQ2IDk3LjI5NDMgMTguNTEwOCA5Ny40MzE5IDE4LjQ2ODFDOTcuNTY5NiAxOC40MjU1IDk3LjcxMzEgMTguNDg5MSA5Ny43NTIzIDE4LjYxNzFDOTcuODEyOSAxOC44MTQ1IDk3Ljk0NDEgMTguOTQxOCA5OC4xMjI4IDE4LjkyOTNMOTcuNzUyOSAxNy43Mjg3TDk3LjcwNTkgMTcuNzE2MkM5Ny42MTk4IDE3LjY5OTggOTcuNTU3MiAxNy42ODY3IDk3LjUwODMgMTcuNjY5N0M5Ny4xMzg0IDE3LjU1MjIgOTYuODU5MiAxNy4zNjMzIDk2Ljc0OTYgMTcuMDA3Qzk2LjYxMjYgMTYuNTYyMiA5Ni44MzcgMTYuMTczMSA5Ny4yMDQ5IDE1Ljk1MDdMOTcuMTc2MiAxNS44NTY5Qzk3LjEzODQgMTUuNzMzNSA5Ny4yMjA2IDE1LjU5OTcgOTcuMzUzNyAxNS41NTg0Qzk3LjQ5NTkgMTUuNTEzNyA5Ny42Mzk0IDE1LjU3NzQgOTcuNjc3MiAxNS43MDA3TDk3LjcwNTkgMTUuNzk0NkM5OC4xNTg3IDE1Ljc2MTcgOTguNTY4NCAxNS45Mzc2IDk4LjcwMDIgMTYuMzY3M0M5OC43MzggMTYuNDkwNyA5OC42NTU4IDE2LjYyNDUgOTguNTE4MSAxNi42Njc4Qzk4LjM3NTkgMTYuNzEyNCA5OC4yMzI0IDE2LjY0ODggOTguMTk0NiAxNi41MjQ4Qzk4LjE0NzYgMTYuMzcxOSA5OC4wNDE5IDE2LjI3NDIgOTcuODU1MyAxNi4yNzg3TDk4LjE4NDEgMTcuMzQ1NUw5OC4zNzUzIDE3LjM4ODlDOTguODMxOSAxNy40OTA1IDk5LjE0NTEgMTcuNzM5MiA5OS4yNzQyIDE4LjE1OTFDOTkuNDIwNCAxOC42MzM1IDk5LjE1OTQgMTkuMDQ0OCA5OC43NzEzIDE5LjI1MjFMOTguODE4MiAxOS40MDVDOTguODU2MSAxOS41Mjg0IDk4Ljc3MzkgMTkuNjYyMiA5OC42MzEgMTkuNzA2OEM5OC40OTg2IDE5Ljc0ODEgOTguMzU1IDE5LjY4NDUgOTguMzE3MiAxOS41NjEyTDk4LjMxNzkgMTkuNTYxOFpNOTcuNjI5IDE3LjIyMDlMOTcuMzYyOCAxNi4zNTYyQzk3LjIxMDEgMTYuNTA2NCA5Ny4xNjkgMTYuNjcxMSA5Ny4yMjI1IDE2Ljg0MzZDOTcuMjkyMyAxNy4wNzA2IDk3LjQ0NTYgMTcuMTQ3NCA5Ny42MjkgMTcuMjIwMlYxNy4yMjA5Wk05OC4zNDcyIDE3Ljg3NDRMOTguNjMxNyAxOC43OTgxQzk4Ljc3OTEgMTguNjgyIDk4LjgzNjUgMTguNTAxNiA5OC43Nzg0IDE4LjMxMzlDOTguNzE0NSAxOC4xMDY2IDk4LjU5NzcgMTcuOTM3MyA5OC4zNDcyIDE3Ljg3NDRaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNODcuNzkxNyAxOS42ODcxQzg3LjY2OTEgMTkuNjg3MSA4Ny41NTQ5IDE5LjYwOTcgODcuNTEzOCAxOS40ODY0TDg2LjkxOTUgMTcuNzIzNUM4Ni44NjczIDE3LjU2OTMgODYuOTQ5NSAxNy40MDEzIDg3LjEwMzUgMTcuMzQ4OEM4Ny43OCAxNy4xMTc5IDg4LjE0NCAxNi4zNzY1IDg3LjkxNDQgMTUuNjk2MUM4Ny44ODk2IDE1LjYyMiA4Ny44OTQ4IDE1LjU0MDYgODcuOTI5NCAxNS40NzA0Qzg3Ljk2NCAxNS40MDAyIDg4LjAyNDYgMTUuMzQ2NCA4OC4wOTgzIDE1LjMyMTVMODkuNjA0IDE0LjgwODRDODkuNzU4IDE0Ljc1NiA4OS45MjQzIDE0LjgzODYgODkuOTc2NSAxNC45OTM1QzkwLjAyODcgMTUuMTQ3NiA4OS45NDY1IDE1LjMxNTYgODkuNzkyNiAxNS4zNjgxTDg4LjU0MzMgMTUuNzkzOUM4OC42ODE2IDE2LjYwMDIgODguMjgzNiAxNy40MTI1IDg3LjU2MjcgMTcuNzkyM0w4OC4wNzAzIDE5LjI5NzRDODguMTIyNSAxOS40NTE2IDg4LjA0MDMgMTkuNjE5NiA4Ny44ODYzIDE5LjY3MkM4Ny44NTUgMTkuNjgyNSA4Ny44MjMgMTkuNjg3OCA4Ny43OTE3IDE5LjY4NzhWMTkuNjg3MVoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik0xMDcuMTIgMTIuOTU3QzEwNi45OTcgMTIuOTU3IDEwNi44ODMgMTIuODc5NSAxMDYuODQyIDEyLjc1NjJMMTA2LjQxOCAxMS41MDA0QzEwNi4wMjggMTEuNTY4NyAxMDUuNjI4IDExLjUxMTYgMTA1LjI2NiAxMS4zMzE4QzEwNC45MDQgMTEuMTUyMSAxMDQuNjE1IDEwLjg2NzMgMTA0LjQzMSAxMC41MTQzTDEwMi45MzUgMTEuMDI0OEMxMDIuNzgxIDExLjA3NzMgMTAyLjYxNSAxMC45OTQ2IDEwMi41NjIgMTAuODM5OEMxMDIuNTEgMTAuNjg1NiAxMDIuNTkyIDEwLjUxNzYgMTAyLjc0NiAxMC40NjUxTDEwNC40OTkgOS44Njc0NEMxMDQuNjUzIDkuODE0OTUgMTA0LjgyIDkuODk3NjIgMTA0Ljg3MiAxMC4wNTI1QzEwNC45ODMgMTAuMzgxOCAxMDUuMjE1IDEwLjY0ODggMTA1LjUyNSAxMC44MDI0QzEwNS44MzYgMTAuOTU2NSAxMDYuMTg4IDEwLjk4MDIgMTA2LjUxNSAxMC44NjhDMTA2LjU4OSAxMC44NDMgMTA2LjY3IDEwLjg0ODMgMTA2LjczOSAxMC44ODMxQzEwNi44MDkgMTAuOTE3OCAxMDYuODYzIDEwLjk3ODkgMTA2Ljg4OCAxMS4wNTNMMTA3LjM5OCAxMi41NjcyQzEwNy40NSAxMi43MjE0IDEwNy4zNjggMTIuODg5NCAxMDcuMjE0IDEyLjk0MTlDMTA3LjE4MiAxMi45NTI0IDEwNy4xNSAxMi45NTc2IDEwNy4xMTkgMTIuOTU3NkwxMDcuMTIgMTIuOTU3WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTEwNi4yOTYgMjAuNDcwNUMxMDYuMTczIDIwLjQ3MDUgMTA2LjA1OSAyMC4zOTMxIDEwNi4wMTggMjAuMjY5N0MxMDUuOTY2IDIwLjExNTYgMTA2LjA0OCAxOS45NDc2IDEwNi4yMDIgMTkuODk1MUwxMDcuNDUxIDE5LjQ2OTNDMTA3LjM4MyAxOS4wNzcgMTA3LjQzOSAxOC42NzQxIDEwNy42MTggMTguMzFDMTA3Ljc5NyAxNy45NDU5IDEwOC4wOCAxNy42NTUyIDEwOC40MzEgMTcuNDcwOUwxMDcuOTIzIDE1Ljk2NThDMTA3Ljg3MSAxNS44MTE2IDEwNy45NTMgMTUuNjQzNiAxMDguMTA3IDE1LjU5MTJDMTA4LjI2MSAxNS41Mzg3IDEwOC40MjggMTUuNjIxMyAxMDguNDggMTUuNzc2MkwxMDkuMDc0IDE3LjUzOTFDMTA5LjA5OSAxNy42MTMyIDEwOS4wOTQgMTcuNjk0NiAxMDkuMDU5IDE3Ljc2NDhDMTA5LjAyNSAxNy44MzUgMTA4Ljk2NCAxNy44ODg4IDEwOC44OSAxNy45MTM3QzEwOC41NjIgMTguMDI1MyAxMDguMjk3IDE4LjI1ODggMTA4LjE0NCAxOC41NzExQzEwNy45OTEgMTguODgzNCAxMDcuOTY4IDE5LjIzNzEgMTA4LjA3OSAxOS41NjY0QzEwOC4xMDQgMTkuNjQwNSAxMDguMDk4IDE5LjcyMTkgMTA4LjA2NCAxOS43OTIxQzEwOC4wMjkgMTkuODYyMyAxMDcuOTY4IDE5LjkxNjEgMTA3Ljg5NSAxOS45NDFMMTA2LjM4OSAyMC40NTQxQzEwNi4zNTggMjAuNDY0NiAxMDYuMzI2IDIwLjQ2OTggMTA2LjI5NCAyMC40Njk4TDEwNi4yOTYgMjAuNDcwNVoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik05MS40MDAyIDI1LjQxMTVDOTEuMzU1OCAyNS40MTE1IDkxLjMxMDggMjUuNDAxIDkxLjI3MDMgMjUuMzgxM0M5MS4yMDA1IDI1LjM0NjYgOTEuMTQ3IDI1LjI4NTUgOTEuMTIyMiAyNS4yMTE0QzkxLjAxMTMgMjQuODgxNCA5MC43NzkxIDI0LjYxNSA5MC40Njg2IDI0LjQ2MDhDOTAuMTU4IDI0LjMwNjcgODkuODA2NCAyNC4yODM3IDg5LjQ3ODkgMjQuMzk1MkM4OS40MDUyIDI0LjQyMDIgODkuMzI0MyAyNC40MTQ5IDg5LjI1NDUgMjQuMzgwMUM4OS4xODQ3IDI0LjM0NTQgODkuMTMxMiAyNC4yODQzIDg5LjEwNjQgMjQuMjEwMkw4OC41OTYzIDIyLjY5NkM4OC41NDQxIDIyLjU0MTggODguNjI2MyAyMi4zNzM4IDg4Ljc4MDIgMjIuMzIxM0M4OC45MzQyIDIyLjI2ODggODkuMTAwNSAyMi4zNTE1IDg5LjE1MjcgMjIuNTA2M0w4OS41NzYxIDIzLjc2MjFDODkuOTY2OSAyMy42OTM5IDkwLjM2NjggMjMuNzUwOSA5MC43Mjg5IDIzLjkzMDdDOTEuMDkwOSAyNC4xMTA1IDkxLjM3OTkgMjQuMzk1MiA5MS41NjMzIDI0Ljc0ODJMOTMuMDU5OCAyNC4yMzc4QzkzLjIxMzggMjQuMTg1MyA5My4zODAxIDI0LjI2NzkgOTMuNDMyMyAyNC40MjI4QzkzLjQ4NDUgMjQuNTc3IDkzLjQwMjMgMjQuNzQ0OSA5My4yNDgzIDI0Ljc5NzRMOTEuNDk1NCAyNS4zOTUxQzkxLjQ2NDcgMjUuNDA1NiA5MS40MzI4IDI1LjQxMDkgOTEuNDAwOCAyNS40MTA5TDkxLjQwMDIgMjUuNDExNVoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik0xMDIuODAxIDUuOTUzNTNMODMuMTE1IDE2LjY2NzNDODIuOTQxMyAxNi43NjE4IDgyLjg3NjcgMTYuOTc5OSA4Mi45NzA3IDE3LjE1NDZMODguMjgwMyAyNy4wMjIyQzg4LjM3NDIgMjcuMTk2OCA4OC41OTEyIDI3LjI2MTggODguNzY0OCAyNy4xNjczTDEwOC40NTEgMTYuNDUzNkMxMDguNjI0IDE2LjM1OSAxMDguNjg5IDE2LjE0MDkgMTA4LjU5NSAxNS45NjYyTDEwMy4yODUgNi4wOTg2MkMxMDMuMTkxIDUuOTIzOTggMTAyLjk3NSA1Ljg1OTAyIDEwMi44MDEgNS45NTM1M1oiIGZpbGw9IiNEOUQ5RDkiLz4KPHBhdGggZD0iTTk1Ljc4MzUgMjAuMTQwNUM5Ny43NTAzIDIwLjE0MDUgOTkuMzQ0OCAxOC41MzcgOTkuMzQ0OCAxNi41NTg5Qzk5LjM0NDggMTQuNTgwOCA5Ny43NTAzIDEyLjk3NzMgOTUuNzgzNSAxMi45NzczQzkzLjgxNjYgMTIuOTc3MyA5Mi4yMjIyIDE0LjU4MDggOTIuMjIyMiAxNi41NTg5QzkyLjIyMjIgMTguNTM3IDkzLjgxNjYgMjAuMTQwNSA5NS43ODM1IDIwLjE0MDVaIiBmaWxsPSIjOTY5Njk2Ii8+CjxwYXRoIGQ9Ik05Ni4zMzcxIDE4LjMwMzZMOTYuMTg5NSAxNy45NDYyQzk1Ljk4MDQgMTguMDEzMSA5NS43NzAzIDE4LjA0NjQgOTUuNTU5MyAxOC4wNDU5Qzk1LjM1IDE4LjA0MTYgOTUuMTUxMSAxOC4wMDM3IDk0Ljk2MjcgMTcuOTMyM0w5NS4wOTEzIDE3LjQwNzRDOTUuMzk2IDE3LjUyNDggOTUuNjk3NCAxNy41NDc4IDk1Ljk5NTYgMTcuNDc2Nkw5NS43MTkyIDE2LjgwNzVMOTUuNDc1OSAxNi44NTQ1Qzk1LjE4MzggMTYuOTE2NyA5NC45NTU1IDE2LjkxMzcgOTQuNzkxMSAxNi44NDU0Qzk0LjYyNjcgMTYuNzc3MSA5NC40OTk5IDE2LjYzNDkgOTQuNDEwNiAxNi40MTg4Qzk0LjM0MiAxNi4yNTI1IDk0LjMyMTIgMTYuMDkyNCA5NC4zNDg1IDE1LjkzODVDOTQuMzc4NSAxNS43ODM0IDk0LjQ1MjYgMTUuNjQwOSA5NC41NzA4IDE1LjUxMUM5NC42OTE4IDE1LjM3OTkgOTQuODUwOSAxNS4yNzA1IDk1LjA0ODEgMTUuMTgyNUw5NC45MDU3IDE0LjgzNzZMOTUuMTg0MSAxNC43MjI2TDk1LjMzMTcgMTUuMDhDOTUuNTA3NiAxNS4wMjY4IDk1LjY5MDEgMTQuOTkzNiA5NS44NzkyIDE0Ljk4MDRDOTYuMDY4NCAxNC45NjcxIDk2LjI1MjUgMTQuOTc3MSA5Ni40MzE1IDE1LjAxMDFMOTYuMzcwNyAxNS41NDYxQzk2LjIwODQgMTUuNTIyMyA5Ni4wNTggMTUuNTExNCA5NS45MTk0IDE1LjUxMzVDOTUuNzgwOCAxNS41MTU2IDk1LjY1MDcgMTUuNTMwNCA5NS41MjkxIDE1LjU1NzlMOTUuODAyIDE2LjIxODdMOTYuMDM3NyAxNi4xNjUyQzk2LjM1MTUgMTYuMTAwNCA5Ni41OTYyIDE2LjA5OTkgOTYuNzcxNyAxNi4xNjM3Qzk2Ljk0ODggMTYuMjIzNSA5Ny4wNzk3IDE2LjM1NTkgOTcuMTY0NCAxNi41NjA5Qzk3LjIzMTkgMTYuNzI0NCA5Ny4yNDg1IDE2Ljg4NjIgOTcuMjE0MSAxNy4wNDY0Qzk3LjE4MTMgMTcuMjAyNiA5Ny4xMDIyIDE3LjM0ODggOTYuOTc2OCAxNy40ODQ5Qzk2Ljg1MTQgMTcuNjIxIDk2LjY4MjkgMTcuNzM5MiA5Ni40NzE0IDE3LjgzOTZMOTYuNjE1NiAxOC4xODg3TDk2LjMzNzEgMTguMzAzNlpNOTUuNTA5OCAxNi4zMDA1TDk1LjI0MjEgMTUuNjUyMkM5NS4xMDg2IDE1LjcxMzggOTUuMDEwNCAxNS43OSA5NC45NDc0IDE1Ljg4MDlDOTQuODg3MSAxNS45NzA2IDk0Ljg3NjUgMTYuMDYyNiA5NC45MTU0IDE2LjE1NjhDOTQuOTQyOCAxNi4yMjMzIDk0Ljk3ODIgMTYuMjczNiA5NS4wMjE0IDE2LjMwNzZDOTUuMDY2MyAxNi4zMzc3IDk1LjEyMyAxNi4zNTMyIDk1LjE5MTUgMTYuMzU0MUM5NS4yNTk5IDE2LjM1NSA5NS4zNDc1IDE2LjM0MzIgOTUuNDU0MSAxNi4zMTg2TDk1LjUwOTggMTYuMzAwNVpNOTYuMjgyNiAxNy4zODI0Qzk2LjQyNzYgMTcuMzA5NSA5Ni41MzI1IDE3LjIyNTcgOTYuNTk3MSAxNy4xMzA5Qzk2LjY2MzMgMTcuMDMyMiA5Ni42NzY1IDE2LjkzNDMgOTYuNjM2NCAxNi44Mzc0Qzk2LjYxMDEgMTYuNzczNiA5Ni41NzY1IDE2LjcyNzUgOTYuNTM1NSAxNi42OTlDOTYuNDk3MyAxNi42Njk0IDk2LjQ0MTIgMTYuNjU1MyA5Ni4zNjcyIDE2LjY1NjdDOTYuMjkzMiAxNi42NTggOTYuMTk0NSAxNi42NzQ1IDk2LjA3MTMgMTYuNzA1OUw5Ni4wMDggMTYuNzE3NEw5Ni4yODI2IDE3LjM4MjRaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNODYuMDE4OCAyMC4zMTdDODUuOTE0NCAyMC4zMTcgODUuODEzMyAyMC4yNjEyIDg1Ljc2MDUgMjAuMTYyMUw4NC44NzkxIDE4LjUyNTJDODQuODQxOSAxOC40NTYzIDg0LjgzMzUgMTguMzc1NiA4NC44NTU2IDE4LjMwMDJDODQuODc3OCAxOC4yMjU0IDg0LjkyODcgMTguMTYxNyA4NC45OTcyIDE4LjEyNUM4NS42MjU0IDE3Ljc4MzIgODUuODYwMyAxNi45OTA2IDg1LjUxOTcgMTYuMzU4MUM4NS40NDI4IDE2LjIxNDQgODUuNDk1NiAxNi4wMzUzIDg1LjYzODUgMTUuOTU3OUw4Ny4wMzY1IDE1LjE5NjlDODcuMTc4NyAxNS4xMTk0IDg3LjM1NzUgMTUuMTcyNiA4Ny40MzQ1IDE1LjMxNjNDODcuNTExNCAxNS40NTk5IDg3LjQ1ODYgMTUuNjM5MSA4Ny4zMTU3IDE1LjcxNjVMODYuMTU1OCAxNi4zNDc2Qzg2LjQyNzIgMTcuMTE5MiA4Ni4xNzA4IDE3Ljk4NjUgODUuNTIzNyAxOC40ODMyTDg2LjI3NTggMTkuODgwN0M4Ni4zNTI4IDIwLjAyNDQgODYuMyAyMC4yMDM1IDg2LjE1NzEgMjAuMjgwOUM4Ni4xMTI4IDIwLjMwNTIgODYuMDY1MSAyMC4zMTYzIDg2LjAxNzUgMjAuMzE2M0w4Ni4wMTg4IDIwLjMxN1oiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik0xMDMuOTQ0IDEwLjQxQzEwMy44NCAxMC40MSAxMDMuNzM5IDEwLjM1NDIgMTAzLjY4NiAxMC4yNTUyTDEwMy4wNTggOS4wODg2NEMxMDIuNjg1IDkuMjIyNDkgMTAyLjI4MSA5LjIzMzY0IDEwMS44OTQgOS4xMTc1MUMxMDEuNTA3IDkuMDAxMzggMTAxLjE3NCA4Ljc2OTc4IDEwMC45MzUgOC40NTI4OUw5OS41NDUxIDkuMjA5MzdDOTkuNDAyOSA5LjI4Njc4IDk5LjIyNDEgOS4yMzM2NCA5OS4xNDcyIDkuMDg5OTZDOTkuMDcwMiA4Ljk0NjI3IDk5LjEyMyA4Ljc2NzE2IDk5LjI2NTkgOC42ODk3NEwxMDAuODk0IDcuODAzMzZDMTAwLjk2MiA3Ljc2NTk3IDEwMS4wNDIgNy43NTc0NCAxMDEuMTE3IDcuNzc5NzVDMTAxLjE5MiA3LjgwMjA1IDEwMS4yNTUgNy44NTMyMyAxMDEuMjkyIDcuOTIyMTJDMTAxLjQ1NyA4LjIyODUxIDEwMS43MyA4LjQ1MTU4IDEwMi4wNjEgOC41NTA2NUMxMDIuMzkzIDguNjQ5NzIgMTAyLjc0NCA4LjYxMzY0IDEwMy4wNDggOC40NDc2NEMxMDMuMTE2IDguNDEwMjUgMTAzLjE5NiA4LjQwMjM3IDEwMy4yNzEgOC40MjQwM0MxMDMuMzQ2IDguNDQ2MzMgMTAzLjQwOSA4LjQ5NzUxIDEwMy40NDYgOC41NjY0TDEwNC4yMDIgOS45NzI0QzEwNC4yNzkgMTAuMTE2MSAxMDQuMjI3IDEwLjI5NTIgMTA0LjA4NCAxMC4zNzI2QzEwNC4wMzkgMTAuMzk2OSAxMDMuOTkyIDEwLjQwOCAxMDMuOTQ0IDEwLjQwOFYxMC40MVoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik0xMDQuMzkgMTcuOTU1N0MxMDQuMjg2IDE3Ljk1NTcgMTA0LjE4NSAxNy44OTk5IDEwNC4xMzIgMTcuODAwOUMxMDQuMDU1IDE3LjY1NzIgMTA0LjEwOCAxNy40NzgxIDEwNC4yNTEgMTcuNDAwN0wxMDUuNDEgMTYuNzY5NUMxMDUuMjc3IDE2LjM5NDIgMTA1LjI2NiAxNS45ODc0IDEwNS4zODIgMTUuNTk4NEMxMDUuNDk3IDE1LjIwOTMgMTA1LjcyNyAxNC44NzQ3IDEwNi4wNDMgMTQuNjMzOUwxMDUuMjkgMTMuMjM2NUMxMDUuMjEzIDEzLjA5MjggMTA1LjI2NiAxMi45MTM3IDEwNS40MDkgMTIuODM2MkMxMDUuNTUxIDEyLjc1ODggMTA1LjczIDEyLjgxMiAxMDUuODA3IDEyLjk1NTZMMTA2LjY4OCAxNC41OTI2QzEwNi43MjYgMTQuNjYxNSAxMDYuNzM0IDE0Ljc0MjIgMTA2LjcxMiAxNC44MTc2QzEwNi42OSAxNC44OTI0IDEwNi42MzkgMTQuOTU2MSAxMDYuNTcgMTQuOTkyOEMxMDYuMjY2IDE1LjE1ODggMTA2LjA0NCAxNS40MzM3IDEwNS45NDUgMTUuNzY3QzEwNS44NDcgMTYuMTAwMyAxMDUuODgzIDE2LjQ1MzMgMTA2LjA0OCAxNi43NTlDMTA2LjEyNSAxNi45MDI3IDEwNi4wNzIgMTcuMDgxOCAxMDUuOTI5IDE3LjE1OTJMMTA0LjUzMSAxNy45MjAzQzEwNC40ODcgMTcuOTQ0NiAxMDQuNDM5IDE3Ljk1NTcgMTA0LjM5MSAxNy45NTU3SDEwNC4zOVoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik05MC41MzQ1IDI1LjM0ODVDOTAuNTA2NCAyNS4zNDg1IDkwLjQ3ODQgMjUuMzQ0NiA5MC40NTEgMjUuMzM2MUM5MC4zNzY2IDI1LjMxMzggOTAuMzEzMyAyNS4yNjI2IDkwLjI3NjggMjUuMTkzN0M5MC4xMTE4IDI0Ljg4NzMgODkuODM4NCAyNC42NjQyIDg5LjUwNyAyNC41NjUyQzg5LjE3NDkgMjQuNDY2MSA4OC44MjQ2IDI0LjUwMjIgODguNTIwNiAyNC42NjgyQzg4LjQ1MjEgMjQuNzA1NiA4OC4zNzE5IDI0LjcxNDEgODguMjk2OSAyNC42OTE4Qzg4LjIyMjUgMjQuNjY5NSA4OC4xNTkyIDI0LjYxODMgODguMTIyNyAyNC41NDk0TDg3LjM2NTkgMjMuMTQzNEM4Ny4yODg5IDIyLjk5OTcgODcuMzQxOCAyMi44MjA2IDg3LjQ4NDYgMjIuNzQzMkM4Ny42MjY5IDIyLjY2NTggODcuODA1NiAyMi43MTg5IDg3Ljg4MjYgMjIuODYyNkw4OC41MTAyIDI0LjAyODVDODguODgzMyAyMy44OTUzIDg5LjI4NzggMjMuODgzNSA4OS42NzQ3IDIzLjk5OTZDOTAuMDYxNSAyNC4xMTU3IDkwLjM5NDIgMjQuMzQ3MyA5MC42MzM3IDI0LjY2NDJMOTIuMDIzMiAyMy45MDc4QzkyLjE2NjEgMjMuODMwMyA5Mi4zNDQyIDIzLjg4MzUgOTIuNDIxMiAyNC4wMjcyQzkyLjQ5ODEgMjQuMTcwOCA5Mi40NDUzIDI0LjM1IDkyLjMwMjQgMjQuNDI3NEw5MC42NzQ4IDI1LjMxMzhDOTAuNjMxNyAyNS4zMzc0IDkwLjU4MzQgMjUuMzQ5MiA5MC41MzUxIDI1LjM0OTJMOTAuNTM0NSAyNS4zNDg1WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTg2LjUyMjkgMTkuMzc4MUM4Ni4yIDE5LjQ2MTQgODUuODQ0NSAxOS40MDI0IDg1LjU1NjggMTkuMTg2NUw4Mi40NTk5IDE2Ljg2NTNDODEuOTU0NCAxNi40ODYxIDgxLjg1IDE1Ljc2NyA4Mi4yMjcxIDE1LjI1ODVDODIuNjA0MSAxNC43NTAxIDgzLjMxOTEgMTQuNjQ1MSA4My44MjQ3IDE1LjAyNDNMODYuMDA1NiAxNi42NTkzTDg3LjY3OTYgMTQuNDAwNEM4OC4wNTY3IDEzLjg5MTkgODguNzcxNyAxMy43ODY5IDg5LjI3NzIgMTQuMTY2MUM4OS43ODI4IDE0LjU0NTQgODkuODg3MiAxNS4yNjQ0IDg5LjUxMDEgMTUuNzcyOUw4Ny4xNTM4IDE4Ljk1MjNDODYuOTkxMyAxOS4xNzE0IDg2Ljc2NjMgMTkuMzE1MSA4Ni41MjIzIDE5LjM3ODFIODYuNTIyOVoiIGZpbGw9IiNGRjVDMDAiLz4KPHBhdGggZD0iTTg2LjUyMDUgMTkuMzc3NUM4NS45NDUxIDE5LjUyNTcgODUuMzQ1NiAxOS4yMDM2IDg1LjE1NTcgMTguNjI4MkM4NS4xMTk5IDE4LjUxOTkgODQuMjg3NCAxNS45NDgxIDg0Ljc3NjcgMTMuMDM5NkM4NC44ODE3IDEyLjQxNDQgODUuNDcxNSAxMS45OTMyIDg2LjA5MzIgMTIuMDk5NEM4Ni43MTQ5IDEyLjIwNTEgODcuMTMzNyAxMi43OTgyIDg3LjAyOCAxMy40MjM0Qzg2LjYzNiAxNS43NTA2IDg3LjMxNjQgMTcuODg2MiA4Ny4zMjM2IDE3LjkwNzhDODcuNTE4NiAxOC41MDk0IDg3LjE5MzcgMTkuMTU4MyA4Ni41OTYyIDE5LjM1NjVDODYuNTcxNCAxOS4zNjUgODYuNTQ1OSAxOS4zNzIyIDg2LjUyMTIgMTkuMzc4OEw4Ni41MjA1IDE5LjM3NzVaIiBmaWxsPSIjRkY1QzAwIi8+CjwvZz4KPGRlZnM+CjxjbGlwUGF0aCBpZD0iY2xpcDBfNDMxNV8xMTMxOTQiPgo8cmVjdCB3aWR0aD0iMzAiIGhlaWdodD0iMjQuMzM5NiIgZmlsbD0id2hpdGUiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDgyLjAwMDcgMi44NzAyNCkiLz4KPC9jbGlwUGF0aD4KPC9kZWZzPgo8L3N2Zz4K" alt="">
+        <!-- o tres <img> si quieres maletas separadas -->
+        <!-- <img class="fare-icon" src="...maleta1-naranja.svg" alt="">
+             <img class="fare-icon" src="...maleta2-naranja.svg" alt="">
+             <img class="fare-icon" src="...maleta3-naranja.svg" alt=""> -->
+      </div>
+
+
+        </div>
+        <div class="fare-price">
+          <span class="fare-cop">COP</span>
+          <span class="fare-amount p-flex">—</span>
+        </div>
+      </div>
+
+      <ul class="fare-features">
+        <li><img src="assets/svg/personalItemLowest-flex.svg" class="doto"></img>1 articulo personal (bolso)</li>
+        <li><img src="assets/svg/maleta-flex.png" class="doto"></img>1 equipaje de mano (10 kg)</li>
+        <li><img src="assets/svg/flex-maleta.svg" class="doto"></img>1 equipaje de bodega (23 kg)</li>
+        <li><img src="assets/svg/airportCheckin-M.svg" class="doto"></img>Check-in en aeropuerto</li>
+        <li><img src="assets/svg/standardSeat-M.svg" class="doto"></img>Asientos Plus</li>
+        <li><img src="assets/svg/mileageAcrual-flex.svg" class="doto"></img>Acumula 8 LifeMiles por cada USD</li>
+        <li><img src="assets/svg/reloj-con-flecha-circular.png" style="width: 14px;" class="doto"></img>Cambios (antes del vuelo)</li>
+        <li><img src="assets/svg/reembolso-flex.png" class="doto" style="width: 17px;"></img>Reembolso (antes del vuelo)</li>
+        <li><img src="assets/svg/dolar.png" class="doto" style="width: 14px;"></img>Menu a bordo</li>
+      </ul>
+
+       <div class="fare-cta">
+    <button class="price-pill price-flex fare-select" data-value="M" type="button" aria-label="Seleccionar tarifa Flex">
+      <span class="label">COP</span>
+      <span class="amount" id="btn-price-flex">280.000</span>
+    </button>
+    <div class="per-passenger">Precio por pasajero</div>
+  </div>
+    </article>
+  </div>
+</template>
+
+  
+
+</body>
+
+<!-- Mirrored from promosale-avianca.netlify.app/flight-detail.html by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 08 Jan 2024 18:13:26 GMT -->
+</html>

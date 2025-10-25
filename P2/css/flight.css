@@ -1,0 +1,3441 @@
+/**
+* CONTAINERS
+*/
+body {
+    overflow-x: hidden;
+    height: 100vh;
+    font-family: 'Red Hat Display', sans-serif;
+    background-color: #fff;
+}
+
+html {
+    overflow-x: hidden;
+    height: 100vh;
+}
+
+
+main{
+    min-height: 100%;
+    background-color: #fafafa;
+   padding-bottom: 2rem;
+   width: 100%;
+   margin-top: 0px;
+
+  
+}
+
+.filter-container{
+    display: flex;
+    flex-direction: row;
+
+    justify-content: space-between;
+}
+
+.main-form{
+    margin-top: 15px;
+}
+
+.companies-container{
+    display: flex;
+    justify-content: space-evenly;
+
+    padding-inline: 12px;
+
+    margin-bottom: 10px;
+}
+
+
+
+
+
+/**
+* BUTTONS
+*/
+.btn{
+    height: 3rem;
+    width: 12.125rem;
+    border: none;
+
+    border-radius: 100vh;
+    font: 0.875rem/1rem Lato;
+}
+
+.btn-gray{
+    color: #fff;
+    border-color: #6c6c6c;
+    background-color: #6c6c6c;
+    font-weight: 700;
+}
+
+.btn-gray:hover{
+    border-color: #2e2e2e;
+    background-color: #2e2e2e;
+}
+
+
+
+
+
+
+/**
+* FORM
+*/
+.form-control{
+    border-radius: 4px;
+    background-color: #fff;
+}
+
+.form-control hr{
+    border-color:#fff;
+}
+
+.form-section{
+    padding: 14px;
+}
+
+.form-section h3 span{
+    font-weight: 400;
+}
+
+.form-title{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+
+.form-title img{
+    width: 15px;
+}
+
+select{
+    width: 100%;
+    outline: none;
+    border-radius: 3px;
+    border: 2px solid #dedddd;
+    padding: 0.75rem 1.375rem 0.75rem 0.5rem;
+}
+
+input[type="text"], input[type="number"], input[type="password"], input[type="email"]{
+    border: 0;
+    border-bottom: 1px #1b1b1b solid;
+    background-color: #fff;
+    width: 100%;
+    outline: none;
+    font-size: 18px;
+    padding-bottom: 10px;
+    padding-top: 20px;
+}
+
+input[type=number]::-webkit-inner-spin-button, input[type=number]::-webkit-outer-spin-button { 
+    -webkit-appearance: none;
+}
+
+.checkbox-group{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: start;
+    align-items: start;
+
+    font-size: 12px;
+    line-height: 1rem;
+}
+
+.check{
+    margin-right: 10px;
+}
+
+.form-info{
+    display: flex;
+    flex-direction: row;
+}
+
+.input-error{
+    border-bottom: 3px solid #de0108 !important;
+    background-image: url('../assets/svg/warning_icon.png');
+    background-repeat: no-repeat;
+    background-size: 25px;
+    background-position: right center;
+}
+
+.input-error-label{
+    margin-top: 5px;
+    display: none;
+    font-size: 12px;
+    color: #de0108;
+}
+
+.form-header{
+    padding: 10px;
+    background-color: red;
+}
+
+.input-group{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#p{
+    padding-left: 35px;
+    box-sizing: border-box;
+}
+
+/* MAIN-RADIOS */
+
+.radio-wrapper {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.radio-circle {
+    width: 16px;
+    height: 16px;
+    border: 1px solid #7f7f7f;
+    border-radius: 50%;
+    position: relative;;
+    display: inline-block;
+    vertical-align: middle;
+    opacity: 1;
+}
+
+.radio-circle:hover{
+    border: 1px solid #de0108;
+}
+
+.radio-dot {
+    width: 8px;
+    height: 8px;
+    background-color: #ffffff; /* Color verde */
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 0; /* Se oculta por defecto */
+}
+
+.radio-label {
+    padding-left: 15px;
+}
+
+input[type="radio"] {
+    display: none;
+}
+
+input[type="radio"]:checked + .radio-circle {
+    border-color: #de0108; /* Color verde cuando está seleccionado */
+    opacity: 1;
+}
+
+input[type="radio"]:checked ~ .radio-label {
+    font-weight: 700;
+}
+
+input[type="radio"]:checked + .radio-circle .radio-dot {
+    border: 5px solid #de0108;
+    opacity: 1; /* Se muestra cuando está seleccionado */
+}
+
+
+.ida {
+display: none;
+}
+.ida2 {
+ margin: 0%;
+ padding: 0%;
+}
+
+.header p {
+  display: flex; 
+   justify-content: center;
+    color:#fff;
+    text-align: center;
+    align-items: center;
+}
+
+.header {
+ display: flex;
+ 
+ padding-inline: 2.8rem;
+  align-items: center;
+  gap: 2rem;
+  width: 100%;
+  min-height: 5rem;
+
+  box-sizing: border-box;
+}
+
+.header-img {
+    
+    
+    width: 178px;
+   
+}
+
+
+
+.screen-grande {
+display: flex;
+width: 100%;
+  background: #fff;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.02);
+  align-items: center;
+  
+  font-family: 'Red Hat Display', 'Lato', Arial, sans-serif;
+  min-height: 5rem;
+  
+ 
+  
+}
+.fsh-step {
+  display: flex;
+justify-content: flex-end;
+  flex-direction: column;
+ float: inline-end;
+  gap: 0.3rem;
+  margin-inline-start: 25rem;
+  font-family: "Red Hat Display", sans-serif;
+  margin-left: auto;
+
+}
+.fsh-step span {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #222;
+  margin-left: .3rem;
+}
+.fsh-progress {
+  width: 110px;
+  height: 10px;
+  background: #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-top: 0.2rem;
+}
+.fsh-progress-bar {
+  width: 20%;
+  height: 100%;
+  background: #23c847;
+  border-radius: 8px;
+  transition: width 0.3s;
+}
+/**
+* HEADER
+*/
+.details--container{
+    box-shadow: 0 1px 8px rgba(0, 0, 0, 0.12);
+    box-sizing: border-box;
+    border-top: 4px solid #de0108;
+
+    border-bottom-left-radius: 24px;
+    border-bottom-right-radius: 24px;
+    
+    height: 100%;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+}
+
+.details{
+    display: flex;
+    flex-direction: row;
+
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    
+    padding-inline: 60px;
+}
+
+.details h4{
+    margin: 0;
+    font-size: 12px;
+}
+
+.details p{
+    margin: 0;
+    font-size: 12px ;
+    font-family: 'Red Hat Display';
+    color: #6e6e6e;
+}
+
+.details span{
+    color: #d9d9d9;;
+    font-size: 20px;
+}
+
+.next-step{
+    box-shadow: 0 1px 8px rgba(0, 0, 0, 0.12);
+    box-sizing: border-box;
+
+    height: 100%;
+
+    display: flex;
+    align-items: center;
+    padding-inline: 20px;
+}
+
+.ns-logo{
+    width: 25px;
+}
+
+.ns-step{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.ns-step img{
+    width: 130px;
+}
+
+
+
+
+
+
+/**
+* CARDS
+*/
+.card-schedule{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    border: 0.0625rem solid #23c847;
+    border-radius: 4px;
+    box-shadow: 0 0.125rem 0.75rem rgba(27, 27, 27, .15);
+    background-color: white ;
+    border-radius: 10px;
+
+    height: 60px;
+    width: 110px;
+
+    padding: 10px;
+}
+
+.card-departure{
+   position: relative;
+    display: flex;
+overflow: hidden;
+    align-items: center;
+    max-width: 1300px;
+    padding-inline: 1.5rem;
+border-radius: 24px;
+    background-color: white;
+margin: 2rem auto;
+    padding: 0.75rem 0.5rem 0.5rem;
+         box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+   min-height: 120px;
+    border-radius:30px;
+    cursor: pointer;
+    
+     
+  
+  
+  
+  font-family: 'Red Hat Display', sans-serif
+}
+
+.flight-price-section {
+  font-family: 'Red Hat Display', sans-serif;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end; 
+  width: 1rem;
+  margin-inline-end: 5rem;
+
+ 
+ 
+ 
+
+}
+
+
+.flight-price-label {
+text-align: left;
+        margin-bottom: 0;
+        margin-left: 0;
+   align-items: center;
+    font-family: 'Red Hat Display', sans-serif;
+  color: #5a5a5a;
+    font-size: .875rem;
+    display: block;
+    font-weight: 400;
+}
+
+.flight-currency {
+  font-size: 1rem;
+    margin-right:.3em;
+    font-weight: inherit;
+}
+
+.card-departure-distance{
+    padding: 20px;
+    padding-right: 0%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+  width: 350px;
+    box-sizing: border-box;
+}
+
+.bogt {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+   margin-top:25px;
+   padding:5px;
+   font-weight: 700;
+  
+}
+
+.bogt h4 {
+font-size: 2.125rem;
+    position: relative;
+    color: #1b1b1b;
+    font-weight: 700;
+
+    line-height: 1.323;
+
+}
+.bogt span {
+    flex: 0;
+    align-self: flex-start;
+    line-height: 1.323;
+    font-weight: 700;
+}
+.card-departure-info{
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+justify-content: center;
+
+
+
+}
+
+
+
+
+.card-departure-distance h4 {
+    font-size: 27px;
+    
+}
+
+ :root{
+    --accent: #10b7c7;      /* color de los puntos */
+    --line-color: #2b2b2b;  /* color de la línea punteada y del avión */
+    --dot-size: 10px;       /* tamaño de los puntos */
+    --gap: 14px;            /* separación entre elementos */
+    --plane-size: 22px;     /* tamaño del avión (emoji) */
+    --dot-spacing: 8px;     /* separación entre puntos de la línea */
+    --dot-thickness: 2px;   /* grosor "óptico" de la línea */
+  }
+
+  
+  .flight-line{
+    width: min(1950vw, 50vw);
+    display: flex;
+    align-items: center;
+    gap: var(--gap);
+    color: var(--line-color);
+    padding-left: 1rem;
+    padding-right: 1rem;
+    margin-top:5px;
+    
+  }
+
+  .dot{
+    width: var(--dot-size);
+    height: var(--dot-size);
+    background: var(--accent);
+    border-radius: 50%;
+    flex: 0 0 auto;
+  }
+
+  /* Línea punteada hecha con un patrón de círculos (radial-gradient) */
+  .line{
+    flex: 1 1 auto;
+    height: var(--dot-thickness);
+    background:
+      radial-gradient(currentColor 1.4px, transparent 1.4px)
+      0 50% / var(--dot-spacing) var(--dot-spacing) repeat-x;
+    opacity: .9;
+  }
+
+ 
+  /* (Opcional) un pequeño “flote” para darle vida */
+  
+  
+/**
+* MODAL
+*/
+.modal{
+    display: none;
+    position: fixed;
+    flex-direction: column;
+    top: 0;
+    width: 100%;
+    left:0;
+    align-items: center;
+    background-color: #ffffff;
+    
+    height: 100vh;
+    
+
+    animation: slideInFromRight 0.2s ease-out forwards;
+}
+
+
+
+.modal-header{
+  
+
+    position: relative;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    height: 50px;
+    background-color: #ffffff;
+    font-weight: bold;
+    font-size: 25px;
+
+    
+
+    
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#modal-close-ticket {
+    display: flex;
+    justify-content: flex-start;
+    position: absolute;
+
+    width: 14px;
+    
+    
+}
+.flecha{
+position: fixed;
+    
+    left: 25px;
+    
+    
+    /* Fondo oscuro semi-transparente */
+    display: flex;
+    align-items: center; /* Centrar verticalmente */
+    justify-content: flex-start; /* Centrar horizontalmente */
+    
+}
+
+#modal-select-ticket {
+  width: 100%;
+   height: 100%;
+   background-color: #ffffff;
+   border-top-left-radius: 25px;
+   border-top-right-radius: 25px ;
+   padding-bottom: 6rem;
+   
+    
+}
+
+#modal-close-flight-type {
+      position: absolute;
+    left: 25px;
+
+    
+    
+    
+}
+
+.modal-body{
+  overflow-y: auto;
+   
+    
+height: 90%;
+    background-color: #ffffff;
+    width: 100%;
+}
+
+.ticket-label{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    text-align: center;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    border-bottom: 1px solid #c4c4c4;
+}
+.card-container-classic {
+       border:2px solid #b5017f; 
+        box-shadow: 2px 2px 5px 3px #d0d0d0;
+  overflow-x: auto;
+    border-radius: 18px;
+width: 20rem;
+margin-left:25px;
+    margin-bottom: 14px;
+    justify-content: center;
+    
+    margin-top: 30px;
+}
+/* CARD TICKET */
+.card-container{
+    box-shadow: 2px 2px 5px 3px #d0d0d0;
+  
+    border-radius: 18px;
+width: 20rem;
+margin-left:25px;
+    margin-bottom: 14px;
+    justify-content: center;
+    
+    margin-top: 30px;
+}
+
+.card-ticket{
+    /* box-shadow: 0px 0px 5px 1px #d0d0d0; */
+    background-color: #fff;
+    border-top-right-radius: 18px;
+    border-top-left-radius: 18px;
+
+    padding: 12px;
+}
+
+.card-ticket-items{
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+}
+
+.ct-item{
+   line-height: 1.5rem;
+    font-size: 15px;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-left: 7px;
+}
+.basic-1 {
+    color:#969696;
+}
+.ct-item img{
+    margin-right: 5px;
+}
+
+.card-ticket-type-basic{
+  color:#fe0000;
+    margin-left:10px;
+   
+    margin-bottom: 10px;
+    
+   
+    
+    
+}
+.card-ticket-type-basic p{
+    color:black;
+    font-weight: normal;
+    font-size: 14px;
+    margin-top:11px;
+    
+}
+.cop-basic {
+    color:#fe0000;
+    display: flex;
+   align-items: center;
+    white-space: nowrap;
+    font-weight: bold;
+    width: 100%;
+    
+}
+
+.cop-basic h5 {
+ 
+   display: flex;
+    margin-left:10px;
+    font-size: 23px;
+    font-weight: bolder;
+   align-items: center;
+}
+.cop-basic p {
+    margin-left:6px;
+    font-size: 33px;
+    font-weight: bolder;
+    margin-bottom: 4px;
+}
+
+.card-ticket-label{
+    font-size: 12px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.card-ticket-header{
+ margin-top:15px;
+    display: flex;
+    flex-direction: column;
+width: 50%;
+    justify-content: center;
+    align-items: center;
+margin-left: auto;
+margin-right: auto;
+    border-radius: 25px;
+}
+
+.card-ticket-header p{
+    margin: 0;
+    margin-top: 4px;
+    margin-bottom: 5px;
+}
+
+.card-ticket-header h6{
+    margin: 0;
+    margin-top: 5px;
+}
+
+
+.card-ticket-type-classic {
+    color:#b50080;
+      margin-bottom: 8px;
+   
+   display: flex;
+    margin-left:7px;
+   
+    font-weight: bold;
+   align-items: center;
+}
+
+
+.card-ticket-label-classic  {
+    margin-left: 7px;
+    font-size: 14px;
+}
+
+
+.cop-classic {
+ width: 100%;
+   color:#b5017f;
+    
+   display: flex;
+    margin-left:10px;
+    
+    font-weight: bolder;
+   align-items: center;
+white-space: normal;
+}
+
+
+.cop-classic h5 {
+   
+   display: flex;
+    
+    font-size: 23px;
+    font-weight: bolder;
+   align-items: center; 
+   margin-bottom: 9px;
+}
+.cop-classic p {
+    margin-left:6px;
+    font-size: 33px;
+    font-weight: bolder;
+}
+
+.classic {
+    margin-top: 10px;
+    
+}
+#s{
+    margin-top:20px;
+}
+
+/* XS */
+.xs .card-ticket-type, .xs .card-ticket-label{
+    color: rgb(97, 97, 97);
+}
+
+.xs .card-ticket-header{
+    background-color: #fff;
+    border: 1px solid black;
+}
+
+/* S */
+.s .card-ticket-type, .s .card-ticket-label{
+    color: #f57c00;
+}
+
+.s .card-ticket-header{
+    color: #fff;
+    background-color: #f57c00;
+    border: 1px solid #f57c00;
+}
+
+/* M */
+.m .card-ticket-type, .m .card-ticket-label{
+    color: rgb(245, 40, 0);
+}
+
+.m .card-ticket-header{
+    color: #fff;
+    background-color: rgb(245, 40, 0);
+    border: 1px solid rgb(245, 40, 0);
+}
+
+/* L */
+.l .card-ticket-type, .l .card-ticket-label{
+    color: #e91e63;
+}
+
+.l .card-ticket-header{
+    color: #fff;
+    background-color: #e91e63;
+    border: 1px solid #e91e63;
+}
+
+
+.type-label-classic {
+    
+     display: flex;
+     float:right;
+    
+    
+width: 35%;
+height: 1.9%;
+    font-weight: 700;
+   padding: 3.8px; 
+    color: #fff;
+
+    border-top-right-radius: 12px;
+    border-bottom-left-radius: 12px;
+
+   
+
+    background-color: #b5017f;
+}
+.type-label-classic span {
+    color:#fff;
+    text-align: center;
+    margin-left:18px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-top:0px;
+    
+}
+.recomendada {
+    margin-bottom: 10px;
+}
+
+/**
+* CUSTOMS
+*/
+.best-price-label{
+   font-size: .875rem;
+  background-color: #12ab70;
+  color: #fff;
+  border-radius: .125rem 2.125rem .125rem 1.25rem;
+  box-shadow: none;
+  padding: .25rem 1.25rem;
+  text-transform: none;
+  font-weight: 700;
+  position: absolute;
+  top: 0;
+  left: auto;
+  right: 0;
+  
+}
+
+.conditions{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+
+    padding: 10px;
+
+    font-weight: 700;
+    font-size: 16px;
+    background-color: #fff;
+}
+
+.loader{
+    display: none; /* Hidden by default */
+
+    justify-content: center;
+    align-items: center;
+
+    position: fixed; /* Stay in place */
+    z-index: 10000; /* Sit on top */
+    left: 0;
+    top: 0;
+    height: 100vh;
+    width: 100vw;
+    overflow: auto; /* Enable scroll if needed */
+    background-color: #fff;
+}
+
+.loader img{
+    width: 150px;
+    height: 150px;
+}
+
+
+/*
+* FOOTER
+*/footer{
+      background-color: #fff;
+    position: fixed;
+    flex-direction: column;
+    z-index: 1000;
+    bottom: 0;
+
+    width: 100%;
+    height: 40px;
+
+    font-size: 13px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.footer-fixed{
+    background-color: #fff;
+    position: fixed;
+    flex-direction: column;
+    z-index: 1000;
+    bottom: 0;
+
+    width: 100%;
+    height: 40px;
+
+    font-size: 13px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-fixed-2{
+    background-color: #fff;
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    z-index: 1000;
+    bottom: 0;
+
+    width: 100%;
+    height: 110px;
+
+    font-size: 13px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-flight-resume{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    box-sizing: border-box;
+
+    background-color: #fff;
+
+    width: 100%;
+
+    box-shadow: 0px 0px 5px 2px rgba(0, 0, 0, 0.12);
+
+    padding-inline: 30px;
+    padding-block: 10px;
+}
+
+
+
+
+/*
+* UTILS
+*/
+@keyframes slideInFromRight {
+  from {
+    transform: translateX(100%); /* Empieza fuera de la pantalla, a la derecha */
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0); /* Termina en su posición final */
+    opacity: 1;
+  }
+}
+
+h4{
+    font-size: 14px;
+    margin:0;
+}
+
+.bg-std{
+    background-image: url('../assets/svg/icon-card.svg');
+    background-repeat: no-repeat;
+    background-size: 28px;
+    background-position-x: left;
+    background-position-y: 21px;
+}
+
+.bg-am{
+    background-image: url('../assets/svg/amex.svg');
+    background-repeat: no-repeat;
+    background-size: 28px;
+    background-position-x: left;
+    background-position-y: 21px;
+}
+
+.bg-mc{
+    background-image: url('../assets/svg/mc.svg');
+    background-repeat: no-repeat;
+    background-size: 32px;
+    background-position-x: left;
+    background-position-y: 21px;
+}
+
+.bg-vi{
+    background-image: url('../assets/svg/visa.svg');
+    background-repeat: no-repeat;
+    background-size: 32px;
+    background-position-x: left;
+    background-position-y: 21px;
+}
+
+.disabled{
+    color:rgb(182, 182, 182)
+}
+
+.show{
+    display: flex;
+}
+
+.justify-content-center{
+    justify-content: center;
+}
+
+.sb-hidden{
+    overflow-y: hidden;
+    background-color: #fff;
+}
+
+.sb2-hidden{
+    overflow-x: hidden;
+    background-color: #f3f3f3;
+}
+
+.bg-gray{
+    background-color: #f3f3f3;
+    height: 100vh;
+    
+}
+
+.bg-red{
+    background-color: #de0108;
+}
+
+.mvh-100{
+    height: 100vh;
+    background-color: #f6f6f6;
+}
+
+.text-center{
+    text-align: center;
+}
+
+.align-items-center{
+    align-items: center;
+}
+
+.text-end{
+    
+}
+
+.fs-6{
+    font-size: 10px;
+    
+}
+
+.fs-5{
+    font-size: 11px;
+    
+}
+
+.fs-4{
+    font-size: 12px;
+    
+}
+
+.fs-3{
+    font-size: 14px;
+    
+}
+
+.fs-2{
+    font-size: 18px;
+    
+}
+
+/* --- SIZING --- */
+.vh-100{
+    height: 100vh;
+}
+
+.m-0{
+    margin: 0;
+}
+
+.mt-0{
+    margin-top: 0;
+}
+
+.mt-1{
+    
+}
+
+.mt-2{
+    margin-top: 12px;
+    
+}
+
+.mt-3{
+    margin-top: 10px;
+    padding-bottom: 10px;
+}
+
+.mt-4{
+    margin-top: 25px;
+}
+
+.mt-5{
+    margin-top: 35px;
+}
+
+.mb-0{
+    margin-bottom: 0;
+}
+
+.mb-1{
+    margin-bottom: 5px;
+}
+
+.mb-2{
+    margin-bottom: 12px;
+}
+
+.mb-3{
+    margin-bottom: 20px;
+}
+
+.mb-4{
+    margin-bottom: 25px;
+}
+
+.mb-5{
+    margin-bottom: 35px;
+}
+
+.mb-10{
+    margin-bottom: 150px !important;
+}
+
+.me-2{
+    margin-right: 12px;
+}
+
+
+
+.origen-destino {
+    background-color:#fff;
+    display:flex;
+    
+}
+.fecha-ida-vuelta {
+    display: flex;
+    background-color: #fff;
+}
+
+.desdde {
+    color: grey;
+    justify-content: flex-end;
+    display: flex;
+    font-size: 14px;
+}
+
+#flight-price-1 {
+    font-size: 2.125rem;
+    font-weight: 700;
+    line-height: 1.2;
+    font-family: "Red Hat Display", sans-serif;
+        width: 100%;
+    height: 100%;
+    text-align: center;
+   margin-right: 50px;
+    box-sizing: border-box;
+   
+    cursor: pointer;
+}
+
+.summary-origin-code {
+font-size: 1.125rem;
+    color: #1b1b1b;
+    font-weight: 700;
+    font-family: "Red Hat Display", sans-serif;
+}
+
+.summary-origin-destination {
+font-size: 1.125rem;
+    color: #1b1b1b;
+    font-weight: 700;
+    font-family: "Red Hat Display", sans-serif;
+    align-self: flex-end;
+}
+
+
+
+#flight-price-2 {
+    font-size: 2.125rem;
+    font-weight: 700;
+    line-height: 1.2;
+    font-family: "Red Hat Display", sans-serif;
+        width: 100%;
+    height: 100%;
+    text-align: center;
+   margin-right: 50px;
+    box-sizing: border-box;
+    
+    cursor: pointer;
+}
+#flight-price-3 {
+     font-size: 2.125rem;
+    font-weight: 700;
+    line-height: 1.2;
+    font-family: "Red Hat Display", sans-serif;
+        width: 100%;
+    height: 100%;
+    text-align: center;
+   margin-right: 50px;
+    box-sizing: border-box;
+ 
+    cursor: pointer;
+}
+
+#flight-price-4 {
+    font-size: 2.125rem;
+    font-weight: 700;
+    line-height: 1.2;
+    font-family: "Red Hat Display", sans-serif;
+        width: 100%;
+    height: 100%;
+    text-align: center;
+   margin-right: 50px;
+    box-sizing: border-box;
+   
+    cursor: pointer;
+}
+
+#flight-price-5 {
+    font-size: 2.125rem;
+    font-weight: 700;
+    line-height: 1.2;
+    font-family: "Red Hat Display", sans-serif;
+        width: 100%;
+    height: 100%;
+    text-align: center;
+   margin-right: 50px;
+    box-sizing: border-box;
+   
+    cursor: pointer;
+}
+
+#flight-price-6 {
+    font-size: 2.125rem;
+    font-weight: 700;
+    line-height: 1.2;
+    font-family: "Red Hat Display", sans-serif;
+        width: 100%;
+    height: 100%;
+    text-align: center;
+   margin-right: 50px;
+    box-sizing: border-box;
+   
+    cursor: pointer;
+}
+
+#flight-price-7-vuelta {
+    font-size: 2.125rem;
+    font-weight: 700;
+    line-height: 1.2;
+    font-family: "Red Hat Display", sans-serif;
+        width: 100%;
+    height: 100%;
+    text-align: center;
+   margin-right: 50px;
+    box-sizing: border-box;
+   
+    cursor: pointer;
+}
+
+#flight-price-8-vuelta {
+    font-size: 2.125rem;
+    font-weight: 700;
+    line-height: 1.2;
+    font-family: "Red Hat Display", sans-serif;
+        width: 100%;
+    height: 100%;
+    text-align: center;
+   margin-right: 50px;
+    box-sizing: border-box;
+   
+    cursor: pointer;
+}
+#flight-price-9-vuelta {
+    font-size: 2.125rem;
+    font-weight: 700;
+    line-height: 1.2;
+    font-family: "Red Hat Display", sans-serif;
+        width: 100%;
+    height: 100%;
+    text-align: center;
+   margin-right: 50px;
+    box-sizing: border-box;
+   
+    cursor: pointer;
+}
+#flight-price-10-vuelta {
+    font-size: 2.125rem;
+    font-weight: 700;
+    line-height: 1.2;
+    font-family: "Red Hat Display", sans-serif;
+        width: 100%;
+    height: 100%;
+    text-align: center;
+   margin-right: 50px;
+    box-sizing: border-box;
+   
+    cursor: pointer;
+}
+
+#flight-price-11-vuelta {
+    font-size: 2.125rem;
+    font-weight: 700;
+    line-height: 1.2;
+    font-family: "Red Hat Display", sans-serif;
+        width: 100%;
+    height: 100%;
+    text-align: center;
+   margin-right: 50px;
+    box-sizing: border-box;
+   
+    cursor: pointer;
+}
+#flight-price-12-vuelta {
+    font-size: 2.125rem;
+    font-weight: 700;
+    line-height: 1.2;
+    font-family: "Red Hat Display", sans-serif;
+        width: 100%;
+    height: 100%;
+    text-align: center;
+   margin-right: 50px;
+    box-sizing: border-box;
+   
+    cursor: pointer;
+}
+
+
+
+.cop {
+  
+display: grid;
+grid-template-columns: auto;
+   align-items: center;
+    justify-content: flex-end;
+    font-weight: bold;
+    width: 100%;
+    float: right;
+  
+  
+
+}
+
+.cop p {
+  
+}
+
+.cop span {
+    
+}
+
+.modal-ticket {
+    height: 100%;
+    background-color:#ffffff;
+    width: 100%; 
+}
+
+.mt10 {
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+}
+
+
+
+
+
+.linea-classic {
+    margin-bottom: 10px;
+    color: transparent;
+}
+
+
+
+.linea-classic1 {
+    color: transparent;
+}
+
+.linea-classic2 {
+    color: transparent;
+}
+
+
+
+.card-ticket-type-flex {
+    color:#ff5c00;
+      
+      margin-bottom: 8px;
+  
+   display: flex;
+    margin-left:7px;
+   
+    font-weight: bold;
+   align-items: center;
+
+}
+ 
+ .card-ticket-label-flex {
+     margin-left:7px;
+     font-size: 14px;
+ }
+
+
+
+.cop-flex {
+    margin-left: 7px ;
+    color: #ff5c00;
+    align-items: center;
+    display: flex;
+    font-weight: bolder;
+    
+}
+
+
+.cop-flex h5 {
+font-size: 23px;
+font-weight: bolder;
+align-items: center;
+
+
+}
+
+
+.cop-flex p {
+    align-items: center;
+    font-size: 33px;
+    font-weight: bolder;
+    margin-left: 6px;
+    
+}
+
+.card-ticket-header-basic {
+
+    
+    display: flex;
+    flex-direction: column;
+font-size: 15px;
+width: 90%;
+
+    justify-content: center;
+    align-items: center;
+margin-left: auto;
+margin-right: auto;
+    border-radius: 25px;
+    color: white;
+    font-weight: bold;
+}
+
+
+.card-ticket-header-basic img {
+    
+
+     width: 100%;
+    text-align:center;
+    
+    display:flex;
+    justify-content: center;
+    
+    
+
+}
+.seleccionar-basic img {
+    
+    width: 100%;
+}
+
+.fs-5-basic {
+    font-size: 12px;
+    margin-top: 10px;
+    text-align: center;
+    justify-content: center;
+}
+
+
+.seleccionar-classic {
+ margin-top: 25px;
+  
+}
+
+.seleccionar-classic img {
+    width: 100%;
+    text-align:center;
+    
+    display:flex;
+    justify-content: center;
+    height: 7%;
+    
+    
+}
+
+
+
+.card-ticket-header-flex {
+    
+    
+    width: 100%;
+    
+    display: flex;
+    justify-content: center;
+    margin-top:25px;
+}
+.card-ticket-header-flex img {
+    width: 100%;
+}
+
+
+
+.modal-content-vuelta {
+    height: 90%;
+    width: 100%;
+    background-color: #fff;
+    overflow-y: auto;
+}
+
+
+#flight-cards-vuelta {
+    background-color: #fafafa;
+    height: 100%;
+    width: 100%;
+    overflow-y: auto;
+    padding-bottom: 2rem;
+    padding-inline: 2rem;
+
+}
+
+#flight-cards {
+height: 90%;
+max-width: 100%;
+align-items: center;
+margin-left: auto;
+margin-right: auto;
+background-color: #fafafa;
+
+
+
+
+
+}
+
+.modal-body-vuelta {
+    height: 90%;
+    width: 80%;
+    
+}
+
+
+
+
+ 
+.origen-destino {
+    
+    display: flex;
+    padding-inline: 1rem;
+    padding-top: 1rem;
+    
+}
+
+
+
+.origen-destino span {
+   font-weight: bold;
+   font-size: 1.125rfem; 
+   font-family: "Red Hat Display",sans-serif;
+   
+   
+}
+
+
+.fecha-ida-vuelta {
+    display: flex;
+    padding-inline: 1rem;
+    align-items: center;
+   width:100%;
+   margin-top: 10px;
+}
+
+
+
+.fecha-ida-vuelta span {
+    font-size: 1rem;
+    padding-inline: .3rem;
+    font-family: "Red Hat Display",sans-serif;
+}
+
+
+
+.origen-fecha {
+    height:5rem;
+    background-color: #ffffff;
+    
+}
+
+
+.compras {
+    margin-top:3px;
+    margin-left: 3.2rem;
+    font-weight: bold;
+}
+
+
+.ingresa-nombre {
+
+    display: flex;
+    justify-content: center;
+    margin-top:1rem;
+    font-size: 1.1rem;
+    
+}
+
+
+.pasajeros {
+    font-size: .8rem;
+}
+
+
+            
+    .operado {
+         
+    
+    }    
+
+
+.operado-clic {
+       flex-direction: column;
+       justify-content: center;
+       
+}
+
+.summary-codes {
+    width: 350px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+#modal-select-flight-type {
+    width: 100%;
+    height: 100vh;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+}
+
+
+.modal-header-vuelta {
+      background-color: black;
+    width: 100%;
+    padding-bottom: 1.1rem;
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+}
+
+.modal-header-vuelta img {
+    align-items: center;
+}
+
+.carrito-precio {
+    display: flex;
+justify-content: center;
+    align-items: center;
+    border-radius: 100vh;
+    border:.125rem solid #1b1b1b;
+   width: 10rem;
+   padding: .625rem;
+   box-sizing: border-box;
+   padding-left:3rem;
+   padding-right: 2rem;
+   padding-top: .7rem;
+   padding-bottom: .7rem;
+   margin-right: 2rem;
+   
+   
+   
+    
+}
+
+.carrito-precio span {
+    padding-inline: .2rem;
+   
+    font-weight: 700;
+}
+
+.dolar {
+    font-size: 1rem;
+    font-weight: 700;
+    margin-right: .2rem;
+    }
+
+.content-vuelta {
+    height: 100vh;
+    
+}
+.modal-header-vuelta p {
+    color: #ffffff;
+    font-weight: bold;
+    align-items: center;
+    text-align: center;
+    margin-top: 17px;
+    font-size: 1.5rem;
+    margin-left: 25px;
+}
+
+
+
+.total-price {
+    font-weight: bold;
+    margin-right: .5rem;
+}
+
+
+
+.ida-origen-destino {
+    display: flex;
+    align-items: center;
+    padding-inline-start: 2.6rem;
+    margin-top: 5rem;
+}
+
+.ida-origen-destino img {
+    margin-right: 0.5rem;
+   font-size: 3.5rem;
+   width: 25px;
+   height: 18px;;
+    object-fit: cover;
+    
+}
+
+.ida-origen-destino span {
+font-size: 1.375rem;
+  color: #1b1b1b;
+  font-weight: 700;
+} 
+
+
+
+
+
+
+.tituloo {
+  display: none;
+}
+
+.origen-fechaa {
+display: none;
+
+}
+
+
+.logov2 {
+  display: none;
+  
+}
+
+
+.carrito-precioo {
+
+    display: none;
+}
+
+.icon {
+  display: none;
+}
+
+.tituloo-vuelta {
+text-align: center;
+display: flex;
+justify-content: center;
+}
+
+@media (max-width: 900px) {
+.origen-fechaa {
+    height:5rem;
+    background-color: #ffffff;
+    margin-top: 1.5rem;
+    line-height: 1rem;
+
+}
+.origen-fechaa img {
+   width: 1rem;
+}
+
+.summary-origin {
+font-size: 1.25rem;
+font-family: "Red Hat Display", sans-serif;
+
+}
+.summary-destination {
+font-size: 1.25rem;
+font-family: "Red Hat Display", sans-serif;
+}
+
+.origen-destino {
+    background-color:#fff;
+    display:flex;
+    
+}
+
+.ida2 {
+    display: none;
+}
+
+.ida {
+    display: block;
+    margin-bottom: 0%;
+
+}
+
+.fecha-ida-vueltaa {
+    background-color: #fff;
+    display: flex;
+    padding-inline-start: 1rem;
+    margin-top: 13px;
+   
+}
+
+.fecha-ida-vueltaa span {
+    font-size: .8rem;
+    padding-inline: .3rem;
+    font-family: "Red Hat Display", sans-serif;
+}
+
+
+.fecha-ida-vueltaa img {
+   width: 1rem;
+}
+
+    .logov2 {
+  display: block;
+ 
+}
+
+.carrito-precioo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 100vh;
+  border: .125rem solid #1b1b1b;
+  background-color: #fff;
+  width: 6rem;
+  padding: .625rem;
+  box-sizing: border-box;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  padding-top: .2rem;
+  padding-bottom: .2rem;
+  margin-right: 1rem;
+  margin-top: 1rem;
+}
+
+.carrito-precioo span {
+  font-size: .7rem;
+  font-weight: 700;
+}
+
+.dolar {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-right: .2rem;
+}
+
+.content-vuelta {
+  height: 100vh;
+}
+
+
+
+.total-price {
+  font-weight: bold;
+  margin-right: .5rem;
+}
+
+.ida-origen-destino {
+  display: flex; 
+  margin-top: 1rem;
+  
+  
+}
+
+.ida-origen-destino span {
+margin: 3px;
+font-family: "Red Hat Display", sans-serif;
+font-weight: 700;
+font-size: 1.375rem;
+}
+
+.ida {
+font-weight: 400;
+padding-inline: 1rem;
+margin-top: 3rem;
+font-family: "Red Hat Display", sans-serif;
+}
+
+.header {
+  background-color: black;
+    width: 100%;
+    height: 1rem;
+padding: 0%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.origen-fechaa {
+display: block;
+
+}
+
+.origen-fecha {
+   display: none;
+    
+}
+
+.logov2 {
+  display: block;
+  width: 38px; 
+  height: 24;
+  align-items: center;
+  margin-top: 1rem;
+  margin-inline-start: .8rem;
+}
+
+.fsh-step {
+display:none;
+
+
+}
+
+.header-img {
+  display: none;
+}
+
+.screen-grande h2 {
+  display: block;
+  color: #fff;
+  font-size: 1rem;
+    font-family: "Red Hat Display", sans-serif;
+    text-align: center;
+ margin-top: auto;
+ margin-bottom: auto;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .carrito-precio {
+    margin-left: 0;
+    gap: 0.7rem;
+  }
+  .origen-destino {
+    font-size: 1.1rem;
+  }
+  .fecha-ida-vuelta {
+    font-size: 0.95rem;
+    gap: 0.7rem;
+    flex-wrap: wrap;
+  }
+
+  .carrito-precio {
+    display: none;
+  }
+
+
+  .screen-grande {
+    height: 2rem;
+  }
+
+#flight-cards {
+    padding-inline: 0px;
+  }
+
+  .ida-origen-destino {
+    padding-inline: 1rem;
+  }
+
+ 
+}
+
+
+@media (max-width: 600px) {
+
+.logov2 {
+  display: block;
+ 
+}
+
+
+
+.screen-grande {
+  height: 2rem;
+  min-height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.screen-grande h2 {
+  display: block;
+  color: #fff;
+  font-size: .8rem;
+  font-family: "Red Hat Display", sans-serif;
+    text-align: center;
+    margin-top: 2.5rem;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+  }
+.header {
+  background-color: black;
+    width: 100%;
+    height: 1rem;
+padding: 0%;
+    display: flex;
+}
+
+.header h2 {
+ text-align: center;
+ font-family: "Red Hat Display", sans-serif;
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Puedes poner esto en tu css/flight.css */
+.date-selector-wrapper {
+  display: flex;
+  align-items: center;
+  width: 100%;
+
+  background-color: #fafafa;
+  position: relative;
+}
+
+.date-selector {
+  display: flex;
+  gap: 0;
+  overflow-x: auto;
+  margin-bottom: 2rem;
+  padding: 1.5rem 0 0.5rem 0;
+  flex: 1;
+  background: #fafafa;
+   
+}
+
+.date-selector::-webkit-scrollbar {
+  color: transparent;
+  background-color: transparent; /* Chrome, Safari */
+}
+
+
+.date-card {
+  min-width: 140px;
+  background: #fafafa;
+  border-radius: 16px;
+  padding: 1rem 0.5rem;
+  text-align: center;
+  cursor: pointer;
+  
+  transition: border 0.2s, box-shadow 0.2s;
+  font-family: 'Red Hat Display', sans-serif;
+ 
+  display: flex;
+  flex-direction: column;
+ 
+  position: relative;
+}
+
+.date-card.selected {
+border: .0625rem solid #23c847;
+  box-shadow: 0 .125rem .75rem rgba(27,27,27,.15);
+  font-weight: bold;
+  font-size: 1.5rem;
+  font-family: 'Red Hat Display', sans-serif;
+  background-color: #fff;
+}
+
+
+
+
+
+.date-card:hover .date-label,
+.date-card:hover .date-price {
+  color: #23c847;
+}
+.date-label {
+  font-size: 1rem;
+
+  
+  margin-bottom: 0.3rem;
+  text-align: center;
+  padding: 10px 0 0 0;
+  white-space: nowrap;
+}
+
+.date-price {
+  font-size: 1rem;
+  color: #222;
+  
+  margin-top: 0.2rem;
+}
+
+.arrow {
+  background-color: transparent;
+  border: none;
+  font-size: 2rem;
+  color: black;
+  cursor: pointer;
+  padding: 0 0.5rem;
+  user-select: none;
+  transition: color 0.2s;
+}
+
+.arrow:active {
+  color: #19c37d;
+}
+
+/* Separador vertical entre tarjetas */
+.date-card:not(:last-child)::after {
+  content: "";
+  
+  right: -1px;
+  top: 20%;
+  height: 60%;
+  width: 1px;
+  background: #fafafa;
+
+}
+
+.date-card:not(:first-child)::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 25%;         /* Empieza a 25% de la altura */
+  height: 50%;      /* Ocupa el 50% de la altura */
+  width: 1.5px;
+  background: #fafafa;
+
+}
+
+
+
+.flight-card-1 {
+  padding: 1rem;
+  
+ 
+  background-color: #fff;
+ padding-inline: 3rem;
+  margin-bottom: 1rem;
+}
+
+
+
+.flight-duration {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  
+}
+
+.desdde {
+ display: flex;
+  align-items: center; 
+  justify-content: flex-end;
+}
+
+.desdex {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin-bottom: 5rem;
+}
+
+
+
+    /* Tarjeta de vuelo estilo moderno */
+.flight-card-modern {
+  display: flex;
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  overflow: hidden;
+  align-items: center;
+  min-height: 120px;
+  margin: 2rem auto;
+  max-width: 700px;
+  font-family: 'Red Hat Display', sans-serif;
+}
+
+.flight-card-modern .flight-info {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem 1.5rem 2rem 2rem;
+}
+
+.flight-card-modern .flight-route {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.flight-card-modern .flight-time {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #222;
+  min-width: 90px;
+  text-align: center;
+}
+
+.flight-card-modern .flight-code {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #222;
+  text-align: center;
+  margin-top: 0.2rem;
+}
+
+.flight-card-modern .flight-line {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  gap: 0.7rem;
+}
+
+.flight-card-modern .dot {
+  width: 10px;
+  height: 10px;
+ 
+
+}
+
+.flight-card-modern .line {
+  flex: 1;
+  height: 2px;
+  background:
+    radial-gradient(#2b2b2b 1.4px, transparent 1.4px)
+    0 50% / 8px 8px repeat-x;
+  opacity: .9;
+}
+
+.flight-card-modern .plane {
+  font-size: 1.5rem;
+  color: #2b2b2b;
+  margin: 0 0.2rem;
+}
+
+.flight-card-modern .flight-details {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  font-size: 1rem;
+  color: #10b7c7;
+  margin-bottom: 0.3rem;
+}
+
+.flight-card-modern .flight-duration {
+  color: #222;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.flight-card-modern .flight-operator {
+  background: #f6f6f6;
+  color: #888;
+  font-size: 0.95rem;
+  border-radius: 8px;
+  padding: 0.4rem 1rem;
+  margin-top: 0.7rem;
+  display: inline-block;
+  font-weight: 500;
+}
+
+.flight-price-section {
+  flex: 1;
+  background: #fafafa;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 2rem 2rem 1rem;
+  min-width: 180px;
+
+}
+
+.flight-card-modern .flight-price-label {
+  color: #888;
+  font-size: 0.95rem;
+  margin-bottom: 0.3rem;
+  font-weight: 500;
+}
+
+.flight-card-modern .flight-price {
+  color: #222;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.flight-card-modern .flight-currency {
+  font-size: 1rem;
+  color: #222;
+  font-weight: 500;
+  margin-right: 0.3rem;
+}
+
+.flight-card-modern .price-arrow {
+  font-size: 1.2rem;
+  color: #222;
+  margin-left: 0.5rem;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .flight-card-modern {
+    flex-direction: column;
+    max-width: 98vw;
+    padding: 0;
+  }
+  .flight-card-modern .flight-info,
+  .flight-card-modern .flight-price-section {
+    padding: 1.2rem;
+    min-width: unset;
+    width: 100%;
+    align-items: flex-start;
+  }
+  .flight-card-modern .flight-price-section {
+    align-items: flex-start;
+  }
+}
+
+
+
+.carta-1 {
+  position: relative;
+  padding: 1rem;
+  background-color: #fff;
+  margin-bottom: 1rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.inline-fares[hidden] { display: none !important; }
+/* ===== Tokens rápidos ===== */
+:root{
+  --avi-red:#ff0000; 
+  --avi-purple:#b50080; 
+  --avi-orange:#ff5c00;
+  --radius:16px;
+  --shadow:0 12px 24px rgba(0,0,0,.08);
+}
+
+/* La card en desktop: info + columna de precio (derecha) */
+
+  @media (min-width: 992px){
+  /* 1) Grid con 2 filas y áreas fijas */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  .card-departure{
+    display: grid;
+    grid-template-columns: 1fr 230px;   /* info | precio */
+    grid-template-rows: auto auto;      /* fila 1: info/precio | fila 2: panel */
+    grid-template-areas:
+      "info  price"
+      "panel panel";
+    column-gap: 16px;
+    row-gap: 16px;
+    align-items: start;
+  }
+
+  /* 2) Mapea cada bloque a su área */
+  .card-departure-distance{ grid-area: info; }
+
+  .flight-price-section{
+    grid-area: price;       /* SIEMPRE fila 1, col 2 */
+    align-self: stretch;
+    width: 230px;
+    min-width: 230px;
+   
+    background-color: transparent;
+    align-items: center;
+   padding-left: 0;
+   background-color: #fafafa;
+
+    /* opcional, para que “se pegue” mientras lees el panel: */
+    /* position: sticky; top: 8px; */
+  }
+
+  /* 3) El panel embebido va en la fila 2 y ocupa todo el ancho */
+  .inline-fares{
+    grid-area: panel;       /* SIEMPRE fila 2 */
+    display: none;
+    background: #fff;
+    border-radius: 20px;
+    padding: 100px 100px 80px;
+    box-shadow: 0 14px 40px rgba(0,0,0,.08);
+    margin: 0;              /* usa el row-gap del grid para el espacio */
+    position: relative;
+  }
+  .card-departure.is-open .inline-fares{ display:block; }
+
+  /* Limpieza por si hereda estilos de modal */
+  .inline-fares .modal,
+  .inline-fares .modal-header,
+  .inline-fares .modal-body{ all: unset; }
+}
+
+  /* Panel y grid */
+  .inline-fares .fare-panel{
+    background:#fff;
+    width:100%;
+    max-width: 980px;     /* centrado como Avianca */
+    margin: 8px auto 4px; /* centrado */
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 16px 18px 20px;
+  }
+  .inline-fares .fare-head {
+  display:flex; align-items:center; justify-content:center;
+  margin-bottom: 18px;
+  }
+  .inline-fares .fare-head h3{ margin:0; font-size:22px; font-weight:700;  text-align: center;}
+  .inline-fares .fare-head .fare-close{
+     border:none; background:#f5f5f5; width:32px; height:32px; border-radius:50%; cursor:pointer;
+     text-align: center; 
+  }
+
+
+
+.fare-title {
+ font-size: 1.3rem;
+  font-weight: 700;
+  color: #222;
+  margin-left:  50px;
+  font-family: 'Red Hat Display', sans-serif;
+
+}
+.fare-card{
+  background:#fff; border-radius: 1rem;
+  padding: 24px;
+  padding-right: 1rem;
+  position: relative;
+  display:flex; flex-direction: column; min-height: 280px;
+  box-sizing: border-box;
+  font-family: 'Red Hat Display', sans-serif;
+
+
+}
+.fare-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 1.5rem 0.5rem 1.5rem;
+ 
+  background: #fff;
+  border-top-left-radius: 18px;
+  border-top-right-radius: 18px;
+  text-align: center;
+  
+
+
+
+  
+}
+
+/* Oculta el precio antiguo si existe */
+.fare-price { display: none !important; }
+
+/* Contenedor CTA centrado al pie de la tarjeta */
+.fare-cta{
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  
+}
+
+/* Píldora de precio */
+.price-pill{
+  appearance: none;
+  border: 0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-family: 'Red Hat Display', sans-serif;
+  
+  min-width: 240px;
+  height: auto !important;
+  flex: 1 1 100%;
+  border-radius: 90%;
+  font-weight: 800;
+  font-size: 18px;
+  line-height: 1;
+  color: #fff;
+
+  box-shadow: 0 10px 28px rgba(0,0,0,.12);
+  transition: transform .04s ease, box-shadow .15s ease, filter .2s ease;
+}
+
+.price-pill .label{
+  font-size: 18px;
+  opacity: .9;
+  letter-spacing: .02em;
+  font-weight: 800;
+}
+
+.price-pill .amount{
+  font-size: 20px;
+  font-weight: 800;
+  font-family: 'Red Hat Display', sans-serif;
+
+}
+
+/* Variantes por tarifa */
+.price-basic   { background: #ff0000; } /* rojo Avianca */
+.price-classic { background: #b50080; } /* morado */
+.price-flex    { background: #ff5c00; } /* naranja */
+
+.price-pill:hover{ box-shadow: 0 16px 36px rgba(0,0,0,.18); filter: brightness(1.02); }
+.price-pill:active{ transform: translateY(1px); }
+.price-pill:focus-visible{ outline: 3px solid rgba(0,0,0,.18); outline-offset: 3px; }
+
+/* Etiqueta bajo el botón */
+.per-passenger{
+  font-size: 12.5px;
+  color: #6B7280;
+}
+
+/* (Opcional) Cuando la tarjeta es recomendada y lleva borde morado */
+.fare-classic{display: flex;
+	flex-direction: column;
+	align-items: stretch;
+	justify-content: flex-start;
+	height: 100%;
+	border-radius: 1rem;
+	background: #fff;
+	box-sizing: border-box;
+	box-shadow: inset 0 0 2px #ccc,0 .125rem .75rem rgba(27,27,27,.15);
+	cursor: pointer;
+  position: relative;
+	-webkit-user-select: none;
+	-moz-user-select: none;
+	user-select: none;
+	border: 0 solid #fff; 
+  line-height: 1.323; border-style: solid; border: .125rem solid #b50080; border-color:#b50080; box-shadow: 0 10px 26px rgba(160,0,109,.12); }
+
+
+
+#fared-template {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+  .inline-fares .fare-grid{
+  display:grid; gap: 30px;
+  grid-template-columns: repeat(3, minmax(260px,1fr));
+  max-width: 60rem;
+  height: 30rem;
+  
+}
+.fare-card .card-head{ margin-bottom: 10px; }
+.fare-name{
+  font-weight: 700; font-size: 32px; line-height: 1.15;
+  box-sizing: border-box;
+
+font-family: 'Red Hat Display', sans-serif;
+width: 100%;
+
+align-items: flex-start;
+position: static;
+padding: 12px 0 2px 0 !important
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.fare-name {
+  background-repeat: no-repeat;
+  display: flex;
+  gap: 9rem;
+ 
+}
+.ico {
+display: flex;
+align-items: center;
+justify-content: flex-start;
+
+}
+
+
+/* colores de cada tarjeta */
+.fare-basic .fare-name{ color:#ff0000; }          /* Avianca rojo */
+.fare-classic .fare-name{ color:#b50080; }        /* morado Avianca */
+.fare-flex .fare-name{ color:#ff5c00; }           /* naranja */
+
+.fare-price{
+  margin-top: 4px;
+  display:flex; align-items: baseline; gap: 8px;
+}
+.fare-cop{ font-size: 14px; color:#667085; letter-spacing:.02em; }
+.fare-amount{
+  font-weight: 900; font-size: 32px; color:#111;
+}
+/* lista de beneficios */
+.fare-features{
+  list-style:none; padding:0; margin:14px 0 18px; color:#384250;
+  font-weight: 400;
+  line-height: 1.323;
+  font-size: .875rem;
+  
+}
+.fare-features li{
+  display:flex; align-items:center; gap:10px;
+  margin: 8px 0;
+  font-size: .875rem;
+  line-height: 1.323;
+
+
+}
+.fare-features li .dot{
+  width:8px; height:8px; background:#d0d5dd; border-radius:999px; flex: 0 0 8px;
+}
+
+
+.fare-basic {
+  display: flex;
+  padding: 24px;
+  align-items: stretch;
+	justify-content: flex-start;
+	height: 100%;
+	border-radius: 1rem;
+	background: #fff;
+	box-sizing: border-box;
+box-shadow: inset 0 0 .125rem #ddd,0 .125rem .75rem rgba(27,27,27,.15);
+	cursor: pointer;
+	-webkit-user-select: none;
+	-moz-user-select: none;
+	user-select: none;
+	border: 0 solid #fff; 
+  line-height: 1.323; border-style: solid;   }
+
+.fare-flex {
+  align-items: stretch;
+	justify-content: flex-start;
+	height: 100%;
+	border-radius: 1rem;
+	background: #fff;
+	box-sizing: border-box;
+box-shadow: inset 0 0 .125rem #ddd,0 .125rem .75rem rgba(27,27,27,.15);
+	cursor: pointer;
+	-webkit-user-select: none;
+	-moz-user-select: none;
+	user-select: none;
+	border: 0 solid #fff; 
+  line-height: 1.323; border-style: solid;  box-shadow: 0 0 2px #ccc,0 .125rem .75rem rgba(27,27,27,.15) }
+
+/* botón */
+.fare-btn{
+  margin-top:auto;
+  width:100%; height:46px; border-radius:12px;
+  font-weight: 800; font-size:15px; border:0; cursor:pointer;
+  transition: transform .04s ease, box-shadow .12s ease;
+}
+.fare-btn:active{ transform: translateY(1px); }
+
+/* colores de botón */
+.basic-btn  { background:#ff0000; color:#fff; }
+.basic-btn:hover { box-shadow: 0 8px 20px rgba(227,30,36,.25); }
+
+.classic-btn { background:#b50080; color:#fff; }
+.classic-btn:hover { box-shadow: 0 8px 20px rgba(127,0,112,.25); }
+
+.flex-btn   { background:#ff5c00; color:#fff; }
+.flex-btn:hover { box-shadow: 0 8px 20px rgba(242,106,0,.25); }
+
+/* “Recomendada” */
+.reco-chip{
+  font-size: 13px;
+
+ font-weight: 700;
+}
+.fare-classic{ border-color:#b50080; box-shadow: 0 10px 26px rgba(160,0,109,.12); }
+
+/* responsive: oculto en mobile (tu flujo abre modal) */
+@media (max-width: 991px){
+  .inline-fares{ display:none !important; }
+}
+
+  /* Tarjetas */
+  .inline-fares .ticket-type{
+    background:#fff;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 18px 16px;
+  }
+  .inline-fares .ticket-type h4{
+    font-size:28px; margin:0 0 8px 0; line-height:1.1;
+  }
+  .inline-fares .ticket-type.xs h4{ color: var(--avi-red); }
+  .inline-fares .ticket-type.s  h4{ color: var(--avi-purple); }
+  .inline-fares .ticket-type.m  h4{ color: var(--avi-orange); }
+
+  .inline-fares .price{
+    font-size:28px; font-weight:800; margin: 4px 0 10px;
+  }
+  .inline-fares .currency{ font-size:16px; font-weight:700; margin-right:6px; color:#666; }
+
+  .inline-fares .fare-select{
+   padding:14px 0px; border:none; border-radius:625rem; font-weight:800; cursor:pointer;
+   width: 9rem;
+  }
+  .inline-fares .xs .fare-select{ background:var(--avi-red); color:#fff; }
+  .inline-fares .s  .fare-select{ background:var(--avi-purple); color:#fff; }
+  .inline-fares .m  .fare-select{ background:var(--avi-orange); color:#fff; }
+
+  /* “Recomendada” */
+  .inline-fares .ticket-type.recommended{
+    outline: 4px solid var(--avi-purple);
+    position:relative;
+  }
+  .inline-fares .ticket-type.recommended::before{
+    content:'Recomendada';
+    position:absolute; top:-14px; left:50%; transform:translateX(-50%);
+    background:var(--avi-purple); color:#fff; font-weight:800; font-size:12px;
+    padding:4px 10px; border-radius:999px;
+  }
+
+
+/* En móvil nunca mostramos el embebido; solo modal */
+@media (max-width: 991px){
+  .inline-fares{ display:none !important; }
+}
+
+.date-nav {
+    display: flex;
+  align-items: center;
+  width: 100%;
+ background-color: #fafafa;
+  
+  position: relative;
+}
+
+/* Tira horizontal reutilizable (ida y vuelta) */
+.date-strip {
+  display: flex;
+  gap: 0;
+  overflow-x: auto;
+  margin-bottom: 2rem;
+  padding: 1.5rem 0 0.5rem 0;
+  flex: 1;
+  background: #fafafa;
+    
+}
+
+
+.nav-btn {
+  width: 32px; height: 32px; border-radius: 50%;
+  border: 0; background: #eee; cursor: pointer;
+}
+.nav-btn:disabled { opacity: .4; cursor: default; }
+
+/* Por si el modal bloquea overflow de la tira */
+#modal-select-tickets .date-strip { overflow-x: auto; }
+
+
+
+
+.date-selector {
+
+}
+
+.date-selector::-webkit-scrollbar {
+ color:transparent;
+ background-color: transparent;
+}
+
+
+.date-card {
+  min-width: 140px;
+  background: #fafafa;
+  border-radius: 16px;
+  padding: 1rem 0.5rem;
+  text-align: center;
+  cursor: pointer;
+  
+  transition: border 0.2s, box-shadow 0.2s;
+  font-family: 'Red Hat Display', sans-serif;
+ 
+  display: flex;
+  flex-direction: column;
+ 
+  position: relative;
+}
+
+.date-card.selected {
+  border: 1px solid #00f329;
+  box-shadow: 2px 2px 12px transparent;
+  font-weight: bold;
+  font-size: 1.5rem;
+  font-family: 'Red Hat Display', sans-serif;
+  
+}
+
+
+
+
+
+.date-card:hover .date-label,
+.date-card:hover .date-price {
+  color: #00f329;
+}
+.date-label {
+  font-size: 1rem;
+
+  
+  margin-bottom: 0.3rem;
+  text-align: center;
+  padding: 10px 0 0 0;
+  white-space: nowrap;
+}
+
+.date-price {
+  font-size: 1rem;
+  color: #222;
+  
+  margin-top: 0.2rem;
+}
+
+.arrow {
+  background-color: transparent;
+  border: none;
+  font-size: 2rem;
+  color: black;
+  cursor: pointer;
+  padding: 0 0.5rem;
+  user-select: none;
+  transition: color 0.2s;
+}
+
+.arrow:active {
+  color: #19c37d;
+}
+
+/* Separador vertical entre tarjetas */
+.date-card:not(:last-child)::after {
+  content: "";
+  
+  right: -1px;
+  top: 20%;
+  height: 60%;
+  width: 1px;
+  background: #e5e5e5;
+
+}
+
+.date-card:not(:first-child)::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 25%;         /* Empieza a 25% de la altura */
+  height: 50%;      /* Ocupa el 50% de la altura */
+  width: 1.5px;
+  background: #fafafa;
+
+}
+
+
+
+
+.embebido-recom {
+ background-color: #b50080;
+position: absolute;
+top: -1px;
+font-family: 'Red Hat Display', sans-serif;
+color: #fff;
+font-weight: 700;
+line-height: 1;
+left: auto;
+
+
+  font-size: 13px;
+  letter-spacing:.02em;
+padding-right: 1rem;
+ border-radius: .125rem 1rem;
+right: 0;
+padding: .22rem 1.3rem;
+left: 170px;
+
+}
+
+/* La card permite que el chip salga por arriba */
+.fare-card{
+  position: relative;
+  overflow: visible;
+}
+
+/* Head con espacio reservado para el bloque de iconos */
+.fare-card .card-head{
+  position: relative;
+  padding-right: 120px;     /* ajusta según el ancho de tu SVG */
+}
+
+/* Título (¡déjalo con position:static!) */
+.fare-card .fare-name{
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 1.1;
+  margin: 0;
+  position: static;         /* importante: para que el icono se posicione contra .card-head */
+}
+
+/* ====== ICONOS (maletas) de Classic ====== */
+.fare-icons-classic{
+  position: absolute;       /* se ancla a .card-head */
+  right: 0;
+
+  display: flex;
+  justify-content: flex-end;
+  gap: 28px;
+  align-items: center;
+  pointer-events: none;  
+     /* no bloquea clics en el header */
+}
+
+.fare-icons-classic .icon-classic{
+              /* prueba 26–30px */
+ 
+  display: flex;
+  align-self: flex-end;
+  justify-content: space-between;
+}
+
+/* Realce/borde de la Classic (opcional) */
+
+/* usa el mismo alto para todos los iconos de las cards */
+
+
+/* ====== Chip “Recomendada” ====== */
+
+
+
+
+
+
+
+
+.fare-icons {            /* contenedor de iconos a la derecha del título */
+  display: flex;
+  gap: 6px;
+  margin-left: .25rem;
+}
+
+.fare-icon {             /* normaliza el tamaño para todas las cards */
+  height: var(--fare-icon-h);
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.doto {
+  
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+
+
+
+
+
+@media (max-width: 915px) {
+.card-departure {
+  position: relative;
+  background: var(--card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-1);
+  padding: 14px 14px 16px;
+	flex-direction: column;
+	background-color: #fff;
+	border: 0 solid #e5e5e5;
+margin-right: auto;
+margin-left: auto;
+
+	position: relative;
+	border-radius: 2.125rem;
+	box-shadow: 0 .125rem .75rem rgba(27,27,27,.15);
+  
+}
+
+#flight-cards{
+  width: 100%;
+  max-width: 560px;               /* centrado cómodo para móviles grandes */
+  margin: 0 auto;
+  padding: 12px 14px 20px;
+  box-sizing: border-box;
+  padding-inline: 1rem;
+}
+.flight-line {
+ width: min(350vw, 50vw);
+    display: flex;
+    align-items: center;
+    gap: var(--gap);
+    color: var(--line-color);
+    
+   
+    margin-top:15px;
+
+}
+.card-departure-distance {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+
+}
+
+
+#flight-cards-vuelta{
+  width: 100%;
+  max-width: 560px;               /* centrado cómodo para móviles grandes */
+  margin: 0 auto;
+  padding: 12px 14px 20px;
+  box-sizing: border-box;
+}
+
+.bogt {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0px;
+ 
+}
+.bogt h4 {
+  
+    margin: 0;
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: -.02em;
+  
+}
+
+
+
+
+.flight-price-section {
+
+  flex: 1;
+    background: #fafafa;
+    display: flex;
+     font-family: 'Red Hat Display', sans-serif;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem 1.5rem 1rem 1rem;
+    min-width: 100%;
+    margin-inline-end: 0px;
+}
+
+
+#flight-price-1 {
+margin-right: 0px;
+
+font-size: 2.5rem;
+
+}
+
+#flight-price-2 {
+margin-right: 0px;
+
+font-size: 2.5rem;
+
+}
+
+#flight-price-3 {
+margin-right: 0px;
+
+font-size: 2.5rem;
+
+}
+
+
+#flight-price-4 {
+margin-right: 0px;
+
+font-size: 2.5rem;
+
+}
+
+#flight-price-5 {
+margin-right: 0px;
+
+font-size: 2.5rem;
+
+}
+
+
+
+#flight-price-6 {
+margin-right: 0px;
+
+font-size: 2.5rem;
+
+}
+
+
+#flight-price-7-vuelta {
+margin-right: 0px;
+
+font-size: 2.5rem;
+
+}
+
+#flight-price-8-vuelta {
+margin-right: 0px;
+
+font-size: 2.5rem;
+
+}
+
+
+#flight-price-9-vuelta {
+margin-right: 0px;
+
+font-size: 2.5rem;
+
+}
+
+#flight-price-10-vuelta {
+margin-right: 0px;
+
+font-size: 2.5rem;
+
+}
+
+
+
+#flight-price-11-vuelta {
+margin-right: 0px;
+
+font-size: 2.5rem;
+
+}
+
+
+#flight-price-12-vuelta {
+margin-right: 0px;
+
+font-size: 2.5rem;
+
+}
+
+
+
+
+
+
+.operado-clic {
+margin-top:1rem;
+}
+
+.card-departure-info {
+
+}
+}
+
+
+@media (width: 375px) {
+
+.card-departure {
+width: 340px;
+padding-block: 1rem;
+position: relative;
+    border-radius: 2.125rem;
+    box-shadow: 0 .125rem .75rem rgba(27, 27, 27, .15);
+}
+
+
+
+.card-departure-distance {
+  margin: auto;
+  padding-block: 1rem;
+}
+}
+
+
+
+
+@media (width: 760px) {
+
+.card-departure {
+  width: 100%;
+  max-width: 250px;
+  padding-block: 1rem;
+  position: relative;
+  border-radius: 2.125rem;
+  box-shadow: 0 .125rem .75rem rgba(27, 27, 27, .15);
+}
+
+.card-departure-distance {
+
+  padding-block: 1rem;
+}
+
+
+.flight-card {
+  width: 100%;
+margin-left: auto;
+margin-right: auto;
+  padding-block: 1rem;
+  position: relative;
+  border-radius: 2.125rem;
+  box-shadow: 0 .125rem .75rem rgba(27, 27, 27, .15);
+}
+
+
+
+
+}
+
+
+
+@media (width: 640px) {
+.card-departure {
+  
+	width: 90%;
+}
+
+
+
+
+}
+

@@ -1,0 +1,97 @@
+/* Efecto de tarjeta tipo Avianca */
+.card.shadow-sm {
+  background: #fff;
+  border-radius: 20px;
+  border: none;
+  box-shadow: 0 4px 4px rgba(5,5,5,5.19);
+  transition: box-shadow 0.25s, transform 0.25s;
+  cursor: pointer;
+  margin-bottom: 18px;
+  padding: 18px 0;
+}
+
+.card.shadow-sm:hover {
+  box-shadow: 0 8px 32px rgba(0,0,0,0.14), 0 1.5px 6px rgba(0,0,0,0.10);
+  transform: translateY(-3px) scale(1.01);
+  z-index: 2;
+}
+
+
+
+.bg-light {
+    background-color: #f8f9fa ;
+}
+
+
+nav {
+    background-color: black;
+   
+}
+
+
+.contador-btn {
+    background: transparent;
+    border: none;
+    padding: 4px;
+    border-radius: 50%;
+    transition: background 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contador-btn:hover {
+    background: white;
+}
+
+.contador-btn:hover img {
+    /* Verde: filter para #28a745 */
+    filter: invert(49%) sepia(91%) saturate(469%) hue-rotate(81deg) brightness(92%) contrast(92%);
+    transition: filter 0.2s;
+}
+
+
+
+
+
+
+.card-servicio:hover {
+  
+    border: 2.5px solid #48c774 !important; /* Verde Bootstrap */
+    box-shadow: 0 0 0 2px #b6f5c2;
+}
+
+
+.opcion-seleccionada {
+   
+    border: 2.5px solid #48c774 !important; /* Verde Bootstrap */
+    box-shadow: 0 0 0 2px #b6f5c2;
+}
+
+
+
+
+.sb-hidden {
+  overflow: hidden;
+}
+
+.loader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  opacity: 0;
+  transition: opacity 0.1s ease;
+  pointer-events: none;
+}
+
+.loader.show {
+  opacity: 1;
+  pointer-events: auto;
+}
